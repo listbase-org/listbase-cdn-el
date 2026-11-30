@@ -1,12 +1,12 @@
 {
   "lang": "el",
-  "generated": "2026-11-28T02:17:39.562Z",
-  "total_datasets": 544,
-  "total_records": 204483,
+  "generated": "2026-11-30T02:16:18.674Z",
+  "total_datasets": 545,
+  "total_records": 204678,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "culture",
@@ -102,6 +102,35 @@
     }
   ],
   "datasets": [
+    {
+      "id": "el-ektaseis-elion-ampelion-ana-perifereia",
+      "name": "Εκτάσεις ελαιώνων, αμπελώνων και οπωρώνων ανά περιφέρεια (2010–2024)",
+      "category": "agriculture",
+      "record_count": 195,
+      "columns": [
+        "perifereia",
+        "kodikos_nuts",
+        "etos",
+        "elies_chil_ha",
+        "ampelia_chil_ha",
+        "esperidoeidi_chil_ha",
+        "oporofora_kai_xiroi_karpoi_chil_ha",
+        "nopa_lachanika_chil_ha"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpshr/default/table",
+      "updated": "2026-11",
+      "size": 65299,
+      "files": {
+        "csv": {
+          "name": "el-ektaseis-elion-ampelion-ana-perifereia_EL.csv",
+          "size": 19944
+        },
+        "xlsx": {
+          "name": "el-ektaseis-elion-ampelion-ana-perifereia_EL.xlsx",
+          "size": 14916
+        }
+      }
+    },
     {
       "id": "el-elaiolada-pop-pge",
       "name": "Ελληνικά ελαιόλαδα ΠΟΠ και ΠΓΕ",

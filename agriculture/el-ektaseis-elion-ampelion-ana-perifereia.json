@@ -1,0 +1,2016 @@
+{
+  "id": "el-ektaseis-elion-ampelion-ana-perifereia",
+  "name": "Εκτάσεις ελαιώνων, αμπελώνων και οπωρώνων ανά περιφέρεια (2010–2024)",
+  "title": "Εκτάσεις ελαιώνων, αμπελώνων και οπωρώνων ανά περιφέρεια (2010–2024)",
+  "description": "Καλλιεργούμενες εκτάσεις (σε χιλιάδες εκτάρια) με ελιές, αμπέλια, εσπεριδοειδή, οπωροφόρα/ξηρούς καρπούς και νωπά λαχανικά ανά περιφέρεια (NUTS 2) της Ελλάδας και έτος (2010–2024), στοιχεία Eurostat.",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpshr/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpshr/default/table",
+  "updated": "2026-11",
+  "record_count": 195,
+  "columns": [
+    {
+      "key": "perifereia",
+      "label": "Perifereia",
+      "type": "string"
+    },
+    {
+      "key": "kodikos_nuts",
+      "label": "Kodikos Nuts",
+      "type": "string"
+    },
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "elies_chil_ha",
+      "label": "Elies Chil Ha",
+      "type": "number"
+    },
+    {
+      "key": "ampelia_chil_ha",
+      "label": "Ampelia Chil Ha",
+      "type": "number"
+    },
+    {
+      "key": "esperidoeidi_chil_ha",
+      "label": "Esperidoeidi Chil Ha",
+      "type": "number"
+    },
+    {
+      "key": "oporofora_kai_xiroi_karpoi_chil_ha",
+      "label": "Oporofora Kai Xiroi Karpoi Chil Ha",
+      "type": "number"
+    },
+    {
+      "key": "nopa_lachanika_chil_ha",
+      "label": "Nopa Lachanika Chil Ha",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2010,
+      "elies_chil_ha": 28.54,
+      "ampelia_chil_ha": 8.13,
+      "esperidoeidi_chil_ha": 0.78,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.92,
+      "nopa_lachanika_chil_ha": 5.09
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2011,
+      "elies_chil_ha": 28.56,
+      "ampelia_chil_ha": 7.06,
+      "esperidoeidi_chil_ha": 0.79,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.9,
+      "nopa_lachanika_chil_ha": 5.13
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2012,
+      "elies_chil_ha": 35.83,
+      "ampelia_chil_ha": 7.84,
+      "esperidoeidi_chil_ha": 0.76,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.88,
+      "nopa_lachanika_chil_ha": 4.56
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2013,
+      "elies_chil_ha": 34.56,
+      "ampelia_chil_ha": 6.52,
+      "esperidoeidi_chil_ha": 0.75,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.83,
+      "nopa_lachanika_chil_ha": 5.6
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2014,
+      "elies_chil_ha": 33.86,
+      "ampelia_chil_ha": 6.53,
+      "esperidoeidi_chil_ha": 0.75,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.88,
+      "nopa_lachanika_chil_ha": 5.66
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2015,
+      "elies_chil_ha": 61.32,
+      "ampelia_chil_ha": 5.6,
+      "esperidoeidi_chil_ha": 0.65,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.22,
+      "nopa_lachanika_chil_ha": 4.08
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2016,
+      "elies_chil_ha": 69.1,
+      "ampelia_chil_ha": 5.67,
+      "esperidoeidi_chil_ha": 0.75,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.79,
+      "nopa_lachanika_chil_ha": 5.7
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2017,
+      "elies_chil_ha": 69.1,
+      "ampelia_chil_ha": 5.65,
+      "esperidoeidi_chil_ha": 0.69,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.32,
+      "nopa_lachanika_chil_ha": 3.46
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2018,
+      "elies_chil_ha": 73.75,
+      "ampelia_chil_ha": 5.69,
+      "esperidoeidi_chil_ha": 0.74,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.27,
+      "nopa_lachanika_chil_ha": 3.81
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2019,
+      "elies_chil_ha": 33.45,
+      "ampelia_chil_ha": 7.63,
+      "esperidoeidi_chil_ha": 0.27,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.85,
+      "nopa_lachanika_chil_ha": 3.19
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2020,
+      "elies_chil_ha": 33.45,
+      "ampelia_chil_ha": 7.67,
+      "esperidoeidi_chil_ha": 0.31,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.88,
+      "nopa_lachanika_chil_ha": 3.19
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2021,
+      "elies_chil_ha": 25.22,
+      "ampelia_chil_ha": 7.64,
+      "esperidoeidi_chil_ha": 0.73,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.31,
+      "nopa_lachanika_chil_ha": 3.32
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2022,
+      "elies_chil_ha": 25.22,
+      "ampelia_chil_ha": 8,
+      "esperidoeidi_chil_ha": 0.73,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.42,
+      "nopa_lachanika_chil_ha": 3.45
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2023,
+      "elies_chil_ha": 24.93,
+      "ampelia_chil_ha": 7.28,
+      "esperidoeidi_chil_ha": 0.73,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.45,
+      "nopa_lachanika_chil_ha": 3.37
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2024,
+      "elies_chil_ha": 15.6,
+      "ampelia_chil_ha": 2.14,
+      "esperidoeidi_chil_ha": 0.67,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.11,
+      "nopa_lachanika_chil_ha": 1.61
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2010,
+      "elies_chil_ha": 62.43,
+      "ampelia_chil_ha": 3.02,
+      "esperidoeidi_chil_ha": 0.74,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.28,
+      "nopa_lachanika_chil_ha": 0.75
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2011,
+      "elies_chil_ha": 55.03,
+      "ampelia_chil_ha": 2.56,
+      "esperidoeidi_chil_ha": 0.73,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.07,
+      "nopa_lachanika_chil_ha": 0.97
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2012,
+      "elies_chil_ha": 56.88,
+      "ampelia_chil_ha": 2.98,
+      "esperidoeidi_chil_ha": 0.86,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.44,
+      "nopa_lachanika_chil_ha": 0.98
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2013,
+      "elies_chil_ha": 62.54,
+      "ampelia_chil_ha": 3.26,
+      "esperidoeidi_chil_ha": 0.94,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.39,
+      "nopa_lachanika_chil_ha": 1.02
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2014,
+      "elies_chil_ha": 62.95,
+      "ampelia_chil_ha": 2.78,
+      "esperidoeidi_chil_ha": 0.92,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.42,
+      "nopa_lachanika_chil_ha": 1.04
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2015,
+      "elies_chil_ha": 62.24,
+      "ampelia_chil_ha": 2.74,
+      "esperidoeidi_chil_ha": 0.98,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.17,
+      "nopa_lachanika_chil_ha": 0.88
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2016,
+      "elies_chil_ha": 62.28,
+      "ampelia_chil_ha": 2.74,
+      "esperidoeidi_chil_ha": 0.88,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.17,
+      "nopa_lachanika_chil_ha": 0.9
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2017,
+      "elies_chil_ha": 62.4,
+      "ampelia_chil_ha": 2.78,
+      "esperidoeidi_chil_ha": 0.56,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.22,
+      "nopa_lachanika_chil_ha": 0.92
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2018,
+      "elies_chil_ha": 62.28,
+      "ampelia_chil_ha": 2.74,
+      "esperidoeidi_chil_ha": 0.88,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.16,
+      "nopa_lachanika_chil_ha": 0.89
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2019,
+      "elies_chil_ha": 62.28,
+      "ampelia_chil_ha": 2.62,
+      "esperidoeidi_chil_ha": 0.78,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.71,
+      "nopa_lachanika_chil_ha": 0.52
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2020,
+      "elies_chil_ha": 63.61,
+      "ampelia_chil_ha": 2.54,
+      "esperidoeidi_chil_ha": 0.9,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.19,
+      "nopa_lachanika_chil_ha": 0.77
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2021,
+      "elies_chil_ha": 53.35,
+      "ampelia_chil_ha": 2.52,
+      "esperidoeidi_chil_ha": 0.8,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.86,
+      "nopa_lachanika_chil_ha": 0.8
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2022,
+      "elies_chil_ha": 63.61,
+      "ampelia_chil_ha": 2.56,
+      "esperidoeidi_chil_ha": 0.89,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.23,
+      "nopa_lachanika_chil_ha": 0.79
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2023,
+      "elies_chil_ha": 48.73,
+      "ampelia_chil_ha": 1.69,
+      "esperidoeidi_chil_ha": 0.74,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.73,
+      "nopa_lachanika_chil_ha": 0.42
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2024,
+      "elies_chil_ha": 62.43,
+      "ampelia_chil_ha": 2.64,
+      "esperidoeidi_chil_ha": 0.96,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.53,
+      "nopa_lachanika_chil_ha": 0.69
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2010,
+      "elies_chil_ha": 6.23,
+      "ampelia_chil_ha": 1.73,
+      "esperidoeidi_chil_ha": 0.87,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.17,
+      "nopa_lachanika_chil_ha": 3.01
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2011,
+      "elies_chil_ha": 3.47,
+      "ampelia_chil_ha": 2.2,
+      "esperidoeidi_chil_ha": 0.5,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.14,
+      "nopa_lachanika_chil_ha": 1.98
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2012,
+      "elies_chil_ha": 20.6,
+      "ampelia_chil_ha": 2.29,
+      "esperidoeidi_chil_ha": 0.56,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.17,
+      "nopa_lachanika_chil_ha": 1.87
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2013,
+      "elies_chil_ha": 20.15,
+      "ampelia_chil_ha": 4.03,
+      "esperidoeidi_chil_ha": 0.6,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.18,
+      "nopa_lachanika_chil_ha": 1.58
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2014,
+      "elies_chil_ha": 22.93,
+      "ampelia_chil_ha": 3.31,
+      "esperidoeidi_chil_ha": 0.61,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.21,
+      "nopa_lachanika_chil_ha": 1.74
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2015,
+      "elies_chil_ha": 24.59,
+      "ampelia_chil_ha": 2.86,
+      "esperidoeidi_chil_ha": 0.63,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.18,
+      "nopa_lachanika_chil_ha": 0.96
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2016,
+      "elies_chil_ha": 24.03,
+      "ampelia_chil_ha": 2.26,
+      "esperidoeidi_chil_ha": 0.66,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.17,
+      "nopa_lachanika_chil_ha": 0.82
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2017,
+      "elies_chil_ha": 1.81,
+      "ampelia_chil_ha": 1.46,
+      "esperidoeidi_chil_ha": 0.36,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.11,
+      "nopa_lachanika_chil_ha": 0.51
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2018,
+      "elies_chil_ha": 19.94,
+      "ampelia_chil_ha": 2.17,
+      "esperidoeidi_chil_ha": 0.49,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.17,
+      "nopa_lachanika_chil_ha": 0.94
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2019,
+      "elies_chil_ha": 19.97,
+      "ampelia_chil_ha": 2.11,
+      "esperidoeidi_chil_ha": 0.67,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.17,
+      "nopa_lachanika_chil_ha": 0.52
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2020,
+      "elies_chil_ha": 20.11,
+      "ampelia_chil_ha": 2.13,
+      "esperidoeidi_chil_ha": 0.68,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.2,
+      "nopa_lachanika_chil_ha": 1.07
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2021,
+      "elies_chil_ha": 11.5,
+      "ampelia_chil_ha": 1.95,
+      "esperidoeidi_chil_ha": 0.4,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.2,
+      "nopa_lachanika_chil_ha": 1.08
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2022,
+      "elies_chil_ha": 21.21,
+      "ampelia_chil_ha": 2.09,
+      "esperidoeidi_chil_ha": 0.68,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.27,
+      "nopa_lachanika_chil_ha": 0.8
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2023,
+      "elies_chil_ha": 13.54,
+      "ampelia_chil_ha": 1.93,
+      "esperidoeidi_chil_ha": 0.37,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.18,
+      "nopa_lachanika_chil_ha": 0.54
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2024,
+      "elies_chil_ha": 17.63,
+      "ampelia_chil_ha": 5.08,
+      "esperidoeidi_chil_ha": 0.37,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.38,
+      "nopa_lachanika_chil_ha": 0.51
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2010,
+      "elies_chil_ha": 193.51,
+      "ampelia_chil_ha": 13.92,
+      "esperidoeidi_chil_ha": 4.87,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.44,
+      "nopa_lachanika_chil_ha": 9.39
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2011,
+      "elies_chil_ha": 200.49,
+      "ampelia_chil_ha": 15.5,
+      "esperidoeidi_chil_ha": 6.1,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.16,
+      "nopa_lachanika_chil_ha": 7.71
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2012,
+      "elies_chil_ha": 200.49,
+      "ampelia_chil_ha": 13.74,
+      "esperidoeidi_chil_ha": 5.95,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.14,
+      "nopa_lachanika_chil_ha": 8.07
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2013,
+      "elies_chil_ha": 201.38,
+      "ampelia_chil_ha": 19.65,
+      "esperidoeidi_chil_ha": 5.34,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.18,
+      "nopa_lachanika_chil_ha": 7.98
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2014,
+      "elies_chil_ha": 195.85,
+      "ampelia_chil_ha": 23.04,
+      "esperidoeidi_chil_ha": 5.85,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.07,
+      "nopa_lachanika_chil_ha": 8.6
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2015,
+      "elies_chil_ha": 203,
+      "ampelia_chil_ha": 22.48,
+      "esperidoeidi_chil_ha": 5.47,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.03,
+      "nopa_lachanika_chil_ha": 6.67
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2016,
+      "elies_chil_ha": 194.82,
+      "ampelia_chil_ha": 16.37,
+      "esperidoeidi_chil_ha": 4.52,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.49,
+      "nopa_lachanika_chil_ha": 6.42
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2017,
+      "elies_chil_ha": 200.23,
+      "ampelia_chil_ha": 19.2,
+      "esperidoeidi_chil_ha": 4.51,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.45,
+      "nopa_lachanika_chil_ha": 6.78
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2018,
+      "elies_chil_ha": 202.11,
+      "ampelia_chil_ha": 18.9,
+      "esperidoeidi_chil_ha": 2.74,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.62,
+      "nopa_lachanika_chil_ha": 6.78
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2019,
+      "elies_chil_ha": 195.51,
+      "ampelia_chil_ha": 18.84,
+      "esperidoeidi_chil_ha": 2.58,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.15,
+      "nopa_lachanika_chil_ha": 6.88
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2020,
+      "elies_chil_ha": 200.16,
+      "ampelia_chil_ha": 18.99,
+      "esperidoeidi_chil_ha": 2.65,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.13,
+      "nopa_lachanika_chil_ha": 6.89
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2021,
+      "elies_chil_ha": 203.29,
+      "ampelia_chil_ha": 14.53,
+      "esperidoeidi_chil_ha": 2.74,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 4.12,
+      "nopa_lachanika_chil_ha": 7.52
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2022,
+      "elies_chil_ha": 218.63,
+      "ampelia_chil_ha": 14.25,
+      "esperidoeidi_chil_ha": 2.56,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 4.47,
+      "nopa_lachanika_chil_ha": 7.13
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2023,
+      "elies_chil_ha": 222.97,
+      "ampelia_chil_ha": 13.24,
+      "esperidoeidi_chil_ha": 2.12,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 4.56,
+      "nopa_lachanika_chil_ha": 6.59
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2024,
+      "elies_chil_ha": 208.41,
+      "ampelia_chil_ha": 16.33,
+      "esperidoeidi_chil_ha": 2.44,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.75,
+      "nopa_lachanika_chil_ha": 4.64
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2010,
+      "elies_chil_ha": 14.73,
+      "ampelia_chil_ha": 4.39,
+      "esperidoeidi_chil_ha": 0.03,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 4.67,
+      "nopa_lachanika_chil_ha": 8.89
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2011,
+      "elies_chil_ha": 15.28,
+      "ampelia_chil_ha": 4.96,
+      "esperidoeidi_chil_ha": 0.04,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 4.97,
+      "nopa_lachanika_chil_ha": 7.59
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2012,
+      "elies_chil_ha": 15.7,
+      "ampelia_chil_ha": 4.42,
+      "esperidoeidi_chil_ha": 0.04,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 4.59,
+      "nopa_lachanika_chil_ha": 8.17
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2013,
+      "elies_chil_ha": 15.67,
+      "ampelia_chil_ha": 4.79,
+      "esperidoeidi_chil_ha": 0.04,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 4.87,
+      "nopa_lachanika_chil_ha": 7.96
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2014,
+      "elies_chil_ha": 16.24,
+      "ampelia_chil_ha": 4.85,
+      "esperidoeidi_chil_ha": 0.05,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 5.16,
+      "nopa_lachanika_chil_ha": 8.25
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2015,
+      "elies_chil_ha": 18.43,
+      "ampelia_chil_ha": 5.48,
+      "esperidoeidi_chil_ha": 0.08,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 5.22,
+      "nopa_lachanika_chil_ha": 6.52
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2016,
+      "elies_chil_ha": 15.51,
+      "ampelia_chil_ha": 5.79,
+      "esperidoeidi_chil_ha": 0.08,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 5.55,
+      "nopa_lachanika_chil_ha": 7.41
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2017,
+      "elies_chil_ha": 15.8,
+      "ampelia_chil_ha": 5.92,
+      "esperidoeidi_chil_ha": 0.08,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 5.87,
+      "nopa_lachanika_chil_ha": 9.21
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2018,
+      "elies_chil_ha": 15.1,
+      "ampelia_chil_ha": 5.87,
+      "esperidoeidi_chil_ha": 0.08,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 6.34,
+      "nopa_lachanika_chil_ha": 6.21
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2019,
+      "elies_chil_ha": 14.13,
+      "ampelia_chil_ha": 5.84,
+      "esperidoeidi_chil_ha": 0.05,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 6.7,
+      "nopa_lachanika_chil_ha": 5.93
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2020,
+      "elies_chil_ha": 15.85,
+      "ampelia_chil_ha": 5.97,
+      "esperidoeidi_chil_ha": 0.08,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 7.04,
+      "nopa_lachanika_chil_ha": 6.1
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2021,
+      "elies_chil_ha": 15.94,
+      "ampelia_chil_ha": 5.74,
+      "esperidoeidi_chil_ha": 0.08,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.18,
+      "nopa_lachanika_chil_ha": 7
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2022,
+      "elies_chil_ha": 15.8,
+      "ampelia_chil_ha": 5.52,
+      "esperidoeidi_chil_ha": 0.07,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.37,
+      "nopa_lachanika_chil_ha": 5.16
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2023,
+      "elies_chil_ha": 14.92,
+      "ampelia_chil_ha": 4.62,
+      "esperidoeidi_chil_ha": 0.05,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.22,
+      "nopa_lachanika_chil_ha": 4.48
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2024,
+      "elies_chil_ha": 16.06,
+      "ampelia_chil_ha": 4.55,
+      "esperidoeidi_chil_ha": 0.04,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.52,
+      "nopa_lachanika_chil_ha": 4.29
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2010,
+      "elies_chil_ha": 43.73,
+      "ampelia_chil_ha": 5.97,
+      "esperidoeidi_chil_ha": 0.14,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 66.46,
+      "nopa_lachanika_chil_ha": 12.92
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2011,
+      "elies_chil_ha": 43.52,
+      "ampelia_chil_ha": 6.37,
+      "esperidoeidi_chil_ha": 0.58,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 64.98,
+      "nopa_lachanika_chil_ha": 11.4
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2012,
+      "elies_chil_ha": 44.22,
+      "ampelia_chil_ha": 6.48,
+      "esperidoeidi_chil_ha": 0.5,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 67.61,
+      "nopa_lachanika_chil_ha": 11.09
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2013,
+      "elies_chil_ha": 44.3,
+      "ampelia_chil_ha": 6.64,
+      "esperidoeidi_chil_ha": 0.11,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 70,
+      "nopa_lachanika_chil_ha": 11.89
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2014,
+      "elies_chil_ha": 49.42,
+      "ampelia_chil_ha": 6.78,
+      "esperidoeidi_chil_ha": 0.28,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 70.98,
+      "nopa_lachanika_chil_ha": 11.76
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2015,
+      "elies_chil_ha": 44.44,
+      "ampelia_chil_ha": 7.2,
+      "esperidoeidi_chil_ha": 0.52,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 72.02,
+      "nopa_lachanika_chil_ha": 11.57
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2016,
+      "elies_chil_ha": 39.44,
+      "ampelia_chil_ha": 5.76,
+      "esperidoeidi_chil_ha": 0.67,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 68.92,
+      "nopa_lachanika_chil_ha": 10.02
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2017,
+      "elies_chil_ha": 38.29,
+      "ampelia_chil_ha": 6.56,
+      "esperidoeidi_chil_ha": 0.72,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 69.78,
+      "nopa_lachanika_chil_ha": 10.16
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2018,
+      "elies_chil_ha": 37.4,
+      "ampelia_chil_ha": 6.72,
+      "esperidoeidi_chil_ha": 0.74,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 73.63,
+      "nopa_lachanika_chil_ha": 9.03
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2019,
+      "elies_chil_ha": 38.39,
+      "ampelia_chil_ha": 6.76,
+      "esperidoeidi_chil_ha": 0.69,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 73.24,
+      "nopa_lachanika_chil_ha": 8.8
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2020,
+      "elies_chil_ha": 41.3,
+      "ampelia_chil_ha": 7.22,
+      "esperidoeidi_chil_ha": 0.72,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 93.79,
+      "nopa_lachanika_chil_ha": 8.91
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2021,
+      "elies_chil_ha": 43.07,
+      "ampelia_chil_ha": 7.45,
+      "esperidoeidi_chil_ha": 0.76,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 75.05,
+      "nopa_lachanika_chil_ha": 10.85
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2022,
+      "elies_chil_ha": 42.77,
+      "ampelia_chil_ha": 7.46,
+      "esperidoeidi_chil_ha": 0.76,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 75.89,
+      "nopa_lachanika_chil_ha": 8.4
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2023,
+      "elies_chil_ha": 42.93,
+      "ampelia_chil_ha": 7.18,
+      "esperidoeidi_chil_ha": 0.75,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 74.9,
+      "nopa_lachanika_chil_ha": 7.24
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2024,
+      "elies_chil_ha": 43.79,
+      "ampelia_chil_ha": 5.56,
+      "esperidoeidi_chil_ha": 0.77,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 71.65,
+      "nopa_lachanika_chil_ha": 7.02
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2010,
+      "elies_chil_ha": 0.26,
+      "ampelia_chil_ha": 2.72,
+      "esperidoeidi_chil_ha": 0,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 6.74,
+      "nopa_lachanika_chil_ha": 1.58
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2011,
+      "elies_chil_ha": 0.18,
+      "ampelia_chil_ha": 2.91,
+      "esperidoeidi_chil_ha": 0.01,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 7.5,
+      "nopa_lachanika_chil_ha": 1.62
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2012,
+      "elies_chil_ha": 0.19,
+      "ampelia_chil_ha": 2.55,
+      "esperidoeidi_chil_ha": 0.01,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 6.99,
+      "nopa_lachanika_chil_ha": 1.56
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2013,
+      "elies_chil_ha": 0.19,
+      "ampelia_chil_ha": 2.83,
+      "esperidoeidi_chil_ha": 0,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 6.55,
+      "nopa_lachanika_chil_ha": 0.8
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2014,
+      "elies_chil_ha": 0.25,
+      "ampelia_chil_ha": 2.61,
+      "esperidoeidi_chil_ha": 0,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 7.62,
+      "nopa_lachanika_chil_ha": 1.58
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2015,
+      "elies_chil_ha": 0.34,
+      "ampelia_chil_ha": 2.88,
+      "esperidoeidi_chil_ha": 0.01,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 7.57,
+      "nopa_lachanika_chil_ha": 1.78
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2016,
+      "elies_chil_ha": 0.41,
+      "ampelia_chil_ha": 2.96,
+      "esperidoeidi_chil_ha": 0.01,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 7.75,
+      "nopa_lachanika_chil_ha": 1.5
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2017,
+      "elies_chil_ha": 0.46,
+      "ampelia_chil_ha": 2.88,
+      "esperidoeidi_chil_ha": 0.01,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.12,
+      "nopa_lachanika_chil_ha": 1.5
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2018,
+      "elies_chil_ha": 0.46,
+      "ampelia_chil_ha": 2.63,
+      "esperidoeidi_chil_ha": 0.02,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.46,
+      "nopa_lachanika_chil_ha": 1.59
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2019,
+      "elies_chil_ha": 0.42,
+      "ampelia_chil_ha": 2.59,
+      "esperidoeidi_chil_ha": 0.01,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 9.05,
+      "nopa_lachanika_chil_ha": 1.59
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2020,
+      "elies_chil_ha": 2.98,
+      "ampelia_chil_ha": 2.27,
+      "esperidoeidi_chil_ha": 0.01,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 10.67,
+      "nopa_lachanika_chil_ha": 1.61
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2021,
+      "elies_chil_ha": 0.55,
+      "ampelia_chil_ha": 2.29,
+      "esperidoeidi_chil_ha": 0.04,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 9.65,
+      "nopa_lachanika_chil_ha": 2.62
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2022,
+      "elies_chil_ha": 0.6,
+      "ampelia_chil_ha": 2.03,
+      "esperidoeidi_chil_ha": 0.03,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 9.73,
+      "nopa_lachanika_chil_ha": 1.73
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2023,
+      "elies_chil_ha": 0.67,
+      "ampelia_chil_ha": 2.05,
+      "esperidoeidi_chil_ha": 0.03,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 9.43,
+      "nopa_lachanika_chil_ha": 1.58
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2024,
+      "elies_chil_ha": 0.84,
+      "ampelia_chil_ha": 2.72,
+      "esperidoeidi_chil_ha": 0.02,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 9.58,
+      "nopa_lachanika_chil_ha": 1.81
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2010,
+      "elies_chil_ha": 25.79,
+      "ampelia_chil_ha": 0.75,
+      "esperidoeidi_chil_ha": 7.64,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 5.04,
+      "nopa_lachanika_chil_ha": 3.55
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2011,
+      "elies_chil_ha": 25.92,
+      "ampelia_chil_ha": 0.74,
+      "esperidoeidi_chil_ha": 7.71,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 4.97,
+      "nopa_lachanika_chil_ha": 2.99
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2012,
+      "elies_chil_ha": 25.09,
+      "ampelia_chil_ha": 0.74,
+      "esperidoeidi_chil_ha": 7.74,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 4.87,
+      "nopa_lachanika_chil_ha": 3.01
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2013,
+      "elies_chil_ha": 25.09,
+      "ampelia_chil_ha": 0.81,
+      "esperidoeidi_chil_ha": 7.78,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 5.07,
+      "nopa_lachanika_chil_ha": 3.11
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2014,
+      "elies_chil_ha": 25.09,
+      "ampelia_chil_ha": 0.77,
+      "esperidoeidi_chil_ha": 7.38,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 5.17,
+      "nopa_lachanika_chil_ha": 3.22
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2015,
+      "elies_chil_ha": 22.7,
+      "ampelia_chil_ha": 0.76,
+      "esperidoeidi_chil_ha": 8.04,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.14,
+      "nopa_lachanika_chil_ha": 2.42
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2016,
+      "elies_chil_ha": 26.45,
+      "ampelia_chil_ha": 0.82,
+      "esperidoeidi_chil_ha": 7.01,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.23,
+      "nopa_lachanika_chil_ha": 2.63
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2017,
+      "elies_chil_ha": 29.35,
+      "ampelia_chil_ha": 0.85,
+      "esperidoeidi_chil_ha": 5.72,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.4,
+      "nopa_lachanika_chil_ha": 2.38
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2018,
+      "elies_chil_ha": 26.63,
+      "ampelia_chil_ha": 0.85,
+      "esperidoeidi_chil_ha": 7.09,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.53,
+      "nopa_lachanika_chil_ha": 2.33
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2019,
+      "elies_chil_ha": 26.67,
+      "ampelia_chil_ha": 0.85,
+      "esperidoeidi_chil_ha": 7.11,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.07,
+      "nopa_lachanika_chil_ha": 0.85
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2020,
+      "elies_chil_ha": 27.29,
+      "ampelia_chil_ha": 0.81,
+      "esperidoeidi_chil_ha": 6.32,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.71,
+      "nopa_lachanika_chil_ha": 0.82
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2021,
+      "elies_chil_ha": 25.47,
+      "ampelia_chil_ha": 0.81,
+      "esperidoeidi_chil_ha": 6.28,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.65,
+      "nopa_lachanika_chil_ha": 2.03
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2022,
+      "elies_chil_ha": 21.64,
+      "ampelia_chil_ha": 0.84,
+      "esperidoeidi_chil_ha": 6.37,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.85,
+      "nopa_lachanika_chil_ha": 1.15
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2023,
+      "elies_chil_ha": 20.61,
+      "ampelia_chil_ha": 0.39,
+      "esperidoeidi_chil_ha": 6.33,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.36,
+      "nopa_lachanika_chil_ha": 0.73
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2024,
+      "elies_chil_ha": 21.52,
+      "ampelia_chil_ha": 0.58,
+      "esperidoeidi_chil_ha": 6.64,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.59,
+      "nopa_lachanika_chil_ha": 1.09
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2010,
+      "elies_chil_ha": 29.75,
+      "ampelia_chil_ha": 3.55,
+      "esperidoeidi_chil_ha": 0.09,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 17.81,
+      "nopa_lachanika_chil_ha": 9.27
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2011,
+      "elies_chil_ha": 30.55,
+      "ampelia_chil_ha": 5.07,
+      "esperidoeidi_chil_ha": 0.09,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 16.83,
+      "nopa_lachanika_chil_ha": 8.33
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2012,
+      "elies_chil_ha": 32.63,
+      "ampelia_chil_ha": 4.54,
+      "esperidoeidi_chil_ha": 0.05,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 15.41,
+      "nopa_lachanika_chil_ha": 7.27
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2013,
+      "elies_chil_ha": 29.38,
+      "ampelia_chil_ha": 6.08,
+      "esperidoeidi_chil_ha": 0.03,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 16.2,
+      "nopa_lachanika_chil_ha": 7.07
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2014,
+      "elies_chil_ha": 30.77,
+      "ampelia_chil_ha": 5.77,
+      "esperidoeidi_chil_ha": 0.02,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 18.71,
+      "nopa_lachanika_chil_ha": 8.23
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2015,
+      "elies_chil_ha": 27.29,
+      "ampelia_chil_ha": 5.63,
+      "esperidoeidi_chil_ha": 0.03,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 20.39,
+      "nopa_lachanika_chil_ha": 8.42
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2016,
+      "elies_chil_ha": 27.33,
+      "ampelia_chil_ha": 7.18,
+      "esperidoeidi_chil_ha": 0.03,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 21.92,
+      "nopa_lachanika_chil_ha": 8.4
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2017,
+      "elies_chil_ha": 26.55,
+      "ampelia_chil_ha": 5.45,
+      "esperidoeidi_chil_ha": 0.04,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 22.85,
+      "nopa_lachanika_chil_ha": 8.69
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2018,
+      "elies_chil_ha": 25.76,
+      "ampelia_chil_ha": 5.45,
+      "esperidoeidi_chil_ha": 0.04,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 23.7,
+      "nopa_lachanika_chil_ha": 9.81
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2019,
+      "elies_chil_ha": 25.88,
+      "ampelia_chil_ha": 5.21,
+      "esperidoeidi_chil_ha": 0.04,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 24.96,
+      "nopa_lachanika_chil_ha": 8.82
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2020,
+      "elies_chil_ha": 25.4,
+      "ampelia_chil_ha": 7.12,
+      "esperidoeidi_chil_ha": 0.04,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 35.79,
+      "nopa_lachanika_chil_ha": 9.29
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2021,
+      "elies_chil_ha": 29.13,
+      "ampelia_chil_ha": 7,
+      "esperidoeidi_chil_ha": 0.04,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 28.07,
+      "nopa_lachanika_chil_ha": 7.93
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2022,
+      "elies_chil_ha": 26.84,
+      "ampelia_chil_ha": 6.3,
+      "esperidoeidi_chil_ha": 0.05,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 28.68,
+      "nopa_lachanika_chil_ha": 6.28
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2023,
+      "elies_chil_ha": 26.07,
+      "ampelia_chil_ha": 4.45,
+      "esperidoeidi_chil_ha": 0.05,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 28.8,
+      "nopa_lachanika_chil_ha": 6.37
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2024,
+      "elies_chil_ha": 27.4,
+      "ampelia_chil_ha": 4.74,
+      "esperidoeidi_chil_ha": 0.06,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 28.72,
+      "nopa_lachanika_chil_ha": 7.75
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2010,
+      "elies_chil_ha": 46.67,
+      "ampelia_chil_ha": 3.87,
+      "esperidoeidi_chil_ha": 1.16,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.49,
+      "nopa_lachanika_chil_ha": 2.26
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2011,
+      "elies_chil_ha": 48.9,
+      "ampelia_chil_ha": 5.17,
+      "esperidoeidi_chil_ha": 0.98,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.43,
+      "nopa_lachanika_chil_ha": 1.85
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2012,
+      "elies_chil_ha": 48.9,
+      "ampelia_chil_ha": 5.05,
+      "esperidoeidi_chil_ha": 0.98,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.44,
+      "nopa_lachanika_chil_ha": 1.82
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2013,
+      "elies_chil_ha": 42.53,
+      "ampelia_chil_ha": 4.39,
+      "esperidoeidi_chil_ha": 0.98,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.41,
+      "nopa_lachanika_chil_ha": 1.9
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2014,
+      "elies_chil_ha": 47.89,
+      "ampelia_chil_ha": 4.14,
+      "esperidoeidi_chil_ha": 0.92,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.36,
+      "nopa_lachanika_chil_ha": 1.89
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2015,
+      "elies_chil_ha": 47.6,
+      "ampelia_chil_ha": 5.06,
+      "esperidoeidi_chil_ha": 0.98,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.35,
+      "nopa_lachanika_chil_ha": 1.89
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2016,
+      "elies_chil_ha": 46.97,
+      "ampelia_chil_ha": 4.89,
+      "esperidoeidi_chil_ha": 0.86,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.23,
+      "nopa_lachanika_chil_ha": 1.84
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2017,
+      "elies_chil_ha": 48.09,
+      "ampelia_chil_ha": 5,
+      "esperidoeidi_chil_ha": 0.45,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.35,
+      "nopa_lachanika_chil_ha": 1.87
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2018,
+      "elies_chil_ha": 42.37,
+      "ampelia_chil_ha": 4.99,
+      "esperidoeidi_chil_ha": 0.75,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.14,
+      "nopa_lachanika_chil_ha": 1.55
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2019,
+      "elies_chil_ha": 45.03,
+      "ampelia_chil_ha": 4.99,
+      "esperidoeidi_chil_ha": 0.74,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.14,
+      "nopa_lachanika_chil_ha": 1.55
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2020,
+      "elies_chil_ha": 44.03,
+      "ampelia_chil_ha": 4.99,
+      "esperidoeidi_chil_ha": 0.73,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.13,
+      "nopa_lachanika_chil_ha": 1.53
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2021,
+      "elies_chil_ha": 32.87,
+      "ampelia_chil_ha": 3.16,
+      "esperidoeidi_chil_ha": 0.15,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.07,
+      "nopa_lachanika_chil_ha": 1.53
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2022,
+      "elies_chil_ha": 43.34,
+      "ampelia_chil_ha": 3.19,
+      "esperidoeidi_chil_ha": 0.66,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.12,
+      "nopa_lachanika_chil_ha": 1.26
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2023,
+      "elies_chil_ha": 43.47,
+      "ampelia_chil_ha": 3.15,
+      "esperidoeidi_chil_ha": 0.66,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.12,
+      "nopa_lachanika_chil_ha": 1.11
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2024,
+      "elies_chil_ha": 32.95,
+      "ampelia_chil_ha": 2.17,
+      "esperidoeidi_chil_ha": 0.1,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 0.15,
+      "nopa_lachanika_chil_ha": 0.17
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2010,
+      "elies_chil_ha": 97.9,
+      "ampelia_chil_ha": 16.99,
+      "esperidoeidi_chil_ha": 7.71,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.35,
+      "nopa_lachanika_chil_ha": 10.42
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2011,
+      "elies_chil_ha": 111.15,
+      "ampelia_chil_ha": 16.53,
+      "esperidoeidi_chil_ha": 8.65,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.23,
+      "nopa_lachanika_chil_ha": 11.1
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2012,
+      "elies_chil_ha": 111.06,
+      "ampelia_chil_ha": 15.91,
+      "esperidoeidi_chil_ha": 7.77,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.55,
+      "nopa_lachanika_chil_ha": 10.79
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2013,
+      "elies_chil_ha": 115.16,
+      "ampelia_chil_ha": 17.15,
+      "esperidoeidi_chil_ha": 8.19,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.61,
+      "nopa_lachanika_chil_ha": 11.84
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2014,
+      "elies_chil_ha": 96.95,
+      "ampelia_chil_ha": 15.93,
+      "esperidoeidi_chil_ha": 7.81,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.63,
+      "nopa_lachanika_chil_ha": 11.26
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2015,
+      "elies_chil_ha": 100.73,
+      "ampelia_chil_ha": 15.66,
+      "esperidoeidi_chil_ha": 8.35,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.5,
+      "nopa_lachanika_chil_ha": 11.58
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2016,
+      "elies_chil_ha": 101.74,
+      "ampelia_chil_ha": 12.87,
+      "esperidoeidi_chil_ha": 8.11,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 1.99,
+      "nopa_lachanika_chil_ha": 11.04
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2017,
+      "elies_chil_ha": 101.72,
+      "ampelia_chil_ha": 15.11,
+      "esperidoeidi_chil_ha": 8.82,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.21,
+      "nopa_lachanika_chil_ha": 11.1
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2018,
+      "elies_chil_ha": 101.56,
+      "ampelia_chil_ha": 14.57,
+      "esperidoeidi_chil_ha": 8.42,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.68,
+      "nopa_lachanika_chil_ha": 8.58
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2019,
+      "elies_chil_ha": 100.86,
+      "ampelia_chil_ha": 14.57,
+      "esperidoeidi_chil_ha": 8.35,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.18,
+      "nopa_lachanika_chil_ha": 7.27
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2020,
+      "elies_chil_ha": 102.98,
+      "ampelia_chil_ha": 14.56,
+      "esperidoeidi_chil_ha": 9.11,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.41,
+      "nopa_lachanika_chil_ha": 6.85
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2021,
+      "elies_chil_ha": 108.23,
+      "ampelia_chil_ha": 13.96,
+      "esperidoeidi_chil_ha": 9.64,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 2.79,
+      "nopa_lachanika_chil_ha": 7.03
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2022,
+      "elies_chil_ha": 97.73,
+      "ampelia_chil_ha": 10.3,
+      "esperidoeidi_chil_ha": 9.45,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.07,
+      "nopa_lachanika_chil_ha": 5.4
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2023,
+      "elies_chil_ha": 106.04,
+      "ampelia_chil_ha": 10.46,
+      "esperidoeidi_chil_ha": 9.82,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 3.34,
+      "nopa_lachanika_chil_ha": 5.89
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2024,
+      "elies_chil_ha": 109.64,
+      "ampelia_chil_ha": 9.71,
+      "esperidoeidi_chil_ha": 9.75,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 6.45,
+      "nopa_lachanika_chil_ha": 5.89
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2010,
+      "elies_chil_ha": 85.71,
+      "ampelia_chil_ha": 8.83,
+      "esperidoeidi_chil_ha": 0.64,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.31,
+      "nopa_lachanika_chil_ha": 12.05
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2011,
+      "elies_chil_ha": 97.74,
+      "ampelia_chil_ha": 7.11,
+      "esperidoeidi_chil_ha": 0.99,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.42,
+      "nopa_lachanika_chil_ha": 14.37
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2012,
+      "elies_chil_ha": 96.42,
+      "ampelia_chil_ha": 7.18,
+      "esperidoeidi_chil_ha": 0.99,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.43,
+      "nopa_lachanika_chil_ha": 12.99
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2013,
+      "elies_chil_ha": 98.87,
+      "ampelia_chil_ha": 7.41,
+      "esperidoeidi_chil_ha": 0.99,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.57,
+      "nopa_lachanika_chil_ha": 12.15
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2014,
+      "elies_chil_ha": 108.13,
+      "ampelia_chil_ha": 6.92,
+      "esperidoeidi_chil_ha": 0.99,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.63,
+      "nopa_lachanika_chil_ha": 12.7
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2015,
+      "elies_chil_ha": 113.83,
+      "ampelia_chil_ha": 7.35,
+      "esperidoeidi_chil_ha": 0.99,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.87,
+      "nopa_lachanika_chil_ha": 8.48
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2016,
+      "elies_chil_ha": 118.74,
+      "ampelia_chil_ha": 6.7,
+      "esperidoeidi_chil_ha": 0.46,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 6.15,
+      "nopa_lachanika_chil_ha": 8.85
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2017,
+      "elies_chil_ha": 103.46,
+      "ampelia_chil_ha": 6.16,
+      "esperidoeidi_chil_ha": 0.46,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 6.75,
+      "nopa_lachanika_chil_ha": 9.12
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2018,
+      "elies_chil_ha": 107.73,
+      "ampelia_chil_ha": 6.29,
+      "esperidoeidi_chil_ha": 0.42,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 7.49,
+      "nopa_lachanika_chil_ha": 8.59
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2019,
+      "elies_chil_ha": 91.39,
+      "ampelia_chil_ha": 6.07,
+      "esperidoeidi_chil_ha": 0.15,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 7.44,
+      "nopa_lachanika_chil_ha": 8.41
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2020,
+      "elies_chil_ha": 91.45,
+      "ampelia_chil_ha": 6.15,
+      "esperidoeidi_chil_ha": 0.15,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.09,
+      "nopa_lachanika_chil_ha": 8.43
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2021,
+      "elies_chil_ha": 74.36,
+      "ampelia_chil_ha": 4.88,
+      "esperidoeidi_chil_ha": 0.14,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 7.3,
+      "nopa_lachanika_chil_ha": 8.55
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2022,
+      "elies_chil_ha": 76.65,
+      "ampelia_chil_ha": 4.85,
+      "esperidoeidi_chil_ha": 0.13,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 7.6,
+      "nopa_lachanika_chil_ha": 6.86
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2023,
+      "elies_chil_ha": 80.46,
+      "ampelia_chil_ha": 7.14,
+      "esperidoeidi_chil_ha": 0.13,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 7.85,
+      "nopa_lachanika_chil_ha": 6.25
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2024,
+      "elies_chil_ha": 86.38,
+      "ampelia_chil_ha": 5.83,
+      "esperidoeidi_chil_ha": 0.13,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 8.76,
+      "nopa_lachanika_chil_ha": 6.45
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2010,
+      "elies_chil_ha": 200.46,
+      "ampelia_chil_ha": 25.41,
+      "esperidoeidi_chil_ha": 14.12,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 11.62,
+      "nopa_lachanika_chil_ha": 10.21
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2011,
+      "elies_chil_ha": 252.95,
+      "ampelia_chil_ha": 27,
+      "esperidoeidi_chil_ha": 24.9,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 9.77,
+      "nopa_lachanika_chil_ha": 14.92
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2012,
+      "elies_chil_ha": 246.38,
+      "ampelia_chil_ha": 25.52,
+      "esperidoeidi_chil_ha": 24.07,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 9.2,
+      "nopa_lachanika_chil_ha": 11.57
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2013,
+      "elies_chil_ha": 249.33,
+      "ampelia_chil_ha": 27.42,
+      "esperidoeidi_chil_ha": 11.52,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 9.9,
+      "nopa_lachanika_chil_ha": 12.6
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2014,
+      "elies_chil_ha": 249.33,
+      "ampelia_chil_ha": 27.47,
+      "esperidoeidi_chil_ha": 23.91,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 10.63,
+      "nopa_lachanika_chil_ha": 13.13
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2015,
+      "elies_chil_ha": 247.59,
+      "ampelia_chil_ha": 24.82,
+      "esperidoeidi_chil_ha": 24.22,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 10.15,
+      "nopa_lachanika_chil_ha": 8.1
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2016,
+      "elies_chil_ha": 242.23,
+      "ampelia_chil_ha": 24.07,
+      "esperidoeidi_chil_ha": 21.83,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 10.33,
+      "nopa_lachanika_chil_ha": 8.63
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2017,
+      "elies_chil_ha": 243.27,
+      "ampelia_chil_ha": 22.94,
+      "esperidoeidi_chil_ha": 21.06,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 10.46,
+      "nopa_lachanika_chil_ha": 9.39
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2018,
+      "elies_chil_ha": 248.04,
+      "ampelia_chil_ha": 23.47,
+      "esperidoeidi_chil_ha": 23.87,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 10.73,
+      "nopa_lachanika_chil_ha": 10.2
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2019,
+      "elies_chil_ha": 249.1,
+      "ampelia_chil_ha": 23.77,
+      "esperidoeidi_chil_ha": 22.81,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 10.53,
+      "nopa_lachanika_chil_ha": 7.91
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2020,
+      "elies_chil_ha": 237.41,
+      "ampelia_chil_ha": 23.8,
+      "esperidoeidi_chil_ha": 23.95,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 11.22,
+      "nopa_lachanika_chil_ha": 10.85
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2021,
+      "elies_chil_ha": 203.41,
+      "ampelia_chil_ha": 17.91,
+      "esperidoeidi_chil_ha": 19.39,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 9.52,
+      "nopa_lachanika_chil_ha": 9.23
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2022,
+      "elies_chil_ha": 192.62,
+      "ampelia_chil_ha": 17.31,
+      "esperidoeidi_chil_ha": 20.64,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 9.38,
+      "nopa_lachanika_chil_ha": 5.03
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2023,
+      "elies_chil_ha": 195.28,
+      "ampelia_chil_ha": 15.84,
+      "esperidoeidi_chil_ha": 20.45,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 9.2,
+      "nopa_lachanika_chil_ha": 3.52
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2024,
+      "elies_chil_ha": 205.76,
+      "ampelia_chil_ha": 21.52,
+      "esperidoeidi_chil_ha": 20.39,
+      "oporofora_kai_xiroi_karpoi_chil_ha": 10.48,
+      "nopa_lachanika_chil_ha": 4.06
+    }
+  ],
+  "meta": {
+    "title": "Εκτάσεις ελαιώνων, αμπελώνων και οπωρώνων ανά περιφέρεια (2010–2024) - Free Download",
+    "description": "Καλλιεργούμενες εκτάσεις (σε χιλιάδες εκτάρια) με ελιές, αμπέλια, εσπεριδοειδή, οπωροφόρα/ξηρούς καρπούς και νωπά λαχανικά ανά περιφέρεια (NUTS 2) της Ελλάδας και έτος (2010–2024), στοιχεία Eurostat. Contains 195 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Εκτάσεις ελαιώνων, αμπελώνων και οπωρώνων ανά περιφέρεια (2010–2024) | ListBase",
+    "seo_description": "Download Εκτάσεις ελαιώνων, αμπελώνων και οπωρώνων ανά περιφέρεια (2010–2024) — 195 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 195 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_cpshr/default/table"
+    ]
+  }
+}
