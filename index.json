@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-11-30T02:16:27.661Z",
-  "total_datasets": 546,
-  "total_records": 204808,
+  "generated": "2026-11-30T02:16:36.699Z",
+  "total_datasets": 547,
+  "total_records": 204873,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "finance",
@@ -2512,6 +2512,39 @@
         "xlsx": {
           "name": "el-fysika-katafygia_EL.xlsx",
           "size": 37570
+        }
+      }
+    },
+    {
+      "id": "el-kalypsi-gis-ana-perifereia",
+      "name": "Κάλυψη γης ανά περιφέρεια της Ελλάδας (2009–2022)",
+      "category": "environment",
+      "record_count": 65,
+      "columns": [
+        "perifereia",
+        "kodikos_nuts",
+        "etos",
+        "synoliki_ektasi_km2",
+        "techniti_epifaneia_pc",
+        "kalliergeies_pc",
+        "dasi_pc",
+        "thamnotopoi_pc",
+        "leimones_voskotopoi_pc",
+        "gymni_gi_pc",
+        "nera_pc",
+        "ygrotopoi_pc"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/lan_lcv_ovw/default/table",
+      "updated": "2026-11",
+      "size": 29311,
+      "files": {
+        "csv": {
+          "name": "el-kalypsi-gis-ana-perifereia_EL.csv",
+          "size": 8104
+        },
+        "xlsx": {
+          "name": "el-kalypsi-gis-ana-perifereia_EL.xlsx",
+          "size": 10653
         }
       }
     },
