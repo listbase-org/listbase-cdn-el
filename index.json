@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-01T02:10:43.159Z",
-  "total_datasets": 549,
-  "total_records": 205185,
+  "generated": "2026-12-01T02:10:52.231Z",
+  "total_datasets": 550,
+  "total_records": 205220,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -5813,6 +5813,31 @@
         "xlsx": {
           "name": "el-iroa-mnimeia_EL.xlsx",
           "size": 53442
+        }
+      }
+    },
+    {
+      "id": "el-polemoi-archaias-elladas",
+      "name": "Πόλεμοι στην αρχαία Ελλάδα",
+      "category": "history",
+      "record_count": 35,
+      "columns": [
+        "polemos",
+        "chronologia",
+        "periodos",
+        "perigrafi"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_πολέμων_στην_αρχαία_Ελλάδα",
+      "updated": "2026-12",
+      "size": 21379,
+      "files": {
+        "csv": {
+          "name": "el-polemoi-archaias-elladas_EL.csv",
+          "size": 16257
+        },
+        "xlsx": {
+          "name": "el-polemoi-archaias-elladas_EL.xlsx",
+          "size": 11536
         }
       }
     },
