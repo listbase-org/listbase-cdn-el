@@ -1,0 +1,1756 @@
+{
+  "id": "el-dynamikotita-touristikon-katalymaton-ana-perifereia",
+  "name": "Τουριστικά καταλύματα και κλίνες ανά περιφέρεια της Ελλάδας (2013–2025)",
+  "title": "Τουριστικά καταλύματα και κλίνες ανά περιφέρεια της Ελλάδας (2013–2025)",
+  "description": "Αριθμός ξενοδοχειακών μονάδων, κλινών ξενοδοχείων, καταλυμάτων διακοπών και λοιπών καταλυμάτων βραχυχρόνιας διαμονής, καθώς και συνόλου τουριστικών καταλυμάτων ανά περιφέρεια (NUTS 2) της Ελλάδας και έτος (2013–2025), στοιχεία Eurostat.",
+  "category": "tourism",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_cap_nuts2/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tour_cap_nuts2/default/table",
+  "updated": "2026-12",
+  "record_count": 169,
+  "columns": [
+    {
+      "key": "perifereia",
+      "label": "Perifereia",
+      "type": "string"
+    },
+    {
+      "key": "kodikos_nuts",
+      "label": "Kodikos Nuts",
+      "type": "string"
+    },
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "xenodocheia_monades",
+      "label": "Xenodocheia Monades",
+      "type": "number"
+    },
+    {
+      "key": "xenodocheia_klines",
+      "label": "Xenodocheia Klines",
+      "type": "number"
+    },
+    {
+      "key": "synolo_katalymaton_monades",
+      "label": "Synolo Katalymaton Monades",
+      "type": "number"
+    },
+    {
+      "key": "synolo_katalymaton_klines",
+      "label": "Synolo Katalymaton Klines",
+      "type": "number"
+    },
+    {
+      "key": "katalymata_vrachyprothesmis_diamonis_monades",
+      "label": "Katalymata Vrachyprothesmis Diamonis Monades",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2013,
+      "xenodocheia_monades": 648,
+      "xenodocheia_klines": 58673,
+      "synolo_katalymaton_monades": 1310,
+      "synolo_katalymaton_klines": 73400,
+      "katalymata_vrachyprothesmis_diamonis_monades": 651
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2014,
+      "xenodocheia_monades": 698,
+      "xenodocheia_klines": 61843,
+      "synolo_katalymaton_monades": 1378,
+      "synolo_katalymaton_klines": 75684,
+      "katalymata_vrachyprothesmis_diamonis_monades": 669
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2015,
+      "xenodocheia_monades": 677,
+      "xenodocheia_klines": 59443,
+      "synolo_katalymaton_monades": 1344,
+      "synolo_katalymaton_klines": 73360,
+      "katalymata_vrachyprothesmis_diamonis_monades": 656
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2016,
+      "xenodocheia_monades": 663,
+      "xenodocheia_klines": 59060,
+      "synolo_katalymaton_monades": 1352,
+      "synolo_katalymaton_klines": 73376,
+      "katalymata_vrachyprothesmis_diamonis_monades": 678
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2017,
+      "xenodocheia_monades": 645,
+      "xenodocheia_klines": 58932,
+      "synolo_katalymaton_monades": 1360,
+      "synolo_katalymaton_klines": 73745,
+      "katalymata_vrachyprothesmis_diamonis_monades": 704
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2018,
+      "xenodocheia_monades": 647,
+      "xenodocheia_klines": 60249,
+      "synolo_katalymaton_monades": 1438,
+      "synolo_katalymaton_klines": 75932,
+      "katalymata_vrachyprothesmis_diamonis_monades": 782
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2019,
+      "xenodocheia_monades": 673,
+      "xenodocheia_klines": 62755,
+      "synolo_katalymaton_monades": 1435,
+      "synolo_katalymaton_klines": 77408,
+      "katalymata_vrachyprothesmis_diamonis_monades": 755
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2020,
+      "xenodocheia_monades": 619,
+      "xenodocheia_klines": 59096,
+      "synolo_katalymaton_monades": 1041,
+      "synolo_katalymaton_klines": 68546,
+      "katalymata_vrachyprothesmis_diamonis_monades": 415
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2021,
+      "xenodocheia_monades": 513,
+      "xenodocheia_klines": 53705,
+      "synolo_katalymaton_monades": 956,
+      "synolo_katalymaton_klines": 64258,
+      "katalymata_vrachyprothesmis_diamonis_monades": 439
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2022,
+      "xenodocheia_monades": 720,
+      "xenodocheia_klines": 68066,
+      "synolo_katalymaton_monades": 1186,
+      "synolo_katalymaton_klines": 79856,
+      "katalymata_vrachyprothesmis_diamonis_monades": 456
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2023,
+      "xenodocheia_monades": 742,
+      "xenodocheia_klines": 68933,
+      "synolo_katalymaton_monades": 1186,
+      "synolo_katalymaton_klines": 79929,
+      "katalymata_vrachyprothesmis_diamonis_monades": 434
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2024,
+      "xenodocheia_monades": 786,
+      "xenodocheia_klines": 72681,
+      "synolo_katalymaton_monades": 1229,
+      "synolo_katalymaton_klines": 82432,
+      "katalymata_vrachyprothesmis_diamonis_monades": 433
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2025,
+      "xenodocheia_monades": 794,
+      "xenodocheia_klines": 73853,
+      "synolo_katalymaton_monades": 1256,
+      "synolo_katalymaton_klines": 84007,
+      "katalymata_vrachyprothesmis_diamonis_monades": 454
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2013,
+      "xenodocheia_monades": 395,
+      "xenodocheia_klines": 22273,
+      "synolo_katalymaton_monades": 1368,
+      "synolo_katalymaton_klines": 35561,
+      "katalymata_vrachyprothesmis_diamonis_monades": 973
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2014,
+      "xenodocheia_monades": 425,
+      "xenodocheia_klines": 23099,
+      "synolo_katalymaton_monades": 1404,
+      "synolo_katalymaton_klines": 37523,
+      "katalymata_vrachyprothesmis_diamonis_monades": 979
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2015,
+      "xenodocheia_monades": 423,
+      "xenodocheia_klines": 22986,
+      "synolo_katalymaton_monades": 1411,
+      "synolo_katalymaton_klines": 37448,
+      "katalymata_vrachyprothesmis_diamonis_monades": 988
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2016,
+      "xenodocheia_monades": 414,
+      "xenodocheia_klines": 22820,
+      "synolo_katalymaton_monades": 1406,
+      "synolo_katalymaton_klines": 37387,
+      "katalymata_vrachyprothesmis_diamonis_monades": 992
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2017,
+      "xenodocheia_monades": 386,
+      "xenodocheia_klines": 22139,
+      "synolo_katalymaton_monades": 1408,
+      "synolo_katalymaton_klines": 37229,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1022
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2018,
+      "xenodocheia_monades": 387,
+      "xenodocheia_klines": 22153,
+      "synolo_katalymaton_monades": 1378,
+      "synolo_katalymaton_klines": 37158,
+      "katalymata_vrachyprothesmis_diamonis_monades": 990
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2019,
+      "xenodocheia_monades": 389,
+      "xenodocheia_klines": 22702,
+      "synolo_katalymaton_monades": 1351,
+      "synolo_katalymaton_klines": 37349,
+      "katalymata_vrachyprothesmis_diamonis_monades": 961
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2020,
+      "xenodocheia_monades": 254,
+      "xenodocheia_klines": 13733,
+      "synolo_katalymaton_monades": 829,
+      "synolo_katalymaton_klines": 21952,
+      "katalymata_vrachyprothesmis_diamonis_monades": 575
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2021,
+      "xenodocheia_monades": 254,
+      "xenodocheia_klines": 16816,
+      "synolo_katalymaton_monades": 889,
+      "synolo_katalymaton_klines": 26753,
+      "katalymata_vrachyprothesmis_diamonis_monades": 635
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2022,
+      "xenodocheia_monades": 407,
+      "xenodocheia_klines": 24065,
+      "synolo_katalymaton_monades": 1053,
+      "synolo_katalymaton_klines": 34457,
+      "katalymata_vrachyprothesmis_diamonis_monades": 645
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2023,
+      "xenodocheia_monades": 400,
+      "xenodocheia_klines": 23969,
+      "synolo_katalymaton_monades": 1012,
+      "synolo_katalymaton_klines": 33992,
+      "katalymata_vrachyprothesmis_diamonis_monades": 611
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2024,
+      "xenodocheia_monades": 390,
+      "xenodocheia_klines": 23291,
+      "synolo_katalymaton_monades": 1007,
+      "synolo_katalymaton_klines": 33412,
+      "katalymata_vrachyprothesmis_diamonis_monades": 616
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2025,
+      "xenodocheia_monades": 390,
+      "xenodocheia_klines": 23243,
+      "synolo_katalymaton_monades": 1007,
+      "synolo_katalymaton_klines": 33732,
+      "katalymata_vrachyprothesmis_diamonis_monades": 615
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2013,
+      "xenodocheia_monades": 2072,
+      "xenodocheia_klines": 192969,
+      "synolo_katalymaton_monades": 8993,
+      "synolo_katalymaton_klines": 304247,
+      "katalymata_vrachyprothesmis_diamonis_monades": 6888
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2014,
+      "xenodocheia_monades": 2127,
+      "xenodocheia_klines": 197895,
+      "synolo_katalymaton_monades": 8504,
+      "synolo_katalymaton_klines": 306479,
+      "katalymata_vrachyprothesmis_diamonis_monades": 6343
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2015,
+      "xenodocheia_monades": 2138,
+      "xenodocheia_klines": 200403,
+      "synolo_katalymaton_monades": 8621,
+      "synolo_katalymaton_klines": 310978,
+      "katalymata_vrachyprothesmis_diamonis_monades": 6449
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2016,
+      "xenodocheia_monades": 2112,
+      "xenodocheia_klines": 198145,
+      "synolo_katalymaton_monades": 8732,
+      "synolo_katalymaton_klines": 311132,
+      "katalymata_vrachyprothesmis_diamonis_monades": 6587
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2017,
+      "xenodocheia_monades": 2090,
+      "xenodocheia_klines": 198441,
+      "synolo_katalymaton_monades": 8846,
+      "synolo_katalymaton_klines": 313373,
+      "katalymata_vrachyprothesmis_diamonis_monades": 6725
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2018,
+      "xenodocheia_monades": 2054,
+      "xenodocheia_klines": 206541,
+      "synolo_katalymaton_monades": 9419,
+      "synolo_katalymaton_klines": 330547,
+      "katalymata_vrachyprothesmis_diamonis_monades": 7339
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2019,
+      "xenodocheia_monades": 2113,
+      "xenodocheia_klines": 218601,
+      "synolo_katalymaton_monades": 9395,
+      "synolo_katalymaton_klines": 341752,
+      "katalymata_vrachyprothesmis_diamonis_monades": 7254
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2020,
+      "xenodocheia_monades": 1427,
+      "xenodocheia_klines": 146727,
+      "synolo_katalymaton_monades": 4794,
+      "synolo_katalymaton_klines": 208830,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3351
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2021,
+      "xenodocheia_monades": 1326,
+      "xenodocheia_klines": 175854,
+      "synolo_katalymaton_monades": 5262,
+      "synolo_katalymaton_klines": 239689,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3920
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2022,
+      "xenodocheia_monades": 2300,
+      "xenodocheia_klines": 239557,
+      "synolo_katalymaton_monades": 6527,
+      "synolo_katalymaton_klines": 306033,
+      "katalymata_vrachyprothesmis_diamonis_monades": 4197
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2023,
+      "xenodocheia_monades": 2242,
+      "xenodocheia_klines": 237195,
+      "synolo_katalymaton_monades": 6275,
+      "synolo_katalymaton_klines": 297015,
+      "katalymata_vrachyprothesmis_diamonis_monades": 4006
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2024,
+      "xenodocheia_monades": 2268,
+      "xenodocheia_klines": 239515,
+      "synolo_katalymaton_monades": 6301,
+      "synolo_katalymaton_klines": 299821,
+      "katalymata_vrachyprothesmis_diamonis_monades": 4006
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2025,
+      "xenodocheia_monades": 2317,
+      "xenodocheia_klines": 243554,
+      "synolo_katalymaton_monades": 6256,
+      "synolo_katalymaton_klines": 304581,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3911
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2013,
+      "xenodocheia_monades": 1539,
+      "xenodocheia_klines": 166155,
+      "synolo_katalymaton_monades": 4228,
+      "synolo_katalymaton_klines": 209736,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2674
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2014,
+      "xenodocheia_monades": 1605,
+      "xenodocheia_klines": 171203,
+      "synolo_katalymaton_monades": 4446,
+      "synolo_katalymaton_klines": 221221,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2825
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2015,
+      "xenodocheia_monades": 1599,
+      "xenodocheia_klines": 171261,
+      "synolo_katalymaton_monades": 4618,
+      "synolo_katalymaton_klines": 223522,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3003
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2016,
+      "xenodocheia_monades": 1583,
+      "xenodocheia_klines": 172246,
+      "synolo_katalymaton_monades": 4696,
+      "synolo_katalymaton_klines": 226161,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3097
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2017,
+      "xenodocheia_monades": 1584,
+      "xenodocheia_klines": 172593,
+      "synolo_katalymaton_monades": 4756,
+      "synolo_katalymaton_klines": 227236,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3157
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2018,
+      "xenodocheia_monades": 1576,
+      "xenodocheia_klines": 177069,
+      "synolo_katalymaton_monades": 5002,
+      "synolo_katalymaton_klines": 235740,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3411
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2019,
+      "xenodocheia_monades": 1611,
+      "xenodocheia_klines": 184221,
+      "synolo_katalymaton_monades": 5016,
+      "synolo_katalymaton_klines": 242707,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3390
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2020,
+      "xenodocheia_monades": 1075,
+      "xenodocheia_klines": 136526,
+      "synolo_katalymaton_monades": 2907,
+      "synolo_katalymaton_klines": 168676,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1824
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2021,
+      "xenodocheia_monades": 1051,
+      "xenodocheia_klines": 155454,
+      "synolo_katalymaton_monades": 3500,
+      "synolo_katalymaton_klines": 197117,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2439
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2022,
+      "xenodocheia_monades": 1755,
+      "xenodocheia_klines": 201576,
+      "synolo_katalymaton_monades": 4296,
+      "synolo_katalymaton_klines": 244522,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2526
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2023,
+      "xenodocheia_monades": 1741,
+      "xenodocheia_klines": 200981,
+      "synolo_katalymaton_monades": 4133,
+      "synolo_katalymaton_klines": 240502,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2377
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2024,
+      "xenodocheia_monades": 1734,
+      "xenodocheia_klines": 202098,
+      "synolo_katalymaton_monades": 4315,
+      "synolo_katalymaton_klines": 243933,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2566
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2025,
+      "xenodocheia_monades": 1739,
+      "xenodocheia_klines": 203728,
+      "synolo_katalymaton_monades": 4285,
+      "synolo_katalymaton_klines": 246002,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2532
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2013,
+      "xenodocheia_monades": 384,
+      "xenodocheia_klines": 21388,
+      "synolo_katalymaton_monades": 1121,
+      "synolo_katalymaton_klines": 38186,
+      "katalymata_vrachyprothesmis_diamonis_monades": 721
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2014,
+      "xenodocheia_monades": 403,
+      "xenodocheia_klines": 21896,
+      "synolo_katalymaton_monades": 1385,
+      "synolo_katalymaton_klines": 42403,
+      "katalymata_vrachyprothesmis_diamonis_monades": 966
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2015,
+      "xenodocheia_monades": 401,
+      "xenodocheia_klines": 21871,
+      "synolo_katalymaton_monades": 1421,
+      "synolo_katalymaton_klines": 43022,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1004
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2016,
+      "xenodocheia_monades": 393,
+      "xenodocheia_klines": 21747,
+      "synolo_katalymaton_monades": 1442,
+      "synolo_katalymaton_klines": 43441,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1032
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2017,
+      "xenodocheia_monades": 382,
+      "xenodocheia_klines": 21781,
+      "synolo_katalymaton_monades": 1439,
+      "synolo_katalymaton_klines": 43809,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1040
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2018,
+      "xenodocheia_monades": 382,
+      "xenodocheia_klines": 22107,
+      "synolo_katalymaton_monades": 1552,
+      "synolo_katalymaton_klines": 44842,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1157
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2019,
+      "xenodocheia_monades": 386,
+      "xenodocheia_klines": 22479,
+      "synolo_katalymaton_monades": 1544,
+      "synolo_katalymaton_klines": 44979,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1145
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2020,
+      "xenodocheia_monades": 333,
+      "xenodocheia_klines": 20362,
+      "synolo_katalymaton_monades": 1065,
+      "synolo_katalymaton_klines": 37565,
+      "katalymata_vrachyprothesmis_diamonis_monades": 719
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2021,
+      "xenodocheia_monades": 258,
+      "xenodocheia_klines": 17904,
+      "synolo_katalymaton_monades": 1126,
+      "synolo_katalymaton_klines": 35100,
+      "katalymata_vrachyprothesmis_diamonis_monades": 858
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2022,
+      "xenodocheia_monades": 386,
+      "xenodocheia_klines": 22744,
+      "synolo_katalymaton_monades": 1331,
+      "synolo_katalymaton_klines": 43138,
+      "katalymata_vrachyprothesmis_diamonis_monades": 928
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2023,
+      "xenodocheia_monades": 374,
+      "xenodocheia_klines": 22477,
+      "synolo_katalymaton_monades": 1277,
+      "synolo_katalymaton_klines": 39786,
+      "katalymata_vrachyprothesmis_diamonis_monades": 886
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2024,
+      "xenodocheia_monades": 380,
+      "xenodocheia_klines": 22627,
+      "synolo_katalymaton_monades": 1303,
+      "synolo_katalymaton_klines": 39456,
+      "katalymata_vrachyprothesmis_diamonis_monades": 909
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2025,
+      "xenodocheia_monades": 384,
+      "xenodocheia_klines": 22795,
+      "synolo_katalymaton_monades": 1317,
+      "synolo_katalymaton_klines": 40628,
+      "katalymata_vrachyprothesmis_diamonis_monades": 917
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2013,
+      "xenodocheia_monades": 1184,
+      "xenodocheia_klines": 86090,
+      "synolo_katalymaton_monades": 4764,
+      "synolo_katalymaton_klines": 165933,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3509
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2014,
+      "xenodocheia_monades": 1235,
+      "xenodocheia_klines": 89596,
+      "synolo_katalymaton_monades": 4733,
+      "synolo_katalymaton_klines": 170507,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3423
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2015,
+      "xenodocheia_monades": 1238,
+      "xenodocheia_klines": 90669,
+      "synolo_katalymaton_monades": 4826,
+      "synolo_katalymaton_klines": 172777,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3514
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2016,
+      "xenodocheia_monades": 1214,
+      "xenodocheia_klines": 90127,
+      "synolo_katalymaton_monades": 4921,
+      "synolo_katalymaton_klines": 174453,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3632
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2017,
+      "xenodocheia_monades": 1195,
+      "xenodocheia_klines": 90024,
+      "synolo_katalymaton_monades": 4941,
+      "synolo_katalymaton_klines": 174071,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3673
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2018,
+      "xenodocheia_monades": 1180,
+      "xenodocheia_klines": 91037,
+      "synolo_katalymaton_monades": 5313,
+      "synolo_katalymaton_klines": 180764,
+      "katalymata_vrachyprothesmis_diamonis_monades": 4064
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2019,
+      "xenodocheia_monades": 1187,
+      "xenodocheia_klines": 92426,
+      "synolo_katalymaton_monades": 5313,
+      "synolo_katalymaton_klines": 182082,
+      "katalymata_vrachyprothesmis_diamonis_monades": 4057
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2020,
+      "xenodocheia_monades": 938,
+      "xenodocheia_klines": 70704,
+      "synolo_katalymaton_monades": 3415,
+      "synolo_katalymaton_klines": 132135,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2429
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2021,
+      "xenodocheia_monades": 779,
+      "xenodocheia_klines": 72604,
+      "synolo_katalymaton_monades": 3710,
+      "synolo_katalymaton_klines": 142003,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2887
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2022,
+      "xenodocheia_monades": 1211,
+      "xenodocheia_klines": 96519,
+      "synolo_katalymaton_monades": 4420,
+      "synolo_katalymaton_klines": 174447,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3142
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2023,
+      "xenodocheia_monades": 1137,
+      "xenodocheia_klines": 94352,
+      "synolo_katalymaton_monades": 4236,
+      "synolo_katalymaton_klines": 168476,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3032
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2024,
+      "xenodocheia_monades": 1195,
+      "xenodocheia_klines": 97194,
+      "synolo_katalymaton_monades": 4215,
+      "synolo_katalymaton_klines": 170358,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2955
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2025,
+      "xenodocheia_monades": 1197,
+      "xenodocheia_klines": 98170,
+      "synolo_katalymaton_monades": 4235,
+      "synolo_katalymaton_klines": 173562,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2969
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2013,
+      "xenodocheia_monades": 124,
+      "xenodocheia_klines": 5864,
+      "synolo_katalymaton_monades": 238,
+      "synolo_katalymaton_klines": 7650,
+      "katalymata_vrachyprothesmis_diamonis_monades": 114
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2014,
+      "xenodocheia_monades": 138,
+      "xenodocheia_klines": 6310,
+      "synolo_katalymaton_monades": 253,
+      "synolo_katalymaton_klines": 7960,
+      "katalymata_vrachyprothesmis_diamonis_monades": 115
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2015,
+      "xenodocheia_monades": 138,
+      "xenodocheia_klines": 6165,
+      "synolo_katalymaton_monades": 248,
+      "synolo_katalymaton_klines": 7746,
+      "katalymata_vrachyprothesmis_diamonis_monades": 110
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2016,
+      "xenodocheia_monades": 132,
+      "xenodocheia_klines": 6009,
+      "synolo_katalymaton_monades": 246,
+      "synolo_katalymaton_klines": 7642,
+      "katalymata_vrachyprothesmis_diamonis_monades": 114
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2017,
+      "xenodocheia_monades": 127,
+      "xenodocheia_klines": 6672,
+      "synolo_katalymaton_monades": 242,
+      "synolo_katalymaton_klines": 8322,
+      "katalymata_vrachyprothesmis_diamonis_monades": 115
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2018,
+      "xenodocheia_monades": 119,
+      "xenodocheia_klines": 5904,
+      "synolo_katalymaton_monades": 219,
+      "synolo_katalymaton_klines": 7468,
+      "katalymata_vrachyprothesmis_diamonis_monades": 100
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2019,
+      "xenodocheia_monades": 121,
+      "xenodocheia_klines": 6181,
+      "synolo_katalymaton_monades": 198,
+      "synolo_katalymaton_klines": 7353,
+      "katalymata_vrachyprothesmis_diamonis_monades": 77
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2020,
+      "xenodocheia_monades": 103,
+      "xenodocheia_klines": 4875,
+      "synolo_katalymaton_monades": 155,
+      "synolo_katalymaton_klines": 5726,
+      "katalymata_vrachyprothesmis_diamonis_monades": 52
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2021,
+      "xenodocheia_monades": 70,
+      "xenodocheia_klines": 4079,
+      "synolo_katalymaton_monades": 112,
+      "synolo_katalymaton_klines": 4739,
+      "katalymata_vrachyprothesmis_diamonis_monades": 42
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2022,
+      "xenodocheia_monades": 129,
+      "xenodocheia_klines": 6589,
+      "synolo_katalymaton_monades": 175,
+      "synolo_katalymaton_klines": 7378,
+      "katalymata_vrachyprothesmis_diamonis_monades": 46
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2023,
+      "xenodocheia_monades": 118,
+      "xenodocheia_klines": 5686,
+      "synolo_katalymaton_monades": 159,
+      "synolo_katalymaton_klines": 6388,
+      "katalymata_vrachyprothesmis_diamonis_monades": 41
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2024,
+      "xenodocheia_monades": 114,
+      "xenodocheia_klines": 5774,
+      "synolo_katalymaton_monades": 161,
+      "synolo_katalymaton_klines": 6553,
+      "katalymata_vrachyprothesmis_diamonis_monades": 47
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2025,
+      "xenodocheia_monades": 113,
+      "xenodocheia_klines": 5686,
+      "synolo_katalymaton_monades": 161,
+      "synolo_katalymaton_klines": 6497,
+      "katalymata_vrachyprothesmis_diamonis_monades": 48
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2013,
+      "xenodocheia_monades": 380,
+      "xenodocheia_klines": 15225,
+      "synolo_katalymaton_monades": 1611,
+      "synolo_katalymaton_klines": 34297,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1216
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2014,
+      "xenodocheia_monades": 395,
+      "xenodocheia_klines": 15932,
+      "synolo_katalymaton_monades": 1601,
+      "synolo_katalymaton_klines": 36271,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1191
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2015,
+      "xenodocheia_monades": 406,
+      "xenodocheia_klines": 16318,
+      "synolo_katalymaton_monades": 1623,
+      "synolo_katalymaton_klines": 36673,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1202
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2016,
+      "xenodocheia_monades": 415,
+      "xenodocheia_klines": 16320,
+      "synolo_katalymaton_monades": 1672,
+      "synolo_katalymaton_klines": 37396,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1242
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2017,
+      "xenodocheia_monades": 412,
+      "xenodocheia_klines": 16940,
+      "synolo_katalymaton_monades": 1693,
+      "synolo_katalymaton_klines": 38468,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1265
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2018,
+      "xenodocheia_monades": 421,
+      "xenodocheia_klines": 16697,
+      "synolo_katalymaton_monades": 1741,
+      "synolo_katalymaton_klines": 38731,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1306
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2019,
+      "xenodocheia_monades": 430,
+      "xenodocheia_klines": 17268,
+      "synolo_katalymaton_monades": 1730,
+      "synolo_katalymaton_klines": 39152,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1285
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2020,
+      "xenodocheia_monades": 377,
+      "xenodocheia_klines": 15433,
+      "synolo_katalymaton_monades": 1215,
+      "synolo_katalymaton_klines": 30683,
+      "katalymata_vrachyprothesmis_diamonis_monades": 827
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2021,
+      "xenodocheia_monades": 263,
+      "xenodocheia_klines": 13392,
+      "synolo_katalymaton_monades": 1049,
+      "synolo_katalymaton_klines": 28012,
+      "katalymata_vrachyprothesmis_diamonis_monades": 777
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2022,
+      "xenodocheia_monades": 446,
+      "xenodocheia_klines": 19095,
+      "synolo_katalymaton_monades": 1270,
+      "synolo_katalymaton_klines": 35294,
+      "katalymata_vrachyprothesmis_diamonis_monades": 808
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2023,
+      "xenodocheia_monades": 416,
+      "xenodocheia_klines": 18573,
+      "synolo_katalymaton_monades": 1148,
+      "synolo_katalymaton_klines": 32768,
+      "katalymata_vrachyprothesmis_diamonis_monades": 715
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2024,
+      "xenodocheia_monades": 423,
+      "xenodocheia_klines": 18322,
+      "synolo_katalymaton_monades": 1130,
+      "synolo_katalymaton_klines": 32002,
+      "katalymata_vrachyprothesmis_diamonis_monades": 689
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2025,
+      "xenodocheia_monades": 428,
+      "xenodocheia_klines": 18471,
+      "synolo_katalymaton_monades": 1190,
+      "synolo_katalymaton_klines": 33211,
+      "katalymata_vrachyprothesmis_diamonis_monades": 746
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2013,
+      "xenodocheia_monades": 575,
+      "xenodocheia_klines": 28563,
+      "synolo_katalymaton_monades": 2253,
+      "synolo_katalymaton_klines": 53327,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1665
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2014,
+      "xenodocheia_monades": 627,
+      "xenodocheia_klines": 30324,
+      "synolo_katalymaton_monades": 2306,
+      "synolo_katalymaton_klines": 57663,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1663
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2015,
+      "xenodocheia_monades": 627,
+      "xenodocheia_klines": 30220,
+      "synolo_katalymaton_monades": 2329,
+      "synolo_katalymaton_klines": 57941,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1686
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2016,
+      "xenodocheia_monades": 618,
+      "xenodocheia_klines": 30211,
+      "synolo_katalymaton_monades": 2331,
+      "synolo_katalymaton_klines": 58034,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1698
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2017,
+      "xenodocheia_monades": 570,
+      "xenodocheia_klines": 29151,
+      "synolo_katalymaton_monades": 2296,
+      "synolo_katalymaton_klines": 56983,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1713
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2018,
+      "xenodocheia_monades": 564,
+      "xenodocheia_klines": 29221,
+      "synolo_katalymaton_monades": 2330,
+      "synolo_katalymaton_klines": 59121,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1752
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2019,
+      "xenodocheia_monades": 569,
+      "xenodocheia_klines": 29311,
+      "synolo_katalymaton_monades": 2311,
+      "synolo_katalymaton_klines": 58944,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1728
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2020,
+      "xenodocheia_monades": 453,
+      "xenodocheia_klines": 23812,
+      "synolo_katalymaton_monades": 1520,
+      "synolo_katalymaton_klines": 44071,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1056
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2021,
+      "xenodocheia_monades": 386,
+      "xenodocheia_klines": 21730,
+      "synolo_katalymaton_monades": 1451,
+      "synolo_katalymaton_klines": 41396,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1055
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2022,
+      "xenodocheia_monades": 580,
+      "xenodocheia_klines": 29884,
+      "synolo_katalymaton_monades": 1724,
+      "synolo_katalymaton_klines": 51092,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1130
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2023,
+      "xenodocheia_monades": 576,
+      "xenodocheia_klines": 29255,
+      "synolo_katalymaton_monades": 1611,
+      "synolo_katalymaton_klines": 48122,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1021
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2024,
+      "xenodocheia_monades": 554,
+      "xenodocheia_klines": 28915,
+      "synolo_katalymaton_monades": 1558,
+      "synolo_katalymaton_klines": 47545,
+      "katalymata_vrachyprothesmis_diamonis_monades": 990
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2025,
+      "xenodocheia_monades": 557,
+      "xenodocheia_klines": 29398,
+      "synolo_katalymaton_monades": 1579,
+      "synolo_katalymaton_klines": 48800,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1008
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2013,
+      "xenodocheia_monades": 916,
+      "xenodocheia_klines": 89917,
+      "synolo_katalymaton_monades": 3780,
+      "synolo_katalymaton_klines": 138856,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2841
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2014,
+      "xenodocheia_monades": 932,
+      "xenodocheia_klines": 91130,
+      "synolo_katalymaton_monades": 4354,
+      "synolo_katalymaton_klines": 146912,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3399
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2015,
+      "xenodocheia_monades": 940,
+      "xenodocheia_klines": 92570,
+      "synolo_katalymaton_monades": 4470,
+      "synolo_katalymaton_klines": 149344,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3506
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2016,
+      "xenodocheia_monades": 933,
+      "xenodocheia_klines": 91840,
+      "synolo_katalymaton_monades": 4564,
+      "synolo_katalymaton_klines": 150393,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3607
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2017,
+      "xenodocheia_monades": 934,
+      "xenodocheia_klines": 92612,
+      "synolo_katalymaton_monades": 4684,
+      "synolo_katalymaton_klines": 153094,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3726
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2018,
+      "xenodocheia_monades": 931,
+      "xenodocheia_klines": 94533,
+      "synolo_katalymaton_monades": 5223,
+      "synolo_katalymaton_klines": 162539,
+      "katalymata_vrachyprothesmis_diamonis_monades": 4269
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2019,
+      "xenodocheia_monades": 956,
+      "xenodocheia_klines": 98629,
+      "synolo_katalymaton_monades": 5226,
+      "synolo_katalymaton_klines": 166065,
+      "katalymata_vrachyprothesmis_diamonis_monades": 4248
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2020,
+      "xenodocheia_monades": 651,
+      "xenodocheia_klines": 62133,
+      "synolo_katalymaton_monades": 3076,
+      "synolo_katalymaton_klines": 106705,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2410
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2021,
+      "xenodocheia_monades": 661,
+      "xenodocheia_klines": 78363,
+      "synolo_katalymaton_monades": 3644,
+      "synolo_katalymaton_klines": 128039,
+      "katalymata_vrachyprothesmis_diamonis_monades": 2972
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2022,
+      "xenodocheia_monades": 1012,
+      "xenodocheia_klines": 106653,
+      "synolo_katalymaton_monades": 4853,
+      "synolo_katalymaton_klines": 159790,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3820
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2023,
+      "xenodocheia_monades": 989,
+      "xenodocheia_klines": 107952,
+      "synolo_katalymaton_monades": 4527,
+      "synolo_katalymaton_klines": 155968,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3518
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2024,
+      "xenodocheia_monades": 1009,
+      "xenodocheia_klines": 106828,
+      "synolo_katalymaton_monades": 4582,
+      "synolo_katalymaton_klines": 156006,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3553
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2025,
+      "xenodocheia_monades": 1022,
+      "xenodocheia_klines": 108691,
+      "synolo_katalymaton_monades": 4566,
+      "synolo_katalymaton_klines": 158878,
+      "katalymata_vrachyprothesmis_diamonis_monades": 3526
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2013,
+      "xenodocheia_monades": 270,
+      "xenodocheia_klines": 18778,
+      "synolo_katalymaton_monades": 506,
+      "synolo_katalymaton_klines": 27438,
+      "katalymata_vrachyprothesmis_diamonis_monades": 214
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2014,
+      "xenodocheia_monades": 287,
+      "xenodocheia_klines": 20167,
+      "synolo_katalymaton_monades": 546,
+      "synolo_katalymaton_klines": 29856,
+      "katalymata_vrachyprothesmis_diamonis_monades": 235
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2015,
+      "xenodocheia_monades": 280,
+      "xenodocheia_klines": 19569,
+      "synolo_katalymaton_monades": 538,
+      "synolo_katalymaton_klines": 29267,
+      "katalymata_vrachyprothesmis_diamonis_monades": 234
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2016,
+      "xenodocheia_monades": 277,
+      "xenodocheia_klines": 19312,
+      "synolo_katalymaton_monades": 537,
+      "synolo_katalymaton_klines": 28926,
+      "katalymata_vrachyprothesmis_diamonis_monades": 236
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2017,
+      "xenodocheia_monades": 267,
+      "xenodocheia_klines": 18740,
+      "synolo_katalymaton_monades": 530,
+      "synolo_katalymaton_klines": 28390,
+      "katalymata_vrachyprothesmis_diamonis_monades": 239
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2018,
+      "xenodocheia_monades": 265,
+      "xenodocheia_klines": 18396,
+      "synolo_katalymaton_monades": 542,
+      "synolo_katalymaton_klines": 27196,
+      "katalymata_vrachyprothesmis_diamonis_monades": 255
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2019,
+      "xenodocheia_monades": 271,
+      "xenodocheia_klines": 18946,
+      "synolo_katalymaton_monades": 531,
+      "synolo_katalymaton_klines": 27841,
+      "katalymata_vrachyprothesmis_diamonis_monades": 238
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2020,
+      "xenodocheia_monades": 235,
+      "xenodocheia_klines": 17005,
+      "synolo_katalymaton_monades": 392,
+      "synolo_katalymaton_klines": 21825,
+      "katalymata_vrachyprothesmis_diamonis_monades": 147
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2021,
+      "xenodocheia_monades": 168,
+      "xenodocheia_klines": 15218,
+      "synolo_katalymaton_monades": 325,
+      "synolo_katalymaton_klines": 20122,
+      "katalymata_vrachyprothesmis_diamonis_monades": 146
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2022,
+      "xenodocheia_monades": 296,
+      "xenodocheia_klines": 20825,
+      "synolo_katalymaton_monades": 461,
+      "synolo_katalymaton_klines": 28322,
+      "katalymata_vrachyprothesmis_diamonis_monades": 143
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2023,
+      "xenodocheia_monades": 282,
+      "xenodocheia_klines": 20300,
+      "synolo_katalymaton_monades": 439,
+      "synolo_katalymaton_klines": 25187,
+      "katalymata_vrachyprothesmis_diamonis_monades": 136
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2024,
+      "xenodocheia_monades": 281,
+      "xenodocheia_klines": 20454,
+      "synolo_katalymaton_monades": 451,
+      "synolo_katalymaton_klines": 25775,
+      "katalymata_vrachyprothesmis_diamonis_monades": 147
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2025,
+      "xenodocheia_monades": 279,
+      "xenodocheia_klines": 20136,
+      "synolo_katalymaton_monades": 449,
+      "synolo_katalymaton_klines": 25537,
+      "katalymata_vrachyprothesmis_diamonis_monades": 148
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2013,
+      "xenodocheia_monades": 544,
+      "xenodocheia_klines": 29541,
+      "synolo_katalymaton_monades": 1760,
+      "synolo_katalymaton_klines": 52837,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1197
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2014,
+      "xenodocheia_monades": 572,
+      "xenodocheia_klines": 30979,
+      "synolo_katalymaton_monades": 1800,
+      "synolo_katalymaton_klines": 54187,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1209
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2015,
+      "xenodocheia_monades": 565,
+      "xenodocheia_klines": 30559,
+      "synolo_katalymaton_monades": 1790,
+      "synolo_katalymaton_klines": 53660,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1206
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2016,
+      "xenodocheia_monades": 553,
+      "xenodocheia_klines": 30136,
+      "synolo_katalymaton_monades": 1800,
+      "synolo_katalymaton_klines": 53601,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1228
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2017,
+      "xenodocheia_monades": 525,
+      "xenodocheia_klines": 28905,
+      "synolo_katalymaton_monades": 1783,
+      "synolo_katalymaton_klines": 52703,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1238
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2018,
+      "xenodocheia_monades": 489,
+      "xenodocheia_klines": 27612,
+      "synolo_katalymaton_monades": 1752,
+      "synolo_katalymaton_klines": 50831,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1247
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2019,
+      "xenodocheia_monades": 504,
+      "xenodocheia_klines": 28293,
+      "synolo_katalymaton_monades": 1753,
+      "synolo_katalymaton_klines": 51724,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1232
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2020,
+      "xenodocheia_monades": 408,
+      "xenodocheia_klines": 22864,
+      "synolo_katalymaton_monades": 1131,
+      "synolo_katalymaton_klines": 38837,
+      "katalymata_vrachyprothesmis_diamonis_monades": 711
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2021,
+      "xenodocheia_monades": 298,
+      "xenodocheia_klines": 19460,
+      "synolo_katalymaton_monades": 991,
+      "synolo_katalymaton_klines": 34275,
+      "katalymata_vrachyprothesmis_diamonis_monades": 680
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2022,
+      "xenodocheia_monades": 504,
+      "xenodocheia_klines": 28869,
+      "synolo_katalymaton_monades": 1212,
+      "synolo_katalymaton_klines": 45608,
+      "katalymata_vrachyprothesmis_diamonis_monades": 690
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2023,
+      "xenodocheia_monades": 522,
+      "xenodocheia_klines": 29963,
+      "synolo_katalymaton_monades": 1194,
+      "synolo_katalymaton_klines": 44057,
+      "katalymata_vrachyprothesmis_diamonis_monades": 654
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2024,
+      "xenodocheia_monades": 492,
+      "xenodocheia_klines": 28614,
+      "synolo_katalymaton_monades": 1156,
+      "synolo_katalymaton_klines": 42727,
+      "katalymata_vrachyprothesmis_diamonis_monades": 646
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2025,
+      "xenodocheia_monades": 497,
+      "xenodocheia_klines": 28824,
+      "synolo_katalymaton_monades": 1207,
+      "synolo_katalymaton_klines": 43851,
+      "katalymata_vrachyprothesmis_diamonis_monades": 693
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2013,
+      "xenodocheia_monades": 646,
+      "xenodocheia_klines": 37833,
+      "synolo_katalymaton_monades": 1725,
+      "synolo_katalymaton_klines": 65926,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1020
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2014,
+      "xenodocheia_monades": 679,
+      "xenodocheia_klines": 39648,
+      "synolo_katalymaton_monades": 1853,
+      "synolo_katalymaton_klines": 69852,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1112
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2015,
+      "xenodocheia_monades": 679,
+      "xenodocheia_klines": 39753,
+      "synolo_katalymaton_monades": 1873,
+      "synolo_katalymaton_klines": 70254,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1132
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2016,
+      "xenodocheia_monades": 680,
+      "xenodocheia_klines": 40022,
+      "synolo_katalymaton_monades": 1898,
+      "synolo_katalymaton_klines": 70698,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1158
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2017,
+      "xenodocheia_monades": 655,
+      "xenodocheia_klines": 37577,
+      "synolo_katalymaton_monades": 1889,
+      "synolo_katalymaton_klines": 68013,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1176
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2018,
+      "xenodocheia_monades": 661,
+      "xenodocheia_klines": 38036,
+      "synolo_katalymaton_monades": 2010,
+      "synolo_katalymaton_klines": 70021,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1294
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2019,
+      "xenodocheia_monades": 682,
+      "xenodocheia_klines": 39302,
+      "synolo_katalymaton_monades": 2024,
+      "synolo_katalymaton_klines": 71534,
+      "katalymata_vrachyprothesmis_diamonis_monades": 1286
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2020,
+      "xenodocheia_monades": 593,
+      "xenodocheia_klines": 32757,
+      "synolo_katalymaton_monades": 1588,
+      "synolo_katalymaton_klines": 57313,
+      "katalymata_vrachyprothesmis_diamonis_monades": 955
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2021,
+      "xenodocheia_monades": 489,
+      "xenodocheia_klines": 30452,
+      "synolo_katalymaton_monades": 1498,
+      "synolo_katalymaton_klines": 57549,
+      "katalymata_vrachyprothesmis_diamonis_monades": 962
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2022,
+      "xenodocheia_monades": 698,
+      "xenodocheia_klines": 40839,
+      "synolo_katalymaton_monades": 1713,
+      "synolo_katalymaton_klines": 68839,
+      "katalymata_vrachyprothesmis_diamonis_monades": 958
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2023,
+      "xenodocheia_monades": 676,
+      "xenodocheia_klines": 41816,
+      "synolo_katalymaton_monades": 1657,
+      "synolo_katalymaton_klines": 65592,
+      "katalymata_vrachyprothesmis_diamonis_monades": 925
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2024,
+      "xenodocheia_monades": 677,
+      "xenodocheia_klines": 40553,
+      "synolo_katalymaton_monades": 1700,
+      "synolo_katalymaton_klines": 64697,
+      "katalymata_vrachyprothesmis_diamonis_monades": 969
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2025,
+      "xenodocheia_monades": 679,
+      "xenodocheia_klines": 40663,
+      "synolo_katalymaton_monades": 1701,
+      "synolo_katalymaton_klines": 64932,
+      "katalymata_vrachyprothesmis_diamonis_monades": 969
+    }
+  ],
+  "meta": {
+    "title": "Τουριστικά καταλύματα και κλίνες ανά περιφέρεια της Ελλάδας (2013–2025) - Free Download",
+    "description": "Αριθμός ξενοδοχειακών μονάδων, κλινών ξενοδοχείων, καταλυμάτων διακοπών και λοιπών καταλυμάτων βραχυχρόνιας διαμονής, καθώς και συνόλου τουριστικών καταλυμάτων ανά περιφέρεια (NUTS 2) της Ελλάδας και έτος (2013–2025), στοιχεία Eurostat. Contains 169 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Τουριστικά καταλύματα και κλίνες ανά περιφέρεια της Ελλάδας (2013–2025) | ListBase",
+    "seo_description": "Download Τουριστικά καταλύματα και κλίνες ανά περιφέρεια της Ελλάδας (2013–2025) — 169 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 169 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/tour_cap_nuts2/default/table"
+    ]
+  }
+}

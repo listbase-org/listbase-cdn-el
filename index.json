@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-01T02:10:34.505Z",
-  "total_datasets": 548,
-  "total_records": 205016,
+  "generated": "2026-12-01T02:10:43.159Z",
+  "total_datasets": 549,
+  "total_records": 205185,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -14844,6 +14844,35 @@
         "xlsx": {
           "name": "el-dianyktereuseis-touriston-ana-perifereia_EL.xlsx",
           "size": 12357
+        }
+      }
+    },
+    {
+      "id": "el-dynamikotita-touristikon-katalymaton-ana-perifereia",
+      "name": "Τουριστικά καταλύματα και κλίνες ανά περιφέρεια της Ελλάδας (2013–2025)",
+      "category": "tourism",
+      "record_count": 169,
+      "columns": [
+        "perifereia",
+        "kodikos_nuts",
+        "etos",
+        "xenodocheia_monades",
+        "xenodocheia_klines",
+        "synolo_katalymaton_monades",
+        "synolo_katalymaton_klines",
+        "katalymata_vrachyprothesmis_diamonis_monades"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_cap_nuts2/default/table",
+      "updated": "2026-12",
+      "size": 61918,
+      "files": {
+        "csv": {
+          "name": "el-dynamikotita-touristikon-katalymaton-ana-perifereia_EL.csv",
+          "size": 17272
+        },
+        "xlsx": {
+          "name": "el-dynamikotita-touristikon-katalymaton-ana-perifereia_EL.xlsx",
+          "size": 14448
         }
       }
     },
