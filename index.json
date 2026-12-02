@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-02T02:19:55.630Z",
-  "total_datasets": 552,
-  "total_records": 205397,
+  "generated": "2026-12-02T02:20:03.910Z",
+  "total_datasets": 553,
+  "total_records": 205445,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 36
+      "dataset_count": 37
     },
     {
       "id": "units",
@@ -16053,6 +16053,31 @@
         "xlsx": {
           "name": "el-stathmoi-diodion_EL.xlsx",
           "size": 18674
+        }
+      }
+    },
+    {
+      "id": "el-stathmoi-proastiakou-athinas",
+      "name": "Σταθμοί του Προαστιακού Σιδηροδρόμου Αθήνας",
+      "category": "transport",
+      "record_count": 48,
+      "columns": [
+        "station",
+        "lines",
+        "connections",
+        "regional_unit"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_σταθμών_προαστιακού_Αθήνας",
+      "updated": "2026-12",
+      "size": 11707,
+      "files": {
+        "csv": {
+          "name": "el-stathmoi-proastiakou-athinas_EL.csv",
+          "size": 5059
+        },
+        "xlsx": {
+          "name": "el-stathmoi-proastiakou-athinas_EL.xlsx",
+          "size": 8272
         }
       }
     },

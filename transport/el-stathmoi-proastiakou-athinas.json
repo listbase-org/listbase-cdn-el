@@ -1,0 +1,334 @@
+{
+  "id": "el-stathmoi-proastiakou-athinas",
+  "name": "Σταθμοί του Προαστιακού Σιδηροδρόμου Αθήνας",
+  "title": "Σταθμοί του Προαστιακού Σιδηροδρόμου Αθήνας",
+  "description": "Κατάλογος των σταθμών του Προαστιακού Σιδηροδρόμου Αθήνας με τις γραμμές που τους εξυπηρετούν, τις συνδέσεις με άλλα μέσα και την περιφερειακή ενότητα.",
+  "category": "transport",
+  "source": "https://el.wikipedia.org/wiki/Κατάλογος_σταθμών_προαστιακού_Αθήνας",
+  "source_url": "https://el.wikipedia.org/wiki/Κατάλογος_σταθμών_προαστιακού_Αθήνας",
+  "updated": "2026-12",
+  "record_count": 48,
+  "columns": [
+    {
+      "key": "station",
+      "label": "Station",
+      "type": "string"
+    },
+    {
+      "key": "lines",
+      "label": "Lines",
+      "type": "string"
+    },
+    {
+      "key": "connections",
+      "label": "Connections",
+      "type": "string"
+    },
+    {
+      "key": "regional_unit",
+      "label": "Regional Unit",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "station": "Άγιοι Ανάργυροι",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "Καμία",
+      "regional_unit": "Δυτικός Τομέας Αθηνών"
+    },
+    {
+      "station": "Άγιοι Θεόδωροι",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Κορινθία"
+    },
+    {
+      "station": "Άγιος Γεώργιος",
+      "lines": "Οινόη – Χαλκίδα",
+      "connections": "Καμία",
+      "regional_unit": "Βοιωτία"
+    },
+    {
+      "station": "Άγιος Θωμάς",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "Καμία",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Άγιος Στέφανος",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "Καμία",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Αεροδρόμιο",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Αθήνα",
+      "lines": "Πειραιάς – Αθήνα",
+      "connections": "",
+      "regional_unit": "Κεντρικός Τομέας Αθηνών"
+    },
+    {
+      "station": "Αθήνα",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "",
+      "regional_unit": "Κεντρικός Τομέας Αθηνών"
+    },
+    {
+      "station": "Άνω Λιόσια",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Δυτική Αττική"
+    },
+    {
+      "station": "Ασπρόπυργος",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Δυτική Αττική"
+    },
+    {
+      "station": "Αυλίδα",
+      "lines": "Οινόη – Χαλκίδα",
+      "connections": "Καμία",
+      "regional_unit": "Εύβοια"
+    },
+    {
+      "station": "Αυλώνας",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "Καμία",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Αφίδνες",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "Καμία",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Αχαρναί",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "Καμία",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Δεκέλεια",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "Καμία",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Δήλεσι",
+      "lines": "Οινόη – Χαλκίδα",
+      "connections": "Καμία",
+      "regional_unit": "Βοιωτία"
+    },
+    {
+      "station": "Δουκίσσης Πλακεντίας",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "",
+      "regional_unit": "Βόρειος Τομέας Αθηνών"
+    },
+    {
+      "station": "Ζευγολατιό",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Κορινθία"
+    },
+    {
+      "station": "Ζεφύρι",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Δυτική Αττική"
+    },
+    {
+      "station": "Ηράκλειο",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Βόρειος Τομέας Αθηνών"
+    },
+    {
+      "station": "Καλοχώρι-Παντείχι",
+      "lines": "Οινόη – Χαλκίδα",
+      "connections": "Καμία",
+      "regional_unit": "Εύβοια"
+    },
+    {
+      "station": "Κάτω Αχαρναί",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "Καμία",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Κηφισίας",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Βόρειος Τομέας Αθηνών"
+    },
+    {
+      "station": "Κιάτο",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Κορινθία"
+    },
+    {
+      "station": "Κινέττα",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Δυτική Αττική"
+    },
+    {
+      "station": "Κόρινθος",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Κορινθία"
+    },
+    {
+      "station": "Κορωπί",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Λεύκα",
+      "lines": "Πειραιάς – Αθήνα",
+      "connections": "Καμία",
+      "regional_unit": "Πειραιάς"
+    },
+    {
+      "station": "Μαγούλα",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Δυτική Αττική"
+    },
+    {
+      "station": "Μέγαρα",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Δυτική Αττική"
+    },
+    {
+      "station": "Μεταμόρφωση",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Βόρειος Τομέας Αθηνών"
+    },
+    {
+      "station": "Νέα Πέραμος",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Δυτική Αττική"
+    },
+    {
+      "station": "Νερατζιώτισσα",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "",
+      "regional_unit": "Βόρειος Τομέας Αθηνών"
+    },
+    {
+      "station": "Οινόη",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "",
+      "regional_unit": "Βοιωτία"
+    },
+    {
+      "station": "Οινόη",
+      "lines": "Οινόη – Χαλκίδα",
+      "connections": "",
+      "regional_unit": "Βοιωτία"
+    },
+    {
+      "station": "Οινόφυτα",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "Καμία",
+      "regional_unit": "Βοιωτία"
+    },
+    {
+      "station": "Παιανία-Κάντζα",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Παλλήνη",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Πειραιάς",
+      "lines": "Πειραιάς – Αθήνα",
+      "connections": "",
+      "regional_unit": "Πειραιάς"
+    },
+    {
+      "station": "Πεντέλης",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "Καμία",
+      "regional_unit": "Βόρειος Τομέας Αθηνών"
+    },
+    {
+      "station": "Πύργος Βασιλίσσης",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "Καμία",
+      "regional_unit": "Δυτικός Τομέας Αθηνών"
+    },
+    {
+      "station": "Ρέντης",
+      "lines": "Πειραιάς – Αθήνα",
+      "connections": "Καμία",
+      "regional_unit": "Πειραιάς"
+    },
+    {
+      "station": "Ρουφ",
+      "lines": "Πειραιάς – Αθήνα",
+      "connections": "Καμία",
+      "regional_unit": "Κεντρικός Τομέας Αθηνών"
+    },
+    {
+      "station": "Σ.Κ.Α.",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Σ.Κ.Α.",
+      "lines": "Αεροδρόμιο Αθηνών – Πάτρα",
+      "connections": "",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Σφενδάλη",
+      "lines": "Αθήνα – Θεσσαλονίκη",
+      "connections": "Καμία",
+      "regional_unit": "Ανατολική Αττική"
+    },
+    {
+      "station": "Ταύρος",
+      "lines": "Πειραιάς – Αθήνα",
+      "connections": "Καμία",
+      "regional_unit": "Νότιος Τομέας Αθηνών"
+    },
+    {
+      "station": "Χαλκίδα",
+      "lines": "Οινόη – Χαλκίδα",
+      "connections": "Καμία",
+      "regional_unit": "Εύβοια"
+    }
+  ],
+  "meta": {
+    "title": "Σταθμοί του Προαστιακού Σιδηροδρόμου Αθήνας - Free Download",
+    "description": "Κατάλογος των σταθμών του Προαστιακού Σιδηροδρόμου Αθήνας με τις γραμμές που τους εξυπηρετούν, τις συνδέσεις με άλλα μέσα και την περιφερειακή ενότητα. Contains 48 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Σταθμοί του Προαστιακού Σιδηροδρόμου Αθήνας | ListBase",
+    "seo_description": "Download Σταθμοί του Προαστιακού Σιδηροδρόμου Αθήνας — 48 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 48 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κατάλογος_σταθμών_προαστιακού_Αθήνας"
+    ]
+  }
+}
