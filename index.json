@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-01T02:10:52.231Z",
-  "total_datasets": 550,
-  "total_records": 205220,
+  "generated": "2026-12-02T02:19:46.494Z",
+  "total_datasets": 551,
+  "total_records": 205298,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 23
+      "dataset_count": 24
     },
     {
       "id": "economy",
@@ -436,6 +436,29 @@
         "xlsx": {
           "name": "el-anemomyloi_EL.xlsx",
           "size": 10968
+        }
+      }
+    },
+    {
+      "id": "el-archaia-ellinika-theatra",
+      "name": "Αρχαία ελληνικά θέατρα",
+      "category": "culture",
+      "record_count": 78,
+      "columns": [
+        "theatre",
+        "location"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_αρχαίων_ελληνικών_θεάτρων",
+      "updated": "2026-12",
+      "size": 10888,
+      "files": {
+        "csv": {
+          "name": "el-archaia-ellinika-theatra_EL.csv",
+          "size": 5353
+        },
+        "xlsx": {
+          "name": "el-archaia-ellinika-theatra_EL.xlsx",
+          "size": 8876
         }
       }
     },
