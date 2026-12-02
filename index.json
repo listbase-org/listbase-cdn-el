@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-02T02:19:46.494Z",
-  "total_datasets": 551,
-  "total_records": 205298,
+  "generated": "2026-12-02T02:19:55.630Z",
+  "total_datasets": 552,
+  "total_records": 205397,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 56
+      "dataset_count": 57
     },
     {
       "id": "food",
@@ -3602,6 +3602,35 @@
         "xlsx": {
           "name": "el-kerkyra-meses-times-kausimon_EL.xlsx",
           "size": 16830
+        }
+      }
+    },
+    {
+      "id": "el-kermata-drachmis-1976-2000",
+      "name": "Κέρματα της δραχμής 1976–2000",
+      "category": "finance",
+      "record_count": 99,
+      "columns": [
+        "value",
+        "description",
+        "year",
+        "mintage",
+        "diameter_mm",
+        "weight_g",
+        "metal",
+        "edge"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_νομισμάτων_της_Ελλάδας_(1976-2000)",
+      "updated": "2026-12",
+      "size": 39864,
+      "files": {
+        "csv": {
+          "name": "el-kermata-drachmis-1976-2000_EL.csv",
+          "size": 22882
+        },
+        "xlsx": {
+          "name": "el-kermata-drachmis-1976-2000_EL.xlsx",
+          "size": 11301
         }
       }
     },
