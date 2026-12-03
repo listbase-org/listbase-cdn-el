@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-02T02:20:03.910Z",
-  "total_datasets": 553,
-  "total_records": 205445,
+  "generated": "2026-12-03T02:16:54.933Z",
+  "total_datasets": 554,
+  "total_records": 205507,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -6639,6 +6639,35 @@
         "xlsx": {
           "name": "el-dimotikes-ekloges-2023-2019_EL.xlsx",
           "size": 91422
+        }
+      }
+    },
+    {
+      "id": "el-eklogikes-perifereies-edres",
+      "name": "Εκλογικές περιφέρειες της Ελλάδας: πληθυσμός, εγγεγραμμένοι και βουλευτικές έδρες",
+      "category": "politics",
+      "record_count": 62,
+      "columns": [
+        "constituency",
+        "population_2011",
+        "registered_voters_2019",
+        "seats_1991",
+        "seats_2001",
+        "seats_2011",
+        "seats_2019",
+        "seats_2021"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_εκλογικών_περιφερειών_της_Ελλάδας",
+      "updated": "2026-12",
+      "size": 18190,
+      "files": {
+        "csv": {
+          "name": "el-eklogikes-perifereies-edres_EL.csv",
+          "size": 3776
+        },
+        "xlsx": {
+          "name": "el-eklogikes-perifereies-edres_EL.xlsx",
+          "size": 9747
         }
       }
     },

@@ -1,0 +1,686 @@
+{
+  "id": "el-eklogikes-perifereies-edres",
+  "name": "Εκλογικές περιφέρειες της Ελλάδας: πληθυσμός, εγγεγραμμένοι και βουλευτικές έδρες",
+  "title": "Εκλογικές περιφέρειες της Ελλάδας: πληθυσμός, εγγεγραμμένοι και βουλευτικές έδρες",
+  "description": "Οι εκλογικές περιφέρειες για τις βουλευτικές εκλογές στην Ελλάδα με πληθυσμό (απογραφή 2011), εγγεγραμμένους εκλογείς (2019) και κατανομή εδρών 1991–2021.",
+  "category": "politics",
+  "source": "https://el.wikipedia.org/wiki/Κατάλογος_εκλογικών_περιφερειών_της_Ελλάδας",
+  "source_url": "https://el.wikipedia.org/wiki/Κατάλογος_εκλογικών_περιφερειών_της_Ελλάδας",
+  "updated": "2026-12",
+  "record_count": 62,
+  "columns": [
+    {
+      "key": "constituency",
+      "label": "Constituency",
+      "type": "string"
+    },
+    {
+      "key": "population_2011",
+      "label": "Population 2011",
+      "type": "number"
+    },
+    {
+      "key": "registered_voters_2019",
+      "label": "Registered Voters 2019",
+      "type": "number"
+    },
+    {
+      "key": "seats_1991",
+      "label": "Seats 1991",
+      "type": "number"
+    },
+    {
+      "key": "seats_2001",
+      "label": "Seats 2001",
+      "type": "number"
+    },
+    {
+      "key": "seats_2011",
+      "label": "Seats 2011",
+      "type": "number"
+    },
+    {
+      "key": "seats_2019",
+      "label": "Seats 2019",
+      "type": "number"
+    },
+    {
+      "key": "seats_2021",
+      "label": "Seats 2021",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "constituency": "Έβρου",
+      "population_2011": 147947,
+      "registered_voters_2019": 166713,
+      "seats_1991": 4,
+      "seats_2001": 4,
+      "seats_2011": 4,
+      "seats_2019": 4,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Ροδόπης",
+      "population_2011": 112039,
+      "registered_voters_2019": 118538,
+      "seats_1991": 3,
+      "seats_2001": 3,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 3
+    },
+    {
+      "constituency": "Ξάνθης",
+      "population_2011": 111222,
+      "registered_voters_2019": 118782,
+      "seats_1991": 3,
+      "seats_2001": 3,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 3
+    },
+    {
+      "constituency": "Καβάλας",
+      "population_2011": 138687,
+      "registered_voters_2019": 145264,
+      "seats_1991": 4,
+      "seats_2001": 4,
+      "seats_2011": 4,
+      "seats_2019": 4,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Δράμας",
+      "population_2011": 98287,
+      "registered_voters_2019": 116931,
+      "seats_1991": 3,
+      "seats_2001": 3,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 3
+    },
+    {
+      "constituency": "Σερρών",
+      "population_2011": 176430,
+      "registered_voters_2019": 228038,
+      "seats_1991": 7,
+      "seats_2001": 7,
+      "seats_2011": 6,
+      "seats_2019": 6,
+      "seats_2021": 5
+    },
+    {
+      "constituency": "Α΄ Θεσσαλονίκης",
+      "population_2011": 754566,
+      "registered_voters_2019": 531732,
+      "seats_1991": 14,
+      "seats_2001": 16,
+      "seats_2011": 16,
+      "seats_2019": 16,
+      "seats_2021": 17
+    },
+    {
+      "constituency": "Β΄ Θεσσαλονίκης",
+      "population_2011": 355985,
+      "registered_voters_2019": 300706,
+      "seats_1991": 7,
+      "seats_2001": 7,
+      "seats_2011": 9,
+      "seats_2019": 9,
+      "seats_2021": 9
+    },
+    {
+      "constituency": "Χαλκιδικής",
+      "population_2011": 105908,
+      "registered_voters_2019": 104736,
+      "seats_1991": 3,
+      "seats_2001": 3,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 3
+    },
+    {
+      "constituency": "Κιλκίς",
+      "population_2011": 80419,
+      "registered_voters_2019": 104363,
+      "seats_1991": 3,
+      "seats_2001": 3,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 3
+    },
+    {
+      "constituency": "Πέλλας",
+      "population_2011": 139680,
+      "registered_voters_2019": 148746,
+      "seats_1991": 5,
+      "seats_2001": 4,
+      "seats_2011": 4,
+      "seats_2019": 4,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Ημαθίας",
+      "population_2011": 140611,
+      "registered_voters_2019": 136775,
+      "seats_1991": 4,
+      "seats_2001": 4,
+      "seats_2011": 4,
+      "seats_2019": 4,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Πιερίας",
+      "population_2011": 126698,
+      "registered_voters_2019": 132318,
+      "seats_1991": 4,
+      "seats_2001": 4,
+      "seats_2011": 4,
+      "seats_2019": 4,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Φλώρινας",
+      "population_2011": 51414,
+      "registered_voters_2019": 89249,
+      "seats_1991": 2,
+      "seats_2001": 2,
+      "seats_2011": 2,
+      "seats_2019": 2,
+      "seats_2021": 2
+    },
+    {
+      "constituency": "Κοζάνης",
+      "population_2011": 150196,
+      "registered_voters_2019": 163444,
+      "seats_1991": 5,
+      "seats_2001": 5,
+      "seats_2011": 5,
+      "seats_2019": 5,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Καστοριάς",
+      "population_2011": 50322,
+      "registered_voters_2019": 62630,
+      "seats_1991": 2,
+      "seats_2001": 2,
+      "seats_2011": 2,
+      "seats_2019": 2,
+      "seats_2021": 1
+    },
+    {
+      "constituency": "Γρεβενών",
+      "population_2011": 31757,
+      "registered_voters_2019": 42060,
+      "seats_1991": 1,
+      "seats_2001": 1,
+      "seats_2011": 1,
+      "seats_2019": 1,
+      "seats_2021": 1
+    },
+    {
+      "constituency": "Ιωαννίνων",
+      "population_2011": 167901,
+      "registered_voters_2019": 172804,
+      "seats_1991": 5,
+      "seats_2001": 5,
+      "seats_2011": 5,
+      "seats_2019": 5,
+      "seats_2021": 5
+    },
+    {
+      "constituency": "Άρτας",
+      "population_2011": 67877,
+      "registered_voters_2019": 79097,
+      "seats_1991": 3,
+      "seats_2001": 3,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 2
+    },
+    {
+      "constituency": "Θεσπρωτίας",
+      "population_2011": 43587,
+      "registered_voters_2019": 60733,
+      "seats_1991": 2,
+      "seats_2001": 1,
+      "seats_2011": 2,
+      "seats_2019": 2,
+      "seats_2021": 1
+    },
+    {
+      "constituency": "Πρέβεζας",
+      "population_2011": 57491,
+      "registered_voters_2019": 67053,
+      "seats_1991": 2,
+      "seats_2001": 2,
+      "seats_2011": 2,
+      "seats_2019": 2,
+      "seats_2021": 2
+    },
+    {
+      "constituency": "Λάρισας",
+      "population_2011": 284325,
+      "registered_voters_2019": 254131,
+      "seats_1991": 8,
+      "seats_2001": 8,
+      "seats_2011": 8,
+      "seats_2019": 8,
+      "seats_2021": 8
+    },
+    {
+      "constituency": "Μαγνησίας",
+      "population_2011": 203808,
+      "registered_voters_2019": 177282,
+      "seats_1991": 6,
+      "seats_2001": 5,
+      "seats_2011": 6,
+      "seats_2019": 6,
+      "seats_2021": 5
+    },
+    {
+      "constituency": "Τρικάλων",
+      "population_2011": 131085,
+      "registered_voters_2019": 149580,
+      "seats_1991": 5,
+      "seats_2001": 5,
+      "seats_2011": 4,
+      "seats_2019": 4,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Καρδίτσας",
+      "population_2011": 113544,
+      "registered_voters_2019": 130586,
+      "seats_1991": 5,
+      "seats_2001": 5,
+      "seats_2011": 4,
+      "seats_2019": 4,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Κέρκυρας",
+      "population_2011": 104371,
+      "registered_voters_2019": 108211,
+      "seats_1991": 3,
+      "seats_2001": 3,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 3
+    },
+    {
+      "constituency": "Κεφαλληνίας",
+      "population_2011": 39032,
+      "registered_voters_2019": 55393,
+      "seats_1991": 1,
+      "seats_2001": 1,
+      "seats_2011": 1,
+      "seats_2019": 1,
+      "seats_2021": 1
+    },
+    {
+      "constituency": "Λευκάδας",
+      "population_2011": 23693,
+      "registered_voters_2019": 29301,
+      "seats_1991": 1,
+      "seats_2001": 1,
+      "seats_2011": 1,
+      "seats_2019": 1,
+      "seats_2021": 1
+    },
+    {
+      "constituency": "Ζακύνθου",
+      "population_2011": 40759,
+      "registered_voters_2019": 42208,
+      "seats_1991": 1,
+      "seats_2001": 1,
+      "seats_2011": 1,
+      "seats_2019": 1,
+      "seats_2021": 1
+    },
+    {
+      "constituency": "Αιτωλοακαρνανίας",
+      "population_2011": 210802,
+      "registered_voters_2019": 244203,
+      "seats_1991": 8,
+      "seats_2001": 8,
+      "seats_2011": 7,
+      "seats_2019": 7,
+      "seats_2021": 7
+    },
+    {
+      "constituency": "Αχαΐας",
+      "population_2011": 309694,
+      "registered_voters_2019": 281074,
+      "seats_1991": 9,
+      "seats_2001": 9,
+      "seats_2011": 8,
+      "seats_2019": 9,
+      "seats_2021": 9
+    },
+    {
+      "constituency": "Ηλείας",
+      "population_2011": 159300,
+      "registered_voters_2019": 170919,
+      "seats_1991": 6,
+      "seats_2001": 6,
+      "seats_2011": 5,
+      "seats_2019": 5,
+      "seats_2021": 5
+    },
+    {
+      "constituency": "Φθιώτιδας",
+      "population_2011": 158231,
+      "registered_voters_2019": 147371,
+      "seats_1991": 6,
+      "seats_2001": 5,
+      "seats_2011": 5,
+      "seats_2019": 5,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Ευρυτανίας",
+      "population_2011": 20081,
+      "registered_voters_2019": 31067,
+      "seats_1991": 1,
+      "seats_2001": 1,
+      "seats_2011": 1,
+      "seats_2019": 1,
+      "seats_2021": 1
+    },
+    {
+      "constituency": "Φωκίδας",
+      "population_2011": 40343,
+      "registered_voters_2019": 42951,
+      "seats_1991": 2,
+      "seats_2001": 1,
+      "seats_2011": 1,
+      "seats_2019": 1,
+      "seats_2021": 1
+    },
+    {
+      "constituency": "Βοιωτίας",
+      "population_2011": 117920,
+      "registered_voters_2019": 107037,
+      "seats_1991": 4,
+      "seats_2001": 4,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 3
+    },
+    {
+      "constituency": "Εύβοιας",
+      "population_2011": 210815,
+      "registered_voters_2019": 202226,
+      "seats_1991": 6,
+      "seats_2001": 6,
+      "seats_2011": 6,
+      "seats_2019": 6,
+      "seats_2021": 6
+    },
+    {
+      "constituency": "Α΄ Αθηνών",
+      "population_2011": 664046,
+      "registered_voters_2019": 476050,
+      "seats_1991": 19,
+      "seats_2001": 17,
+      "seats_2011": 14,
+      "seats_2019": 14,
+      "seats_2021": 13
+    },
+    {
+      "constituency": "Β΄ Αθηνών",
+      "population_2011": "",
+      "registered_voters_2019": "",
+      "seats_1991": 38,
+      "seats_2001": 42,
+      "seats_2011": 44,
+      "seats_2019": 0,
+      "seats_2021": 0
+    },
+    {
+      "constituency": "Β1΄ Βόρειου Τομέα Αθηνών",
+      "population_2011": 660352,
+      "registered_voters_2019": 512808,
+      "seats_1991": 0,
+      "seats_2001": 0,
+      "seats_2011": 0,
+      "seats_2019": 15,
+      "seats_2021": 16
+    },
+    {
+      "constituency": "Β2΄ Δυτικού Τομέα Αθηνών",
+      "population_2011": 488420,
+      "registered_voters_2019": 368866,
+      "seats_1991": 0,
+      "seats_2001": 0,
+      "seats_2011": 0,
+      "seats_2019": 11,
+      "seats_2021": 12
+    },
+    {
+      "constituency": "Β3΄ Νότιου Τομέα Αθηνών",
+      "population_2011": 800399,
+      "registered_voters_2019": 612084,
+      "seats_1991": 0,
+      "seats_2001": 0,
+      "seats_2011": 0,
+      "seats_2019": 18,
+      "seats_2021": 19
+    },
+    {
+      "constituency": "Α΄ Πειραιώς",
+      "population_2011": 199056,
+      "registered_voters_2019": 194027,
+      "seats_1991": 7,
+      "seats_2001": 6,
+      "seats_2011": 6,
+      "seats_2019": 6,
+      "seats_2021": 5
+    },
+    {
+      "constituency": "Β΄ Πειραιώς",
+      "population_2011": 324592,
+      "registered_voters_2019": 270717,
+      "seats_1991": 8,
+      "seats_2001": 8,
+      "seats_2011": 8,
+      "seats_2019": 8,
+      "seats_2021": 8
+    },
+    {
+      "constituency": "Αττικής",
+      "population_2011": "",
+      "registered_voters_2019": "",
+      "seats_1991": 9,
+      "seats_2001": 12,
+      "seats_2011": 15,
+      "seats_2019": 0,
+      "seats_2021": 0
+    },
+    {
+      "constituency": "Α΄ Ανατολικής Αττικής",
+      "population_2011": 502348,
+      "registered_voters_2019": 360925,
+      "seats_1991": 0,
+      "seats_2001": 0,
+      "seats_2011": 0,
+      "seats_2019": 10,
+      "seats_2021": 12
+    },
+    {
+      "constituency": "Β΄ Δυτικής Αττικής",
+      "population_2011": 160927,
+      "registered_voters_2019": 132218,
+      "seats_1991": 0,
+      "seats_2001": 0,
+      "seats_2011": 0,
+      "seats_2019": 4,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Κορινθίας",
+      "population_2011": 145082,
+      "registered_voters_2019": 141416,
+      "seats_1991": 4,
+      "seats_2001": 4,
+      "seats_2011": 4,
+      "seats_2019": 4,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Αργολίδας",
+      "population_2011": 97004,
+      "registered_voters_2019": 95624,
+      "seats_1991": 3,
+      "seats_2001": 3,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 3
+    },
+    {
+      "constituency": "Αρκαδίας",
+      "population_2011": 86685,
+      "registered_voters_2019": 124798,
+      "seats_1991": 4,
+      "seats_2001": 3,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 3
+    },
+    {
+      "constituency": "Μεσσηνίας",
+      "population_2011": 159954,
+      "registered_voters_2019": 196195,
+      "seats_1991": 6,
+      "seats_2001": 5,
+      "seats_2011": 5,
+      "seats_2019": 5,
+      "seats_2021": 5
+    },
+    {
+      "constituency": "Λακωνίας",
+      "population_2011": 89138,
+      "registered_voters_2019": 123464,
+      "seats_1991": 3,
+      "seats_2001": 3,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 3
+    },
+    {
+      "constituency": "Λέσβου",
+      "population_2011": 103698,
+      "registered_voters_2019": 132216,
+      "seats_1991": 3,
+      "seats_2001": 3,
+      "seats_2011": 3,
+      "seats_2019": 3,
+      "seats_2021": 3
+    },
+    {
+      "constituency": "Χίου",
+      "population_2011": 52590,
+      "registered_voters_2019": 63828,
+      "seats_1991": 2,
+      "seats_2001": 2,
+      "seats_2011": 2,
+      "seats_2019": 2,
+      "seats_2021": 2
+    },
+    {
+      "constituency": "Σάμου",
+      "population_2011": 42859,
+      "registered_voters_2019": 51089,
+      "seats_1991": 1,
+      "seats_2001": 1,
+      "seats_2011": 1,
+      "seats_2019": 1,
+      "seats_2021": 1
+    },
+    {
+      "constituency": "Κυκλάδων",
+      "population_2011": 118027,
+      "registered_voters_2019": 126607,
+      "seats_1991": 3,
+      "seats_2001": 3,
+      "seats_2011": 4,
+      "seats_2019": 4,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Δωδεκανήσων",
+      "population_2011": 190071,
+      "registered_voters_2019": 193228,
+      "seats_1991": 4,
+      "seats_2001": 5,
+      "seats_2011": 5,
+      "seats_2019": 5,
+      "seats_2021": 5
+    },
+    {
+      "constituency": "Χανίων",
+      "population_2011": 156585,
+      "registered_voters_2019": 145286,
+      "seats_1991": 4,
+      "seats_2001": 4,
+      "seats_2011": 4,
+      "seats_2019": 4,
+      "seats_2021": 4
+    },
+    {
+      "constituency": "Ρεθύμνου",
+      "population_2011": 85609,
+      "registered_voters_2019": 72875,
+      "seats_1991": 2,
+      "seats_2001": 2,
+      "seats_2011": 2,
+      "seats_2019": 2,
+      "seats_2021": 2
+    },
+    {
+      "constituency": "Ηρακλείου",
+      "population_2011": 304270,
+      "registered_voters_2019": 257808,
+      "seats_1991": 7,
+      "seats_2001": 8,
+      "seats_2011": 8,
+      "seats_2019": 8,
+      "seats_2021": 8
+    },
+    {
+      "constituency": "Λασιθίου",
+      "population_2011": 75381,
+      "registered_voters_2019": 68553,
+      "seats_1991": 2,
+      "seats_2001": 2,
+      "seats_2011": 2,
+      "seats_2019": 2,
+      "seats_2021": 2
+    },
+    {
+      "constituency": "Επικρατείας",
+      "population_2011": 10816286,
+      "registered_voters_2019": 9984934,
+      "seats_1991": 12,
+      "seats_2001": 12,
+      "seats_2011": 12,
+      "seats_2019": 12,
+      "seats_2021": 15
+    }
+  ],
+  "meta": {
+    "title": "Εκλογικές περιφέρειες της Ελλάδας: πληθυσμός, εγγεγραμμένοι και βουλευτικές έδρες - Free Download",
+    "description": "Οι εκλογικές περιφέρειες για τις βουλευτικές εκλογές στην Ελλάδα με πληθυσμό (απογραφή 2011), εγγεγραμμένους εκλογείς (2019) και κατανομή εδρών 1991–2021. Contains 62 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Εκλογικές περιφέρειες της Ελλάδας: πληθυσμός, εγγεγραμμένοι και βουλευτικές έδρες | ListBase",
+    "seo_description": "Download Εκλογικές περιφέρειες της Ελλάδας: πληθυσμός, εγγεγραμμένοι και βουλευτικές έδρες — 62 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 62 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κατάλογος_εκλογικών_περιφερειών_της_Ελλάδας"
+    ]
+  }
+}
