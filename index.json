@@ -1,12 +1,12 @@
 {
   "lang": "el",
-  "generated": "2026-12-04T02:13:11.072Z",
-  "total_datasets": 557,
-  "total_records": 206186,
+  "generated": "2026-12-04T02:13:19.714Z",
+  "total_datasets": 558,
+  "total_records": 206225,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -259,6 +259,35 @@
         "xlsx": {
           "name": "el-ktinotrofia-zoa-ana-perifereia-2020_EL.xlsx",
           "size": 7626
+        }
+      }
+    },
+    {
+      "id": "el-paragogi-kalliergeion-ellada",
+      "name": "Παραγωγή κύριων γεωργικών καλλιεργειών στην Ελλάδα (2019–2024)",
+      "category": "agriculture",
+      "record_count": 39,
+      "columns": [
+        "kalliergeia",
+        "kodikos_eurostat",
+        "paragogi_chil_tonoi_2019",
+        "paragogi_chil_tonoi_2020",
+        "paragogi_chil_tonoi_2021",
+        "paragogi_chil_tonoi_2022",
+        "paragogi_chil_tonoi_2023",
+        "paragogi_chil_tonoi_2024"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+      "updated": "2026-12",
+      "size": 16491,
+      "files": {
+        "csv": {
+          "name": "el-paragogi-kalliergeion-ellada_EL.csv",
+          "size": 3406
+        },
+        "xlsx": {
+          "name": "el-paragogi-kalliergeion-ellada_EL.xlsx",
+          "size": 9379
         }
       }
     },

@@ -1,0 +1,456 @@
+{
+  "id": "el-paragogi-kalliergeion-ellada",
+  "name": "Παραγωγή κύριων γεωργικών καλλιεργειών στην Ελλάδα (2019–2024)",
+  "title": "Παραγωγή κύριων γεωργικών καλλιεργειών στην Ελλάδα (2019–2024)",
+  "description": "Συγκομισθείσα παραγωγή (σε χιλιάδες τόνους, σε τυπική υγρασία ΕΕ) των κύριων καλλιεργειών της Ελλάδας — σιτηρά, βιομηχανικά φυτά, λαχανικά, φρούτα, ξηροί καρποί, εσπεριδοειδή, σταφύλια και ελιές — ανά έτος (2019–2024). Πηγή: Eurostat (apro_cpsh1).",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+  "updated": "2026-12",
+  "record_count": 39,
+  "columns": [
+    {
+      "key": "kalliergeia",
+      "label": "Kalliergeia",
+      "type": "string"
+    },
+    {
+      "key": "kodikos_eurostat",
+      "label": "Kodikos Eurostat",
+      "type": "string"
+    },
+    {
+      "key": "paragogi_chil_tonoi_2019",
+      "label": "Paragogi Chil Tonoi 2019",
+      "type": "number"
+    },
+    {
+      "key": "paragogi_chil_tonoi_2020",
+      "label": "Paragogi Chil Tonoi 2020",
+      "type": "number"
+    },
+    {
+      "key": "paragogi_chil_tonoi_2021",
+      "label": "Paragogi Chil Tonoi 2021",
+      "type": "number"
+    },
+    {
+      "key": "paragogi_chil_tonoi_2022",
+      "label": "Paragogi Chil Tonoi 2022",
+      "type": "number"
+    },
+    {
+      "key": "paragogi_chil_tonoi_2023",
+      "label": "Paragogi Chil Tonoi 2023",
+      "type": "number"
+    },
+    {
+      "key": "paragogi_chil_tonoi_2024",
+      "label": "Paragogi Chil Tonoi 2024",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kalliergeia": "Μαλακό σιτάρι",
+      "kodikos_eurostat": "C1110",
+      "paragogi_chil_tonoi_2019": 295.28,
+      "paragogi_chil_tonoi_2020": 301.42,
+      "paragogi_chil_tonoi_2021": 278.24,
+      "paragogi_chil_tonoi_2022": 262.75,
+      "paragogi_chil_tonoi_2023": 345.92,
+      "paragogi_chil_tonoi_2024": 273.58
+    },
+    {
+      "kalliergeia": "Σκληρό σιτάρι",
+      "kodikos_eurostat": "C1120",
+      "paragogi_chil_tonoi_2019": 683.94,
+      "paragogi_chil_tonoi_2020": 793.74,
+      "paragogi_chil_tonoi_2021": 880.95,
+      "paragogi_chil_tonoi_2022": 940.52,
+      "paragogi_chil_tonoi_2023": 963.26,
+      "paragogi_chil_tonoi_2024": 935.73
+    },
+    {
+      "kalliergeia": "Κριθάρι",
+      "kodikos_eurostat": "C1300",
+      "paragogi_chil_tonoi_2019": 366.58,
+      "paragogi_chil_tonoi_2020": 398.68,
+      "paragogi_chil_tonoi_2021": 330.22,
+      "paragogi_chil_tonoi_2022": 323.38,
+      "paragogi_chil_tonoi_2023": 362.52,
+      "paragogi_chil_tonoi_2024": 333.17
+    },
+    {
+      "kalliergeia": "Αραβόσιτος (καλαμπόκι για καρπό)",
+      "kodikos_eurostat": "C1500",
+      "paragogi_chil_tonoi_2019": 1233.62,
+      "paragogi_chil_tonoi_2020": 1178.05,
+      "paragogi_chil_tonoi_2021": 1350.25,
+      "paragogi_chil_tonoi_2022": 1340.95,
+      "paragogi_chil_tonoi_2023": 1416.69,
+      "paragogi_chil_tonoi_2024": 960.03
+    },
+    {
+      "kalliergeia": "Ρύζι",
+      "kodikos_eurostat": "C2000",
+      "paragogi_chil_tonoi_2019": 220.93,
+      "paragogi_chil_tonoi_2020": 287.41,
+      "paragogi_chil_tonoi_2021": 245.34,
+      "paragogi_chil_tonoi_2022": 214.75,
+      "paragogi_chil_tonoi_2023": 190.44,
+      "paragogi_chil_tonoi_2024": 250.09
+    },
+    {
+      "kalliergeia": "Πατάτες",
+      "kodikos_eurostat": "R1000",
+      "paragogi_chil_tonoi_2019": 470.21,
+      "paragogi_chil_tonoi_2020": 450.64,
+      "paragogi_chil_tonoi_2021": 381.74,
+      "paragogi_chil_tonoi_2022": 391.94,
+      "paragogi_chil_tonoi_2023": 309.14,
+      "paragogi_chil_tonoi_2024": 332.91
+    },
+    {
+      "kalliergeia": "Ηλίανθος",
+      "kodikos_eurostat": "I1120",
+      "paragogi_chil_tonoi_2019": 298.96,
+      "paragogi_chil_tonoi_2020": 244.7,
+      "paragogi_chil_tonoi_2021": 229.76,
+      "paragogi_chil_tonoi_2022": 228.59,
+      "paragogi_chil_tonoi_2023": 157.19,
+      "paragogi_chil_tonoi_2024": 188.48
+    },
+    {
+      "kalliergeia": "Βαμβάκι (ίνα)",
+      "kodikos_eurostat": "I2300",
+      "paragogi_chil_tonoi_2019": 355.27,
+      "paragogi_chil_tonoi_2020": 347.65,
+      "paragogi_chil_tonoi_2021": 294.07,
+      "paragogi_chil_tonoi_2022": 299.78,
+      "paragogi_chil_tonoi_2023": 265.85,
+      "paragogi_chil_tonoi_2024": 229.42
+    },
+    {
+      "kalliergeia": "Καπνός",
+      "kodikos_eurostat": "I3000",
+      "paragogi_chil_tonoi_2019": 22.53,
+      "paragogi_chil_tonoi_2020": 20.87,
+      "paragogi_chil_tonoi_2021": 19.37,
+      "paragogi_chil_tonoi_2022": 13.91,
+      "paragogi_chil_tonoi_2023": 12.06,
+      "paragogi_chil_tonoi_2024": 10.21
+    },
+    {
+      "kalliergeia": "Τομάτες",
+      "kodikos_eurostat": "V3100",
+      "paragogi_chil_tonoi_2019": 808.67,
+      "paragogi_chil_tonoi_2020": 908.25,
+      "paragogi_chil_tonoi_2021": 888.32,
+      "paragogi_chil_tonoi_2022": 752.51,
+      "paragogi_chil_tonoi_2023": 753.15,
+      "paragogi_chil_tonoi_2024": 807.36
+    },
+    {
+      "kalliergeia": "Αγγούρια",
+      "kodikos_eurostat": "V3200",
+      "paragogi_chil_tonoi_2019": 128.82,
+      "paragogi_chil_tonoi_2020": 137.1,
+      "paragogi_chil_tonoi_2021": 134.32,
+      "paragogi_chil_tonoi_2022": 120,
+      "paragogi_chil_tonoi_2023": 114.58,
+      "paragogi_chil_tonoi_2024": 136.57
+    },
+    {
+      "kalliergeia": "Μελιτζάνες",
+      "kodikos_eurostat": "V3410",
+      "paragogi_chil_tonoi_2019": 54.91,
+      "paragogi_chil_tonoi_2020": 60.98,
+      "paragogi_chil_tonoi_2021": 60.03,
+      "paragogi_chil_tonoi_2022": 44.5,
+      "paragogi_chil_tonoi_2023": 41.42,
+      "paragogi_chil_tonoi_2024": 48.23
+    },
+    {
+      "kalliergeia": "Κολοκυθάκια",
+      "kodikos_eurostat": "V3420",
+      "paragogi_chil_tonoi_2019": 66.44,
+      "paragogi_chil_tonoi_2020": 64.35,
+      "paragogi_chil_tonoi_2021": 60.81,
+      "paragogi_chil_tonoi_2022": 53.95,
+      "paragogi_chil_tonoi_2023": 48.26,
+      "paragogi_chil_tonoi_2024": 45.32
+    },
+    {
+      "kalliergeia": "Πιπεριές",
+      "kodikos_eurostat": "V3600",
+      "paragogi_chil_tonoi_2019": 155,
+      "paragogi_chil_tonoi_2020": 164.29,
+      "paragogi_chil_tonoi_2021": 138.28,
+      "paragogi_chil_tonoi_2022": 135.81,
+      "paragogi_chil_tonoi_2023": 108.4,
+      "paragogi_chil_tonoi_2024": 124.44
+    },
+    {
+      "kalliergeia": "Πεπόνια",
+      "kodikos_eurostat": "V3510",
+      "paragogi_chil_tonoi_2019": 66.3,
+      "paragogi_chil_tonoi_2020": 65.1,
+      "paragogi_chil_tonoi_2021": 68.46,
+      "paragogi_chil_tonoi_2022": 65.79,
+      "paragogi_chil_tonoi_2023": 65.43,
+      "paragogi_chil_tonoi_2024": 74.48
+    },
+    {
+      "kalliergeia": "Καρπούζια",
+      "kodikos_eurostat": "V3520",
+      "paragogi_chil_tonoi_2019": 344.95,
+      "paragogi_chil_tonoi_2020": 430.55,
+      "paragogi_chil_tonoi_2021": 479,
+      "paragogi_chil_tonoi_2022": 435.44,
+      "paragogi_chil_tonoi_2023": 396.46,
+      "paragogi_chil_tonoi_2024": 509.18
+    },
+    {
+      "kalliergeia": "Κρεμμύδια",
+      "kodikos_eurostat": "V4210",
+      "paragogi_chil_tonoi_2019": 133.54,
+      "paragogi_chil_tonoi_2020": 171.98,
+      "paragogi_chil_tonoi_2021": 137.95,
+      "paragogi_chil_tonoi_2022": 115.61,
+      "paragogi_chil_tonoi_2023": 109.05,
+      "paragogi_chil_tonoi_2024": 131.4
+    },
+    {
+      "kalliergeia": "Σπανάκι",
+      "kodikos_eurostat": "V2500",
+      "paragogi_chil_tonoi_2019": 73.57,
+      "paragogi_chil_tonoi_2020": 66.75,
+      "paragogi_chil_tonoi_2021": 95.89,
+      "paragogi_chil_tonoi_2022": 69.25,
+      "paragogi_chil_tonoi_2023": 51.46,
+      "paragogi_chil_tonoi_2024": 52.93
+    },
+    {
+      "kalliergeia": "Μαρούλια",
+      "kodikos_eurostat": "V2300",
+      "paragogi_chil_tonoi_2019": 47.37,
+      "paragogi_chil_tonoi_2020": 51.39,
+      "paragogi_chil_tonoi_2021": 59.59,
+      "paragogi_chil_tonoi_2022": 36.62,
+      "paragogi_chil_tonoi_2023": 31.69,
+      "paragogi_chil_tonoi_2024": 32.28
+    },
+    {
+      "kalliergeia": "Φράουλες",
+      "kodikos_eurostat": "S0000",
+      "paragogi_chil_tonoi_2019": 74.43,
+      "paragogi_chil_tonoi_2020": 84.22,
+      "paragogi_chil_tonoi_2021": 86.18,
+      "paragogi_chil_tonoi_2022": 99.64,
+      "paragogi_chil_tonoi_2023": 107.74,
+      "paragogi_chil_tonoi_2024": 135.71
+    },
+    {
+      "kalliergeia": "Μήλα",
+      "kodikos_eurostat": "F1110",
+      "paragogi_chil_tonoi_2019": 277.11,
+      "paragogi_chil_tonoi_2020": 303.58,
+      "paragogi_chil_tonoi_2021": 286.86,
+      "paragogi_chil_tonoi_2022": 289.28,
+      "paragogi_chil_tonoi_2023": 242.71,
+      "paragogi_chil_tonoi_2024": 263.21
+    },
+    {
+      "kalliergeia": "Αχλάδια",
+      "kodikos_eurostat": "F1120",
+      "paragogi_chil_tonoi_2019": 75.77,
+      "paragogi_chil_tonoi_2020": 81.33,
+      "paragogi_chil_tonoi_2021": 77.47,
+      "paragogi_chil_tonoi_2022": 78.72,
+      "paragogi_chil_tonoi_2023": 62.85,
+      "paragogi_chil_tonoi_2024": 73.6
+    },
+    {
+      "kalliergeia": "Ροδάκινα",
+      "kodikos_eurostat": "F1210",
+      "paragogi_chil_tonoi_2019": 774.58,
+      "paragogi_chil_tonoi_2020": 754.52,
+      "paragogi_chil_tonoi_2021": 513.71,
+      "paragogi_chil_tonoi_2022": 751.83,
+      "paragogi_chil_tonoi_2023": 453.9,
+      "paragogi_chil_tonoi_2024": 613.83
+    },
+    {
+      "kalliergeia": "Νεκταρίνια",
+      "kodikos_eurostat": "F1220",
+      "paragogi_chil_tonoi_2019": 152.04,
+      "paragogi_chil_tonoi_2020": 136.06,
+      "paragogi_chil_tonoi_2021": 80.45,
+      "paragogi_chil_tonoi_2022": 142.78,
+      "paragogi_chil_tonoi_2023": 120.88,
+      "paragogi_chil_tonoi_2024": 159.56
+    },
+    {
+      "kalliergeia": "Βερίκοκα",
+      "kodikos_eurostat": "F1230",
+      "paragogi_chil_tonoi_2019": 118.34,
+      "paragogi_chil_tonoi_2020": 125.64,
+      "paragogi_chil_tonoi_2021": 76.54,
+      "paragogi_chil_tonoi_2022": 112.24,
+      "paragogi_chil_tonoi_2023": 98.31,
+      "paragogi_chil_tonoi_2024": 122.41
+    },
+    {
+      "kalliergeia": "Κεράσια",
+      "kodikos_eurostat": "F1242",
+      "paragogi_chil_tonoi_2019": 81.6,
+      "paragogi_chil_tonoi_2020": 93.74,
+      "paragogi_chil_tonoi_2021": 80.97,
+      "paragogi_chil_tonoi_2022": 85.07,
+      "paragogi_chil_tonoi_2023": 113.58,
+      "paragogi_chil_tonoi_2024": 124.01
+    },
+    {
+      "kalliergeia": "Ακτινίδια",
+      "kodikos_eurostat": "F2200",
+      "paragogi_chil_tonoi_2019": 285.86,
+      "paragogi_chil_tonoi_2020": 307.44,
+      "paragogi_chil_tonoi_2021": 319.34,
+      "paragogi_chil_tonoi_2022": 320.27,
+      "paragogi_chil_tonoi_2023": 317.08,
+      "paragogi_chil_tonoi_2024": 342.33
+    },
+    {
+      "kalliergeia": "Σύκα",
+      "kodikos_eurostat": "F2100",
+      "paragogi_chil_tonoi_2019": 19.73,
+      "paragogi_chil_tonoi_2020": 19.84,
+      "paragogi_chil_tonoi_2021": 7.48,
+      "paragogi_chil_tonoi_2022": 8.36,
+      "paragogi_chil_tonoi_2023": 8.44,
+      "paragogi_chil_tonoi_2024": 8.5
+    },
+    {
+      "kalliergeia": "Καρύδια",
+      "kodikos_eurostat": "F4100",
+      "paragogi_chil_tonoi_2019": 31.04,
+      "paragogi_chil_tonoi_2020": 36.4,
+      "paragogi_chil_tonoi_2021": 65.95,
+      "paragogi_chil_tonoi_2022": 61.82,
+      "paragogi_chil_tonoi_2023": 39.58,
+      "paragogi_chil_tonoi_2024": 96.91
+    },
+    {
+      "kalliergeia": "Αμύγδαλα",
+      "kodikos_eurostat": "F4300",
+      "paragogi_chil_tonoi_2019": 21.95,
+      "paragogi_chil_tonoi_2020": 28.24,
+      "paragogi_chil_tonoi_2021": 26.79,
+      "paragogi_chil_tonoi_2022": 39.68,
+      "paragogi_chil_tonoi_2023": 36.73,
+      "paragogi_chil_tonoi_2024": 30.78
+    },
+    {
+      "kalliergeia": "Κάστανα",
+      "kodikos_eurostat": "F4400",
+      "paragogi_chil_tonoi_2019": 28.98,
+      "paragogi_chil_tonoi_2020": 34.08,
+      "paragogi_chil_tonoi_2021": 30.71,
+      "paragogi_chil_tonoi_2022": 37.51,
+      "paragogi_chil_tonoi_2023": 34.9,
+      "paragogi_chil_tonoi_2024": 33.14
+    },
+    {
+      "kalliergeia": "Πορτοκάλια",
+      "kodikos_eurostat": "T1000",
+      "paragogi_chil_tonoi_2019": 849.08,
+      "paragogi_chil_tonoi_2020": 886.64,
+      "paragogi_chil_tonoi_2021": 818.31,
+      "paragogi_chil_tonoi_2022": 873.69,
+      "paragogi_chil_tonoi_2023": 865.88,
+      "paragogi_chil_tonoi_2024": 880.19
+    },
+    {
+      "kalliergeia": "Κλημεντίνες",
+      "kodikos_eurostat": "T2200",
+      "paragogi_chil_tonoi_2019": 150.64,
+      "paragogi_chil_tonoi_2020": 171.85,
+      "paragogi_chil_tonoi_2021": 180.93,
+      "paragogi_chil_tonoi_2022": 201.46,
+      "paragogi_chil_tonoi_2023": 171.12,
+      "paragogi_chil_tonoi_2024": 224.06
+    },
+    {
+      "kalliergeia": "Λεμόνια",
+      "kodikos_eurostat": "T3000",
+      "paragogi_chil_tonoi_2019": 82.26,
+      "paragogi_chil_tonoi_2020": 87.19,
+      "paragogi_chil_tonoi_2021": 86.7,
+      "paragogi_chil_tonoi_2022": 89.85,
+      "paragogi_chil_tonoi_2023": 72.78,
+      "paragogi_chil_tonoi_2024": 109.7
+    },
+    {
+      "kalliergeia": "Οινοποιήσιμα σταφύλια",
+      "kodikos_eurostat": "W1100",
+      "paragogi_chil_tonoi_2019": 435.47,
+      "paragogi_chil_tonoi_2020": 442.83,
+      "paragogi_chil_tonoi_2021": 480.35,
+      "paragogi_chil_tonoi_2022": 450.35,
+      "paragogi_chil_tonoi_2023": 337.85,
+      "paragogi_chil_tonoi_2024": 455.36
+    },
+    {
+      "kalliergeia": "Επιτραπέζια σταφύλια",
+      "kodikos_eurostat": "W1200",
+      "paragogi_chil_tonoi_2019": 273.27,
+      "paragogi_chil_tonoi_2020": 273.06,
+      "paragogi_chil_tonoi_2021": 264.44,
+      "paragogi_chil_tonoi_2022": 289.78,
+      "paragogi_chil_tonoi_2023": 152.41,
+      "paragogi_chil_tonoi_2024": 210.76
+    },
+    {
+      "kalliergeia": "Σταφύλια για σταφίδα",
+      "kodikos_eurostat": "W1300",
+      "paragogi_chil_tonoi_2019": 98.84,
+      "paragogi_chil_tonoi_2020": 99.89,
+      "paragogi_chil_tonoi_2021": 83.49,
+      "paragogi_chil_tonoi_2022": 80.38,
+      "paragogi_chil_tonoi_2023": 73.95,
+      "paragogi_chil_tonoi_2024": 111.1
+    },
+    {
+      "kalliergeia": "Επιτραπέζιες ελιές",
+      "kodikos_eurostat": "O1100",
+      "paragogi_chil_tonoi_2019": 275.8,
+      "paragogi_chil_tonoi_2020": 336.01,
+      "paragogi_chil_tonoi_2021": 234.89,
+      "paragogi_chil_tonoi_2022": 262.88,
+      "paragogi_chil_tonoi_2023": 259.59,
+      "paragogi_chil_tonoi_2024": 345.62
+    },
+    {
+      "kalliergeia": "Ελιές για ελαιόλαδο",
+      "kodikos_eurostat": "O1910",
+      "paragogi_chil_tonoi_2019": 952.33,
+      "paragogi_chil_tonoi_2020": 1001.11,
+      "paragogi_chil_tonoi_2021": 909.17,
+      "paragogi_chil_tonoi_2022": 943.39,
+      "paragogi_chil_tonoi_2023": 1039.18,
+      "paragogi_chil_tonoi_2024": 1348.92
+    }
+  ],
+  "meta": {
+    "title": "Παραγωγή κύριων γεωργικών καλλιεργειών στην Ελλάδα (2019–2024) - Free Download",
+    "description": "Συγκομισθείσα παραγωγή (σε χιλιάδες τόνους, σε τυπική υγρασία ΕΕ) των κύριων καλλιεργειών της Ελλάδας — σιτηρά, βιομηχανικά φυτά, λαχανικά, φρούτα, ξηροί καρποί, εσπεριδοειδή, σταφύλια και ελιές — ανά έτος (2019–2024). Πηγή: Eurostat (apro_cpsh1). Contains 39 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Παραγωγή κύριων γεωργικών καλλιεργειών στην Ελλάδα (2019–2024) | ListBase",
+    "seo_description": "Download Παραγωγή κύριων γεωργικών καλλιεργειών στην Ελλάδα (2019–2024) — 39 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 39 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table"
+    ]
+  }
+}
