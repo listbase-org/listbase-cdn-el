@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-03T02:17:03.621Z",
-  "total_datasets": 555,
-  "total_records": 206121,
+  "generated": "2026-12-04T02:13:02.613Z",
+  "total_datasets": 556,
+  "total_records": 206138,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "music",
@@ -6218,6 +6218,36 @@
         "xlsx": {
           "name": "el-eisaggeleis-areiou-pagou_EL.xlsx",
           "size": 8038
+        }
+      }
+    },
+    {
+      "id": "el-fylakes-chorititita-kratoumenoi",
+      "name": "Σωφρονιστικά καταστήματα της Ελλάδας: χωρητικότητα και κρατούμενοι (2008–2024)",
+      "category": "law",
+      "record_count": 17,
+      "columns": [
+        "etos",
+        "episimi_chorititita",
+        "kratoumenoi",
+        "episimi_chorititita_ana_100000",
+        "kratoumenoi_ana_100000",
+        "kratoumenoi_anthropoktonia",
+        "kratoumenoi_viasmos",
+        "kratoumenoi_seksoualiki_epithesi",
+        "plirotita_pososto"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+      "updated": "2026-12",
+      "size": 9407,
+      "files": {
+        "csv": {
+          "name": "el-fylakes-chorititita-kratoumenoi_EL.csv",
+          "size": 1310
+        },
+        "xlsx": {
+          "name": "el-fylakes-chorititita-kratoumenoi_EL.xlsx",
+          "size": 7752
         }
       }
     },

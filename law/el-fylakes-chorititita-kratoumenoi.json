@@ -1,0 +1,258 @@
+{
+  "id": "el-fylakes-chorititita-kratoumenoi",
+  "name": "Σωφρονιστικά καταστήματα της Ελλάδας: χωρητικότητα και κρατούμενοι (2008–2024)",
+  "title": "Σωφρονιστικά καταστήματα της Ελλάδας: χωρητικότητα και κρατούμενοι (2008–2024)",
+  "description": "Επίσημη χωρητικότητα των φυλακών της Ελλάδας και πραγματικός αριθμός κρατουμένων ανά έτος (2008–2024), σε απόλυτους αριθμούς και ανά 100.000 κατοίκους, με ποσοστό πληρότητας (υπολογισμένο) και αριθμό κρατουμένων για ανθρωποκτονία εκ προθέσεως, βιασμό και σεξουαλική επίθεση. Πηγή: Eurostat (crim_pris_cap, crim_pris_off).",
+  "category": "law",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "episimi_chorititita",
+      "label": "Episimi Chorititita",
+      "type": "number"
+    },
+    {
+      "key": "kratoumenoi",
+      "label": "Kratoumenoi",
+      "type": "number"
+    },
+    {
+      "key": "episimi_chorititita_ana_100000",
+      "label": "Episimi Chorititita Ana 100000",
+      "type": "number"
+    },
+    {
+      "key": "kratoumenoi_ana_100000",
+      "label": "Kratoumenoi Ana 100000",
+      "type": "number"
+    },
+    {
+      "key": "kratoumenoi_anthropoktonia",
+      "label": "Kratoumenoi Anthropoktonia",
+      "type": "number"
+    },
+    {
+      "key": "kratoumenoi_viasmos",
+      "label": "Kratoumenoi Viasmos",
+      "type": "number"
+    },
+    {
+      "key": "kratoumenoi_seksoualiki_epithesi",
+      "label": "Kratoumenoi Seksoualiki Epithesi",
+      "type": "number"
+    },
+    {
+      "key": "plirotita_pososto",
+      "label": "Plirotita Pososto",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "etos": 2008,
+      "episimi_chorititita": 9664,
+      "kratoumenoi": 11736,
+      "episimi_chorititita_ana_100000": 86.42,
+      "kratoumenoi_ana_100000": 110.13,
+      "kratoumenoi_anthropoktonia": 756,
+      "kratoumenoi_viasmos": 202,
+      "kratoumenoi_seksoualiki_epithesi": 93,
+      "plirotita_pososto": 121.4
+    },
+    {
+      "etos": 2009,
+      "episimi_chorititita": 9723,
+      "kratoumenoi": 11364,
+      "episimi_chorititita_ana_100000": 87.64,
+      "kratoumenoi_ana_100000": 102.43,
+      "kratoumenoi_anthropoktonia": 608,
+      "kratoumenoi_viasmos": 216,
+      "kratoumenoi_seksoualiki_epithesi": 104,
+      "plirotita_pososto": 116.9
+    },
+    {
+      "etos": 2010,
+      "episimi_chorititita": 10326,
+      "kratoumenoi": 12349,
+      "episimi_chorititita_ana_100000": 92.87,
+      "kratoumenoi_ana_100000": 111.06,
+      "kratoumenoi_anthropoktonia": 670,
+      "kratoumenoi_viasmos": 220,
+      "kratoumenoi_seksoualiki_epithesi": 113,
+      "plirotita_pososto": 119.6
+    },
+    {
+      "etos": 2011,
+      "episimi_chorititita": 10376,
+      "kratoumenoi": 12479,
+      "episimi_chorititita_ana_100000": 93.28,
+      "kratoumenoi_ana_100000": 112.19,
+      "kratoumenoi_anthropoktonia": 724,
+      "kratoumenoi_viasmos": 207,
+      "kratoumenoi_seksoualiki_epithesi": 59,
+      "plirotita_pososto": 120.3
+    },
+    {
+      "etos": 2012,
+      "episimi_chorititita": 9886,
+      "kratoumenoi": 12475,
+      "episimi_chorititita_ana_100000": 89.17,
+      "kratoumenoi_ana_100000": 112.53,
+      "kratoumenoi_anthropoktonia": 853,
+      "kratoumenoi_viasmos": 177,
+      "kratoumenoi_seksoualiki_epithesi": 168,
+      "plirotita_pososto": 126.2
+    },
+    {
+      "etos": 2013,
+      "episimi_chorititita": 9909,
+      "kratoumenoi": 12693,
+      "episimi_chorititita_ana_100000": 90.05,
+      "kratoumenoi_ana_100000": 115.35,
+      "kratoumenoi_anthropoktonia": 817,
+      "kratoumenoi_viasmos": 179,
+      "kratoumenoi_seksoualiki_epithesi": 118,
+      "plirotita_pososto": 128.1
+    },
+    {
+      "etos": 2014,
+      "episimi_chorititita": 9886,
+      "kratoumenoi": 11798,
+      "episimi_chorititita_ana_100000": 90.47,
+      "kratoumenoi_ana_100000": 107.97,
+      "kratoumenoi_anthropoktonia": 874,
+      "kratoumenoi_viasmos": 201,
+      "kratoumenoi_seksoualiki_epithesi": 174,
+      "plirotita_pososto": 119.3
+    },
+    {
+      "etos": 2015,
+      "episimi_chorititita": 9886,
+      "kratoumenoi": 9611,
+      "episimi_chorititita_ana_100000": 91.05,
+      "kratoumenoi_ana_100000": 88.52,
+      "kratoumenoi_anthropoktonia": 806,
+      "kratoumenoi_viasmos": 139,
+      "kratoumenoi_seksoualiki_epithesi": 136,
+      "plirotita_pososto": 97.2
+    },
+    {
+      "etos": 2016,
+      "episimi_chorititita": 9815,
+      "kratoumenoi": 9560,
+      "episimi_chorititita_ana_100000": 91.02,
+      "kratoumenoi_ana_100000": 88.65,
+      "kratoumenoi_anthropoktonia": 854,
+      "kratoumenoi_viasmos": 171,
+      "kratoumenoi_seksoualiki_epithesi": 208,
+      "plirotita_pososto": 97.4
+    },
+    {
+      "etos": 2017,
+      "episimi_chorititita": 9935,
+      "kratoumenoi": 10011,
+      "episimi_chorititita_ana_100000": 92.26,
+      "kratoumenoi_ana_100000": 92.97,
+      "kratoumenoi_anthropoktonia": 867,
+      "kratoumenoi_viasmos": 307,
+      "kratoumenoi_seksoualiki_epithesi": 273,
+      "plirotita_pososto": 100.8
+    },
+    {
+      "etos": 2018,
+      "episimi_chorititita": 9935,
+      "kratoumenoi": 10654,
+      "episimi_chorititita_ana_100000": 92.49,
+      "kratoumenoi_ana_100000": 99.19,
+      "kratoumenoi_anthropoktonia": 844,
+      "kratoumenoi_viasmos": 281,
+      "kratoumenoi_seksoualiki_epithesi": 206,
+      "plirotita_pososto": 107.2
+    },
+    {
+      "etos": 2019,
+      "episimi_chorititita": 9935,
+      "kratoumenoi": 10891,
+      "episimi_chorititita_ana_100000": 92.64,
+      "kratoumenoi_ana_100000": 101.55,
+      "kratoumenoi_anthropoktonia": 862,
+      "kratoumenoi_viasmos": 348,
+      "kratoumenoi_seksoualiki_epithesi": 207,
+      "plirotita_pososto": 109.6
+    },
+    {
+      "etos": 2020,
+      "episimi_chorititita": 10175,
+      "kratoumenoi": 11379,
+      "episimi_chorititita_ana_100000": 94.93,
+      "kratoumenoi_ana_100000": 106.16,
+      "kratoumenoi_anthropoktonia": 832,
+      "kratoumenoi_viasmos": 339,
+      "kratoumenoi_seksoualiki_epithesi": 202,
+      "plirotita_pososto": 111.8
+    },
+    {
+      "etos": 2021,
+      "episimi_chorititita": 10175,
+      "kratoumenoi": 11030,
+      "episimi_chorititita_ana_100000": 95.28,
+      "kratoumenoi_ana_100000": 103.29,
+      "kratoumenoi_anthropoktonia": 708,
+      "kratoumenoi_viasmos": 290,
+      "kratoumenoi_seksoualiki_epithesi": 300,
+      "plirotita_pososto": 108.4
+    },
+    {
+      "etos": 2022,
+      "episimi_chorititita": 10175,
+      "kratoumenoi": 10526,
+      "episimi_chorititita_ana_100000": 97.28,
+      "kratoumenoi_ana_100000": 100.63,
+      "kratoumenoi_anthropoktonia": 784,
+      "kratoumenoi_viasmos": 301,
+      "kratoumenoi_seksoualiki_epithesi": 304,
+      "plirotita_pososto": 103.4
+    },
+    {
+      "etos": 2023,
+      "episimi_chorititita": 10163,
+      "kratoumenoi": 10242,
+      "episimi_chorititita_ana_100000": 97.7,
+      "kratoumenoi_ana_100000": 98.35,
+      "kratoumenoi_anthropoktonia": 645,
+      "kratoumenoi_viasmos": 308,
+      "kratoumenoi_seksoualiki_epithesi": 317,
+      "plirotita_pososto": 100.8
+    },
+    {
+      "etos": 2024,
+      "episimi_chorititita": 10775,
+      "kratoumenoi": 11484,
+      "episimi_chorititita_ana_100000": 103.85,
+      "kratoumenoi_ana_100000": 110.68,
+      "kratoumenoi_anthropoktonia": 784,
+      "kratoumenoi_viasmos": 264,
+      "kratoumenoi_seksoualiki_epithesi": 316,
+      "plirotita_pososto": 106.6
+    }
+  ],
+  "meta": {
+    "title": "Σωφρονιστικά καταστήματα της Ελλάδας: χωρητικότητα και κρατούμενοι (2008–2024) - Free Download",
+    "description": "Επίσημη χωρητικότητα των φυλακών της Ελλάδας και πραγματικός αριθμός κρατουμένων ανά έτος (2008–2024), σε απόλυτους αριθμούς και ανά 100.000 κατοίκους, με ποσοστό πληρότητας (υπολογισμένο) και αριθμό κρατουμένων για ανθρωποκτονία εκ προθέσεως, βιασμό και σεξουαλική επίθεση. Πηγή: Eurostat (crim_pris_cap, crim_pris_off). Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Σωφρονιστικά καταστήματα της Ελλάδας: χωρητικότητα και κρατούμενοι (2008–2024) | ListBase",
+    "seo_description": "Download Σωφρονιστικά καταστήματα της Ελλάδας: χωρητικότητα και κρατούμενοι (2008–2024) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table"
+    ]
+  }
+}
