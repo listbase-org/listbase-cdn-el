@@ -1,0 +1,546 @@
+{
+  "id": "el-mathites-xenes-glosses-ana-vathmida",
+  "name": "Εκμάθηση ξένων γλωσσών στα σχολεία της Ελλάδας ανά βαθμίδα (2013–2024)",
+  "title": "Εκμάθηση ξένων γλωσσών στα σχολεία της Ελλάδας ανά βαθμίδα (2013–2024)",
+  "description": "Αριθμός μαθητών που διδάσκονται αγγλικά, γαλλικά, γερμανικά, ιταλικά και ισπανικά στην Ελλάδα ανά βαθμίδα εκπαίδευσης (ISCED 1, 2, 3 γενική και επαγγελματική) και σχολικό έτος (2013–2024). Η στήλη «σύνολο» είναι το άθροισμα όλων των εκμαθήσεων ξένων γλωσσών. Πηγή: Eurostat (educ_uoe_lang01).",
+  "category": "language",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table",
+  "updated": "2026-12",
+  "record_count": 48,
+  "columns": [
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "vathmida",
+      "label": "Vathmida",
+      "type": "string"
+    },
+    {
+      "key": "agglika",
+      "label": "Agglika",
+      "type": "number"
+    },
+    {
+      "key": "gallika",
+      "label": "Gallika",
+      "type": "number"
+    },
+    {
+      "key": "germanika",
+      "label": "Germanika",
+      "type": "number"
+    },
+    {
+      "key": "italika",
+      "label": "Italika",
+      "type": "number"
+    },
+    {
+      "key": "ispanika",
+      "label": "Ispanika",
+      "type": "number"
+    },
+    {
+      "key": "synolo_ekmathiseon",
+      "label": "Synolo Ekmathiseon",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "etos": 2013,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 466322,
+      "gallika": 92478,
+      "germanika": 74821,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 633621
+    },
+    {
+      "etos": 2013,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 315189,
+      "gallika": 157130,
+      "germanika": 142765,
+      "italika": 4196,
+      "ispanika": 398,
+      "synolo_ekmathiseon": 619678
+    },
+    {
+      "etos": 2013,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 230381,
+      "gallika": 11428,
+      "germanika": 6106,
+      "italika": 157,
+      "ispanika": 156,
+      "synolo_ekmathiseon": 248228
+    },
+    {
+      "etos": 2013,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 56963,
+      "gallika": 4901,
+      "germanika": 0,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 61864
+    },
+    {
+      "etos": 2014,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 501098,
+      "gallika": 99659,
+      "germanika": 81656,
+      "italika": "",
+      "ispanika": "",
+      "synolo_ekmathiseon": 682413
+    },
+    {
+      "etos": 2014,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 308707,
+      "gallika": 152725,
+      "germanika": 146229,
+      "italika": 2642,
+      "ispanika": "",
+      "synolo_ekmathiseon": 610303
+    },
+    {
+      "etos": 2014,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 227164,
+      "gallika": 10664,
+      "germanika": 6068,
+      "italika": 629,
+      "ispanika": "",
+      "synolo_ekmathiseon": 244525
+    },
+    {
+      "etos": 2014,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 55827,
+      "gallika": 2999,
+      "germanika": 365,
+      "italika": 134,
+      "ispanika": "",
+      "synolo_ekmathiseon": 59325
+    },
+    {
+      "etos": 2015,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 495066,
+      "gallika": 98647,
+      "germanika": 84452,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 678165
+    },
+    {
+      "etos": 2015,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 309145,
+      "gallika": 152792,
+      "germanika": 149419,
+      "italika": 1552,
+      "ispanika": 254,
+      "synolo_ekmathiseon": 613162
+    },
+    {
+      "etos": 2015,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 210116,
+      "gallika": 9261,
+      "germanika": 7372,
+      "italika": 50,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 226799
+    },
+    {
+      "etos": 2015,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 50042,
+      "gallika": 850,
+      "germanika": 75,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 50967
+    },
+    {
+      "etos": 2016,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 501380,
+      "gallika": 104888,
+      "germanika": 87013,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 693281
+    },
+    {
+      "etos": 2016,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 313439,
+      "gallika": 150818,
+      "germanika": 151968,
+      "italika": 165,
+      "ispanika": 244,
+      "synolo_ekmathiseon": 616634
+    },
+    {
+      "etos": 2016,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 219222,
+      "gallika": 10943,
+      "germanika": 9485,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 239650
+    },
+    {
+      "etos": 2016,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 67401,
+      "gallika": 764,
+      "germanika": 0,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 68165
+    },
+    {
+      "etos": 2017,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 621697,
+      "gallika": 115212,
+      "germanika": 93039,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 829948
+    },
+    {
+      "etos": 2017,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 314903,
+      "gallika": 150539,
+      "germanika": 151862,
+      "italika": 1149,
+      "ispanika": 265,
+      "synolo_ekmathiseon": 618718
+    },
+    {
+      "etos": 2017,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 221620,
+      "gallika": 11204,
+      "germanika": 10938,
+      "italika": 51,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 243813
+    },
+    {
+      "etos": 2017,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 66996,
+      "gallika": 730,
+      "germanika": "",
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 67726
+    },
+    {
+      "etos": 2018,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 624863,
+      "gallika": 113913,
+      "germanika": 99709,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 838485
+    },
+    {
+      "etos": 2018,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 315196,
+      "gallika": 151097,
+      "germanika": 151298,
+      "italika": 2147,
+      "ispanika": 284,
+      "synolo_ekmathiseon": 620022
+    },
+    {
+      "etos": 2018,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 221372,
+      "gallika": 12527,
+      "germanika": 11940,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 245839
+    },
+    {
+      "etos": 2018,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 65307,
+      "gallika": 1323,
+      "germanika": 0,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 66630
+    },
+    {
+      "etos": 2019,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 618522,
+      "gallika": 114328,
+      "germanika": 103570,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 836420
+    },
+    {
+      "etos": 2019,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 321185,
+      "gallika": 154703,
+      "germanika": 151101,
+      "italika": 3294,
+      "ispanika": 966,
+      "synolo_ekmathiseon": 631249
+    },
+    {
+      "etos": 2019,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 216489,
+      "gallika": 11075,
+      "germanika": 11581,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 239145
+    },
+    {
+      "etos": 2019,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 73470,
+      "gallika": 823,
+      "germanika": 73,
+      "italika": 0,
+      "ispanika": 19,
+      "synolo_ekmathiseon": 74385
+    },
+    {
+      "etos": 2020,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 609881,
+      "gallika": 118996,
+      "germanika": 104038,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 832915
+    },
+    {
+      "etos": 2020,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 325056,
+      "gallika": 156577,
+      "germanika": 152828,
+      "italika": 3602,
+      "ispanika": 439,
+      "synolo_ekmathiseon": 638502
+    },
+    {
+      "etos": 2020,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 188673,
+      "gallika": 10833,
+      "germanika": 10407,
+      "italika": 0,
+      "ispanika": 54,
+      "synolo_ekmathiseon": 209967
+    },
+    {
+      "etos": 2020,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 80589,
+      "gallika": 2225,
+      "germanika": 617,
+      "italika": 0,
+      "ispanika": 64,
+      "synolo_ekmathiseon": 83495
+    },
+    {
+      "etos": 2021,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 592497,
+      "gallika": 118941,
+      "germanika": 100216,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 811654
+    },
+    {
+      "etos": 2021,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 332476,
+      "gallika": 158850,
+      "germanika": 158172,
+      "italika": 4006,
+      "ispanika": 513,
+      "synolo_ekmathiseon": 654017
+    },
+    {
+      "etos": 2021,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 227364,
+      "gallika": 74377,
+      "germanika": 72082,
+      "italika": 19,
+      "ispanika": 29,
+      "synolo_ekmathiseon": 373871
+    },
+    {
+      "etos": 2021,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 86010,
+      "gallika": 1743,
+      "germanika": 210,
+      "italika": 0,
+      "ispanika": 30,
+      "synolo_ekmathiseon": 87993
+    },
+    {
+      "etos": 2022,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 558297,
+      "gallika": 114129,
+      "germanika": 85882,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 758308
+    },
+    {
+      "etos": 2022,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 334678,
+      "gallika": 160536,
+      "germanika": 159378,
+      "italika": 4118,
+      "ispanika": 669,
+      "synolo_ekmathiseon": 659379
+    },
+    {
+      "etos": 2022,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 228170,
+      "gallika": 76784,
+      "germanika": 72092,
+      "italika": 122,
+      "ispanika": 198,
+      "synolo_ekmathiseon": 377366
+    },
+    {
+      "etos": 2022,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 88080,
+      "gallika": 1273,
+      "germanika": 113,
+      "italika": 10,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 89476
+    },
+    {
+      "etos": 2023,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 549694,
+      "gallika": 120603,
+      "germanika": 75538,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 745835
+    },
+    {
+      "etos": 2023,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 333342,
+      "gallika": 163542,
+      "germanika": 155588,
+      "italika": 4220,
+      "ispanika": 689,
+      "synolo_ekmathiseon": 657381
+    },
+    {
+      "etos": 2023,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 228030,
+      "gallika": 75463,
+      "germanika": 73359,
+      "italika": 150,
+      "ispanika": 287,
+      "synolo_ekmathiseon": 377289
+    },
+    {
+      "etos": 2023,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 87747,
+      "gallika": 1180,
+      "germanika": 80,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 89007
+    },
+    {
+      "etos": 2024,
+      "vathmida": "Πρωτοβάθμια (Δημοτικό)",
+      "agglika": 539336,
+      "gallika": 122909,
+      "germanika": 67722,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 730553
+    },
+    {
+      "etos": 2024,
+      "vathmida": "Κατώτερη δευτεροβάθμια (Γυμνάσιο)",
+      "agglika": 325862,
+      "gallika": 165365,
+      "germanika": 146072,
+      "italika": 4056,
+      "ispanika": 874,
+      "synolo_ekmathiseon": 642229
+    },
+    {
+      "etos": 2024,
+      "vathmida": "Ανώτερη δευτεροβάθμια γενική (Γενικό Λύκειο)",
+      "agglika": 233926,
+      "gallika": 77803,
+      "germanika": 75201,
+      "italika": 151,
+      "ispanika": 312,
+      "synolo_ekmathiseon": 387393
+    },
+    {
+      "etos": 2024,
+      "vathmida": "Ανώτερη δευτεροβάθμια επαγγελματική (ΕΠΑΛ)",
+      "agglika": 88923,
+      "gallika": 766,
+      "germanika": 8,
+      "italika": 0,
+      "ispanika": 0,
+      "synolo_ekmathiseon": 89697
+    }
+  ],
+  "meta": {
+    "title": "Εκμάθηση ξένων γλωσσών στα σχολεία της Ελλάδας ανά βαθμίδα (2013–2024) - Free Download",
+    "description": "Αριθμός μαθητών που διδάσκονται αγγλικά, γαλλικά, γερμανικά, ιταλικά και ισπανικά στην Ελλάδα ανά βαθμίδα εκπαίδευσης (ISCED 1, 2, 3 γενική και επαγγελματική) και σχολικό έτος (2013–2024). Η στήλη «σύνολο» είναι το άθροισμα όλων των εκμαθήσεων ξένων γλωσσών. Πηγή: Eurostat (educ_uoe_lang01). Contains 48 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Εκμάθηση ξένων γλωσσών στα σχολεία της Ελλάδας ανά βαθμίδα (2013–2024) | ListBase",
+    "seo_description": "Download Εκμάθηση ξένων γλωσσών στα σχολεία της Ελλάδας ανά βαθμίδα (2013–2024) — 48 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 48 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table"
+    ]
+  }
+}
