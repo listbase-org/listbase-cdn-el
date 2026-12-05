@@ -1,0 +1,360 @@
+{
+  "id": "el-times-ilektrikou-reumatos-noikokyria",
+  "name": "Τιμές ηλεκτρικού ρεύματος για νοικοκυριά στην Ελλάδα ανά εξάμηνο (2007–2026)",
+  "title": "Τιμές ηλεκτρικού ρεύματος για νοικοκυριά στην Ελλάδα ανά εξάμηνο (2007–2026)",
+  "description": "Μέση τιμή ηλεκτρικής ενέργειας για οικιακούς καταναλωτές στην Ελλάδα (ζώνη κατανάλωσης DC: 2.500–4.999 kWh ετησίως) σε ευρώ ανά kWh, χωρίς φόρους και τέλη, χωρίς ΦΠΑ και με όλους τους φόρους, ανά εξάμηνο. Πηγή: Eurostat (nrg_pc_204).",
+  "category": "economy",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
+  "updated": "2026-12",
+  "record_count": 38,
+  "columns": [
+    {
+      "key": "periodos",
+      "label": "Periodos",
+      "type": "string"
+    },
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "examino",
+      "label": "Examino",
+      "type": "string"
+    },
+    {
+      "key": "timi_choris_foros_eur_kwh",
+      "label": "Timi Choris Foros Eur Kwh",
+      "type": "number"
+    },
+    {
+      "key": "timi_choris_fpa_eur_kwh",
+      "label": "Timi Choris Fpa Eur Kwh",
+      "type": "number"
+    },
+    {
+      "key": "timi_me_olous_foros_eur_kwh",
+      "label": "Timi Me Olous Foros Eur Kwh",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "periodos": "2007-Β",
+      "etos": 2007,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.09,
+      "timi_choris_fpa_eur_kwh": 0.09,
+      "timi_me_olous_foros_eur_kwh": 0.0984
+    },
+    {
+      "periodos": "2008-Α",
+      "etos": 2008,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.0957,
+      "timi_choris_fpa_eur_kwh": 0.096,
+      "timi_me_olous_foros_eur_kwh": 0.1047
+    },
+    {
+      "periodos": "2008-Β",
+      "etos": 2008,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1005,
+      "timi_choris_fpa_eur_kwh": 0.1005,
+      "timi_me_olous_foros_eur_kwh": 0.1099
+    },
+    {
+      "periodos": "2009-Α",
+      "etos": 2009,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1055,
+      "timi_choris_fpa_eur_kwh": 0.1055,
+      "timi_me_olous_foros_eur_kwh": 0.1154
+    },
+    {
+      "periodos": "2009-Β",
+      "etos": 2009,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.0942,
+      "timi_choris_fpa_eur_kwh": 0.0947,
+      "timi_me_olous_foros_eur_kwh": 0.1032
+    },
+    {
+      "periodos": "2010-Α",
+      "etos": 2010,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.0975,
+      "timi_choris_fpa_eur_kwh": 0.1079,
+      "timi_me_olous_foros_eur_kwh": 0.1181
+    },
+    {
+      "periodos": "2010-Β",
+      "etos": 2010,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.0959,
+      "timi_choris_fpa_eur_kwh": 0.1091,
+      "timi_me_olous_foros_eur_kwh": 0.1211
+    },
+    {
+      "periodos": "2011-Α",
+      "etos": 2011,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1025,
+      "timi_choris_fpa_eur_kwh": 0.1104,
+      "timi_me_olous_foros_eur_kwh": 0.125
+    },
+    {
+      "periodos": "2011-Β",
+      "etos": 2011,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1003,
+      "timi_choris_fpa_eur_kwh": 0.1096,
+      "timi_me_olous_foros_eur_kwh": 0.1238
+    },
+    {
+      "periodos": "2012-Α",
+      "etos": 2012,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1065,
+      "timi_choris_fpa_eur_kwh": 0.1231,
+      "timi_me_olous_foros_eur_kwh": 0.1391
+    },
+    {
+      "periodos": "2012-Β",
+      "etos": 2012,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1072,
+      "timi_choris_fpa_eur_kwh": 0.1255,
+      "timi_me_olous_foros_eur_kwh": 0.1418
+    },
+    {
+      "periodos": "2013-Α",
+      "etos": 2013,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.117,
+      "timi_choris_fpa_eur_kwh": 0.1384,
+      "timi_me_olous_foros_eur_kwh": 0.1563
+    },
+    {
+      "periodos": "2013-Β",
+      "etos": 2013,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1193,
+      "timi_choris_fpa_eur_kwh": 0.1501,
+      "timi_me_olous_foros_eur_kwh": 0.1697
+    },
+    {
+      "periodos": "2014-Α",
+      "etos": 2014,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1204,
+      "timi_choris_fpa_eur_kwh": 0.1564,
+      "timi_me_olous_foros_eur_kwh": 0.1767
+    },
+    {
+      "periodos": "2014-Β",
+      "etos": 2014,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1216,
+      "timi_choris_fpa_eur_kwh": 0.158,
+      "timi_me_olous_foros_eur_kwh": 0.1785
+    },
+    {
+      "periodos": "2015-Α",
+      "etos": 2015,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1211,
+      "timi_choris_fpa_eur_kwh": 0.1564,
+      "timi_me_olous_foros_eur_kwh": 0.1767
+    },
+    {
+      "periodos": "2015-Β",
+      "etos": 2015,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1227,
+      "timi_choris_fpa_eur_kwh": 0.1567,
+      "timi_me_olous_foros_eur_kwh": 0.1771
+    },
+    {
+      "periodos": "2016-Α",
+      "etos": 2016,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1162,
+      "timi_choris_fpa_eur_kwh": 0.152,
+      "timi_me_olous_foros_eur_kwh": 0.1716
+    },
+    {
+      "periodos": "2016-Β",
+      "etos": 2016,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1185,
+      "timi_choris_fpa_eur_kwh": 0.1528,
+      "timi_me_olous_foros_eur_kwh": 0.1723
+    },
+    {
+      "periodos": "2017-Α",
+      "etos": 2017,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1139,
+      "timi_choris_fpa_eur_kwh": 0.1514,
+      "timi_me_olous_foros_eur_kwh": 0.1711
+    },
+    {
+      "periodos": "2017-Β",
+      "etos": 2017,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.109,
+      "timi_choris_fpa_eur_kwh": 0.146,
+      "timi_me_olous_foros_eur_kwh": 0.162
+    },
+    {
+      "periodos": "2018-Α",
+      "etos": 2018,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1132,
+      "timi_choris_fpa_eur_kwh": 0.1482,
+      "timi_me_olous_foros_eur_kwh": 0.1672
+    },
+    {
+      "periodos": "2018-Β",
+      "etos": 2018,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1125,
+      "timi_choris_fpa_eur_kwh": 0.1458,
+      "timi_me_olous_foros_eur_kwh": 0.1646
+    },
+    {
+      "periodos": "2019-Α",
+      "etos": 2019,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1141,
+      "timi_choris_fpa_eur_kwh": 0.1433,
+      "timi_me_olous_foros_eur_kwh": 0.1595
+    },
+    {
+      "periodos": "2019-Β",
+      "etos": 2019,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1189,
+      "timi_choris_fpa_eur_kwh": 0.1463,
+      "timi_me_olous_foros_eur_kwh": 0.1551
+    },
+    {
+      "periodos": "2020-Α",
+      "etos": 2020,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1285,
+      "timi_choris_fpa_eur_kwh": 0.158,
+      "timi_me_olous_foros_eur_kwh": 0.1674
+    },
+    {
+      "periodos": "2020-Β",
+      "etos": 2020,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1278,
+      "timi_choris_fpa_eur_kwh": 0.1549,
+      "timi_me_olous_foros_eur_kwh": 0.1641
+    },
+    {
+      "periodos": "2021-Α",
+      "etos": 2021,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1305,
+      "timi_choris_fpa_eur_kwh": 0.1585,
+      "timi_me_olous_foros_eur_kwh": 0.168
+    },
+    {
+      "periodos": "2021-Β",
+      "etos": 2021,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1588,
+      "timi_choris_fpa_eur_kwh": 0.1864,
+      "timi_me_olous_foros_eur_kwh": 0.1974
+    },
+    {
+      "periodos": "2022-Α",
+      "etos": 2022,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.295,
+      "timi_choris_fpa_eur_kwh": 0.1982,
+      "timi_me_olous_foros_eur_kwh": 0.2101
+    },
+    {
+      "periodos": "2022-Β",
+      "etos": 2022,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.4556,
+      "timi_choris_fpa_eur_kwh": 0.2304,
+      "timi_me_olous_foros_eur_kwh": 0.2438
+    },
+    {
+      "periodos": "2023-Α",
+      "etos": 2023,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1876,
+      "timi_choris_fpa_eur_kwh": 0.2195,
+      "timi_me_olous_foros_eur_kwh": 0.2327
+    },
+    {
+      "periodos": "2023-Β",
+      "etos": 2023,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1905,
+      "timi_choris_fpa_eur_kwh": 0.2179,
+      "timi_me_olous_foros_eur_kwh": 0.2309
+    },
+    {
+      "periodos": "2024-Α",
+      "etos": 2024,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1888,
+      "timi_choris_fpa_eur_kwh": 0.2094,
+      "timi_me_olous_foros_eur_kwh": 0.2218
+    },
+    {
+      "periodos": "2024-Β",
+      "etos": 2024,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.193,
+      "timi_choris_fpa_eur_kwh": 0.2181,
+      "timi_me_olous_foros_eur_kwh": 0.2311
+    },
+    {
+      "periodos": "2025-Α",
+      "etos": 2025,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1947,
+      "timi_choris_fpa_eur_kwh": 0.2172,
+      "timi_me_olous_foros_eur_kwh": 0.2305
+    },
+    {
+      "periodos": "2025-Β",
+      "etos": 2025,
+      "examino": "Β΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1953,
+      "timi_choris_fpa_eur_kwh": 0.2247,
+      "timi_me_olous_foros_eur_kwh": 0.2381
+    },
+    {
+      "periodos": "2026-Α",
+      "etos": 2026,
+      "examino": "Α΄ εξάμηνο",
+      "timi_choris_foros_eur_kwh": 0.1967,
+      "timi_choris_fpa_eur_kwh": 0.2266,
+      "timi_me_olous_foros_eur_kwh": 0.2401
+    }
+  ],
+  "meta": {
+    "title": "Τιμές ηλεκτρικού ρεύματος για νοικοκυριά στην Ελλάδα ανά εξάμηνο (2007–2026) - Free Download",
+    "description": "Μέση τιμή ηλεκτρικής ενέργειας για οικιακούς καταναλωτές στην Ελλάδα (ζώνη κατανάλωσης DC: 2.500–4.999 kWh ετησίως) σε ευρώ ανά kWh, χωρίς φόρους και τέλη, χωρίς ΦΠΑ και με όλους τους φόρους, ανά εξάμηνο. Πηγή: Eurostat (nrg_pc_204). Contains 38 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Τιμές ηλεκτρικού ρεύματος για νοικοκυριά στην Ελλάδα ανά εξάμηνο (2007–2026) | ListBase",
+    "seo_description": "Download Τιμές ηλεκτρικού ρεύματος για νοικοκυριά στην Ελλάδα ανά εξάμηνο (2007–2026) — 38 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 38 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table"
+    ]
+  }
+}
