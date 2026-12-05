@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-05T02:14:28.364Z",
-  "total_datasets": 560,
-  "total_records": 206319,
+  "generated": "2026-12-05T02:14:37.486Z",
+  "total_datasets": 561,
+  "total_records": 206331,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -2097,6 +2097,35 @@
         "xlsx": {
           "name": "el-attikis-scholeia_EL.xlsx",
           "size": 230164
+        }
+      }
+    },
+    {
+      "id": "el-ekpaideftikoi-ana-vathmida",
+      "name": "Εκπαιδευτικοί ανά βαθμίδα εκπαίδευσης στην Ελλάδα (2013–2024)",
+      "category": "education",
+      "record_count": 12,
+      "columns": [
+        "etos",
+        "nipiagogeio",
+        "dimotiko",
+        "gymnasio",
+        "geniko_lykeio",
+        "epaggelmatiko_lykeio",
+        "metadefterovathmia",
+        "tritovathmia"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+      "updated": "2026-12",
+      "size": 5890,
+      "files": {
+        "csv": {
+          "name": "el-ekpaideftikoi-ana-vathmida_EL.csv",
+          "size": 872
+        },
+        "xlsx": {
+          "name": "el-ekpaideftikoi-ana-vathmida_EL.xlsx",
+          "size": 7450
         }
       }
     },

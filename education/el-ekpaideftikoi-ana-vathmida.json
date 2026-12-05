@@ -1,0 +1,186 @@
+{
+  "id": "el-ekpaideftikoi-ana-vathmida",
+  "name": "Εκπαιδευτικοί ανά βαθμίδα εκπαίδευσης στην Ελλάδα (2013–2024)",
+  "title": "Εκπαιδευτικοί ανά βαθμίδα εκπαίδευσης στην Ελλάδα (2013–2024)",
+  "description": "Αριθμός εκπαιδευτικών (διδακτικό προσωπικό) στην Ελλάδα ανά έτος και βαθμίδα: νηπιαγωγείο, δημοτικό, γυμνάσιο, γενικό λύκειο, επαγγελματικό λύκειο, μεταδευτεροβάθμια και τριτοβάθμια εκπαίδευση (ISCED 02–8). Πηγή: Eurostat (educ_uoe_perp01).",
+  "category": "education",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "nipiagogeio",
+      "label": "Nipiagogeio",
+      "type": "number"
+    },
+    {
+      "key": "dimotiko",
+      "label": "Dimotiko",
+      "type": "number"
+    },
+    {
+      "key": "gymnasio",
+      "label": "Gymnasio",
+      "type": "number"
+    },
+    {
+      "key": "geniko_lykeio",
+      "label": "Geniko Lykeio",
+      "type": "number"
+    },
+    {
+      "key": "epaggelmatiko_lykeio",
+      "label": "Epaggelmatiko Lykeio",
+      "type": "number"
+    },
+    {
+      "key": "metadefterovathmia",
+      "label": "Metadefterovathmia",
+      "type": "number"
+    },
+    {
+      "key": "tritovathmia",
+      "label": "Tritovathmia",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "etos": 2013,
+      "nipiagogeio": 14026,
+      "dimotiko": 66735,
+      "gymnasio": 44087,
+      "geniko_lykeio": 27411,
+      "epaggelmatiko_lykeio": 18574,
+      "metadefterovathmia": 6126,
+      "tritovathmia": 17877
+    },
+    {
+      "etos": 2014,
+      "nipiagogeio": 13708,
+      "dimotiko": 66551,
+      "gymnasio": 40159,
+      "geniko_lykeio": 24382,
+      "epaggelmatiko_lykeio": 15847,
+      "metadefterovathmia": 5581,
+      "tritovathmia": 15221
+    },
+    {
+      "etos": 2015,
+      "nipiagogeio": 14998,
+      "dimotiko": 66755,
+      "gymnasio": 39428,
+      "geniko_lykeio": 23511,
+      "epaggelmatiko_lykeio": 13534,
+      "metadefterovathmia": 9797,
+      "tritovathmia": 15412
+    },
+    {
+      "etos": 2016,
+      "nipiagogeio": 14532,
+      "dimotiko": 69716,
+      "gymnasio": 41817,
+      "geniko_lykeio": 23879,
+      "epaggelmatiko_lykeio": 13131,
+      "metadefterovathmia": 12377,
+      "tritovathmia": 17880
+    },
+    {
+      "etos": 2017,
+      "nipiagogeio": 14608,
+      "dimotiko": 69214,
+      "gymnasio": 41483,
+      "geniko_lykeio": 23882,
+      "epaggelmatiko_lykeio": 12650,
+      "metadefterovathmia": 9921,
+      "tritovathmia": 18968
+    },
+    {
+      "etos": 2018,
+      "nipiagogeio": 14951,
+      "dimotiko": 70598,
+      "gymnasio": 41847,
+      "geniko_lykeio": 24039,
+      "epaggelmatiko_lykeio": 12619,
+      "metadefterovathmia": 10160,
+      "tritovathmia": 17288
+    },
+    {
+      "etos": 2019,
+      "nipiagogeio": 15494,
+      "dimotiko": 74311,
+      "gymnasio": 42929,
+      "geniko_lykeio": 23737,
+      "epaggelmatiko_lykeio": 13198,
+      "metadefterovathmia": 10702,
+      "tritovathmia": 19861
+    },
+    {
+      "etos": 2020,
+      "nipiagogeio": 16747,
+      "dimotiko": 75601,
+      "gymnasio": 42701,
+      "geniko_lykeio": 23990,
+      "epaggelmatiko_lykeio": 13649,
+      "metadefterovathmia": 10686,
+      "tritovathmia": 17049
+    },
+    {
+      "etos": 2021,
+      "nipiagogeio": 18266,
+      "dimotiko": 76829,
+      "gymnasio": 45121,
+      "geniko_lykeio": 24432,
+      "epaggelmatiko_lykeio": 14052,
+      "metadefterovathmia": 11509,
+      "tritovathmia": 20707
+    },
+    {
+      "etos": 2022,
+      "nipiagogeio": 19559,
+      "dimotiko": 74702,
+      "gymnasio": 43796,
+      "geniko_lykeio": 23638,
+      "epaggelmatiko_lykeio": 13870,
+      "metadefterovathmia": 13649,
+      "tritovathmia": 21419
+    },
+    {
+      "etos": 2023,
+      "nipiagogeio": 21396,
+      "dimotiko": 70680,
+      "gymnasio": 45033,
+      "geniko_lykeio": 23691,
+      "epaggelmatiko_lykeio": 13851,
+      "metadefterovathmia": 14938,
+      "tritovathmia": 20240
+    },
+    {
+      "etos": 2024,
+      "nipiagogeio": 22091,
+      "dimotiko": 77598,
+      "gymnasio": 41382,
+      "geniko_lykeio": 23887,
+      "epaggelmatiko_lykeio": 14233,
+      "metadefterovathmia": 16725,
+      "tritovathmia": 19372
+    }
+  ],
+  "meta": {
+    "title": "Εκπαιδευτικοί ανά βαθμίδα εκπαίδευσης στην Ελλάδα (2013–2024) - Free Download",
+    "description": "Αριθμός εκπαιδευτικών (διδακτικό προσωπικό) στην Ελλάδα ανά έτος και βαθμίδα: νηπιαγωγείο, δημοτικό, γυμνάσιο, γενικό λύκειο, επαγγελματικό λύκειο, μεταδευτεροβάθμια και τριτοβάθμια εκπαίδευση (ISCED 02–8). Πηγή: Eurostat (educ_uoe_perp01). Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Εκπαιδευτικοί ανά βαθμίδα εκπαίδευσης στην Ελλάδα (2013–2024) | ListBase",
+    "seo_description": "Download Εκπαιδευτικοί ανά βαθμίδα εκπαίδευσης στην Ελλάδα (2013–2024) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table"
+    ]
+  }
+}
