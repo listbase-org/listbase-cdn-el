@@ -1,0 +1,382 @@
+{
+  "id": "el-katotatos-misthos-ana-examino",
+  "name": "Κατώτατος μηνιαίος μισθός στην Ελλάδα ανά εξάμηνο (1999–2026)",
+  "title": "Κατώτατος μηνιαίος μισθός στην Ελλάδα ανά εξάμηνο (1999–2026)",
+  "description": "Ο εθνικός κατώτατος μικτός μηνιαίος μισθός στην Ελλάδα σε ευρώ, ανά εξάμηνο (1999–2026). Σύμφωνα με τη μεθοδολογία της Eurostat, το ποσό αναφέρεται σε 12 μισθούς ετησίως (οι 14 μισθοί αναγάγονται σε 12). Πηγή: Eurostat (earn_mw_cur).",
+  "category": "economy",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table",
+  "updated": "2026-12",
+  "record_count": 56,
+  "columns": [
+    {
+      "key": "periodos",
+      "label": "Periodos",
+      "type": "string"
+    },
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "examino",
+      "label": "Examino",
+      "type": "string"
+    },
+    {
+      "key": "katotatos_misthos_eur",
+      "label": "Katotatos Misthos Eur",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "periodos": "1999-Α",
+      "etos": 1999,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 505
+    },
+    {
+      "periodos": "1999-Β",
+      "etos": 1999,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 512
+    },
+    {
+      "periodos": "2000-Α",
+      "etos": 2000,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 526
+    },
+    {
+      "periodos": "2000-Β",
+      "etos": 2000,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 534
+    },
+    {
+      "periodos": "2001-Α",
+      "etos": 2001,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 544
+    },
+    {
+      "periodos": "2001-Β",
+      "etos": 2001,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 552
+    },
+    {
+      "periodos": "2002-Α",
+      "etos": 2002,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 572
+    },
+    {
+      "periodos": "2002-Β",
+      "etos": 2002,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 582
+    },
+    {
+      "periodos": "2003-Α",
+      "etos": 2003,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 607
+    },
+    {
+      "periodos": "2003-Β",
+      "etos": 2003,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 607
+    },
+    {
+      "periodos": "2004-Α",
+      "etos": 2004,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 631
+    },
+    {
+      "periodos": "2004-Β",
+      "etos": 2004,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 631
+    },
+    {
+      "periodos": "2005-Α",
+      "etos": 2005,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 668
+    },
+    {
+      "periodos": "2005-Β",
+      "etos": 2005,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 668
+    },
+    {
+      "periodos": "2006-Α",
+      "etos": 2006,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 710
+    },
+    {
+      "periodos": "2006-Β",
+      "etos": 2006,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 710
+    },
+    {
+      "periodos": "2007-Α",
+      "etos": 2007,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 730
+    },
+    {
+      "periodos": "2007-Β",
+      "etos": 2007,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 768
+    },
+    {
+      "periodos": "2008-Α",
+      "etos": 2008,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 794
+    },
+    {
+      "periodos": "2008-Β",
+      "etos": 2008,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 794
+    },
+    {
+      "periodos": "2009-Α",
+      "etos": 2009,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 818
+    },
+    {
+      "periodos": "2009-Β",
+      "etos": 2009,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 863
+    },
+    {
+      "periodos": "2010-Α",
+      "etos": 2010,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 863
+    },
+    {
+      "periodos": "2010-Β",
+      "etos": 2010,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 863
+    },
+    {
+      "periodos": "2011-Α",
+      "etos": 2011,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 863
+    },
+    {
+      "periodos": "2011-Β",
+      "etos": 2011,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 877
+    },
+    {
+      "periodos": "2012-Α",
+      "etos": 2012,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 877
+    },
+    {
+      "periodos": "2012-Β",
+      "etos": 2012,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2013-Α",
+      "etos": 2013,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2013-Β",
+      "etos": 2013,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2014-Α",
+      "etos": 2014,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2014-Β",
+      "etos": 2014,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2015-Α",
+      "etos": 2015,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2015-Β",
+      "etos": 2015,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2016-Α",
+      "etos": 2016,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2016-Β",
+      "etos": 2016,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2017-Α",
+      "etos": 2017,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2017-Β",
+      "etos": 2017,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2018-Α",
+      "etos": 2018,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2018-Β",
+      "etos": 2018,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2019-Α",
+      "etos": 2019,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 684
+    },
+    {
+      "periodos": "2019-Β",
+      "etos": 2019,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 758
+    },
+    {
+      "periodos": "2020-Α",
+      "etos": 2020,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 758
+    },
+    {
+      "periodos": "2020-Β",
+      "etos": 2020,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 758
+    },
+    {
+      "periodos": "2021-Α",
+      "etos": 2021,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 758
+    },
+    {
+      "periodos": "2021-Β",
+      "etos": 2021,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 758
+    },
+    {
+      "periodos": "2022-Α",
+      "etos": 2022,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 774
+    },
+    {
+      "periodos": "2022-Β",
+      "etos": 2022,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 832
+    },
+    {
+      "periodos": "2023-Α",
+      "etos": 2023,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 832
+    },
+    {
+      "periodos": "2023-Β",
+      "etos": 2023,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 910
+    },
+    {
+      "periodos": "2024-Α",
+      "etos": 2024,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 910
+    },
+    {
+      "periodos": "2024-Β",
+      "etos": 2024,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 968
+    },
+    {
+      "periodos": "2025-Α",
+      "etos": 2025,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 968
+    },
+    {
+      "periodos": "2025-Β",
+      "etos": 2025,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 1027
+    },
+    {
+      "periodos": "2026-Α",
+      "etos": 2026,
+      "examino": "Α΄ εξάμηνο",
+      "katotatos_misthos_eur": 1027
+    },
+    {
+      "periodos": "2026-Β",
+      "etos": 2026,
+      "examino": "Β΄ εξάμηνο",
+      "katotatos_misthos_eur": 1073
+    }
+  ],
+  "meta": {
+    "title": "Κατώτατος μηνιαίος μισθός στην Ελλάδα ανά εξάμηνο (1999–2026) - Free Download",
+    "description": "Ο εθνικός κατώτατος μικτός μηνιαίος μισθός στην Ελλάδα σε ευρώ, ανά εξάμηνο (1999–2026). Σύμφωνα με τη μεθοδολογία της Eurostat, το ποσό αναφέρεται σε 12 μισθούς ετησίως (οι 14 μισθοί αναγάγονται σε 12). Πηγή: Eurostat (earn_mw_cur). Contains 56 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Κατώτατος μηνιαίος μισθός στην Ελλάδα ανά εξάμηνο (1999–2026) | ListBase",
+    "seo_description": "Download Κατώτατος μηνιαίος μισθός στην Ελλάδα ανά εξάμηνο (1999–2026) — 56 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 56 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table"
+    ]
+  }
+}

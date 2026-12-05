@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-04T02:13:19.714Z",
-  "total_datasets": 558,
-  "total_records": 206225,
+  "generated": "2026-12-05T02:14:19.682Z",
+  "total_datasets": 559,
+  "total_records": 206281,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -1829,6 +1829,31 @@
         "xlsx": {
           "name": "el-isotimia-drachmis-dollariou-1960-2001_EL.xlsx",
           "size": 7590
+        }
+      }
+    },
+    {
+      "id": "el-katotatos-misthos-ana-examino",
+      "name": "Κατώτατος μηνιαίος μισθός στην Ελλάδα ανά εξάμηνο (1999–2026)",
+      "category": "economy",
+      "record_count": 56,
+      "columns": [
+        "periodos",
+        "etos",
+        "examino",
+        "katotatos_misthos_eur"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table",
+      "updated": "2026-12",
+      "size": 10205,
+      "files": {
+        "csv": {
+          "name": "el-katotatos-misthos-ana-examino_EL.csv",
+          "size": 2577
+        },
+        "xlsx": {
+          "name": "el-katotatos-misthos-ana-examino_EL.xlsx",
+          "size": 8032
         }
       }
     },
