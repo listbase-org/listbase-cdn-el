@@ -1,0 +1,426 @@
+{
+  "id": "el-paragogi-galaktokomikon-proionton",
+  "name": "Παραγωγή γάλακτος και γαλακτοκομικών προϊόντων στην Ελλάδα (1990–2025)",
+  "title": "Παραγωγή γάλακτος και γαλακτοκομικών προϊόντων στην Ελλάδα (1990–2025)",
+  "description": "Ετήσιες ποσότητες αγελαδινού, πρόβειου και κατσικίσιου γάλακτος που παραδόθηκαν στα γαλακτοκομεία και παραγωγή γάλακτος κατανάλωσης, γιαουρτιού, τυριού και βουτύρου στην Ελλάδα, σε χιλιάδες τόνους (1990–2025). Πηγή: Eurostat (apro_mk_pobta).",
+  "category": "food",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "agelados_gala_paradosi_chil_t",
+      "label": "Agelados Gala Paradosi Chil T",
+      "type": "number"
+    },
+    {
+      "key": "provio_gala_paradosi_chil_t",
+      "label": "Provio Gala Paradosi Chil T",
+      "type": "number"
+    },
+    {
+      "key": "katsikisio_gala_paradosi_chil_t",
+      "label": "Katsikisio Gala Paradosi Chil T",
+      "type": "number"
+    },
+    {
+      "key": "gala_katanalosis_chil_t",
+      "label": "Gala Katanalosis Chil T",
+      "type": "number"
+    },
+    {
+      "key": "giaourti_chil_t",
+      "label": "Giaourti Chil T",
+      "type": "number"
+    },
+    {
+      "key": "tyri_chil_t",
+      "label": "Tyri Chil T",
+      "type": "number"
+    },
+    {
+      "key": "voutyro_chil_t",
+      "label": "Voutyro Chil T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "etos": 1990,
+      "agelados_gala_paradosi_chil_t": 560.5,
+      "provio_gala_paradosi_chil_t": 388.2,
+      "katsikisio_gala_paradosi_chil_t": 152.8,
+      "gala_katanalosis_chil_t": 281.1,
+      "giaourti_chil_t": 83,
+      "tyri_chil_t": 97.9,
+      "voutyro_chil_t": 1.2
+    },
+    {
+      "etos": 1991,
+      "agelados_gala_paradosi_chil_t": 533,
+      "provio_gala_paradosi_chil_t": 385.4,
+      "katsikisio_gala_paradosi_chil_t": 176.3,
+      "gala_katanalosis_chil_t": 282.6,
+      "giaourti_chil_t": 82,
+      "tyri_chil_t": 93,
+      "voutyro_chil_t": 2.6
+    },
+    {
+      "etos": 1992,
+      "agelados_gala_paradosi_chil_t": 549.1,
+      "provio_gala_paradosi_chil_t": 379,
+      "katsikisio_gala_paradosi_chil_t": 178,
+      "gala_katanalosis_chil_t": 286,
+      "giaourti_chil_t": 90,
+      "tyri_chil_t": 97.7,
+      "voutyro_chil_t": 1.5
+    },
+    {
+      "etos": 1993,
+      "agelados_gala_paradosi_chil_t": 602.3,
+      "provio_gala_paradosi_chil_t": 385.6,
+      "katsikisio_gala_paradosi_chil_t": 188.5,
+      "gala_katanalosis_chil_t": 334.4,
+      "giaourti_chil_t": 99,
+      "tyri_chil_t": 110,
+      "voutyro_chil_t": 1.8
+    },
+    {
+      "etos": 1994,
+      "agelados_gala_paradosi_chil_t": 638.9,
+      "provio_gala_paradosi_chil_t": 410,
+      "katsikisio_gala_paradosi_chil_t": 193,
+      "gala_katanalosis_chil_t": 349.5,
+      "giaourti_chil_t": 126,
+      "tyri_chil_t": 126.9,
+      "voutyro_chil_t": 2
+    },
+    {
+      "etos": 1995,
+      "agelados_gala_paradosi_chil_t": 643.6,
+      "provio_gala_paradosi_chil_t": 405,
+      "katsikisio_gala_paradosi_chil_t": 186.3,
+      "gala_katanalosis_chil_t": 345.1,
+      "giaourti_chil_t": 108.3,
+      "tyri_chil_t": 131.3,
+      "voutyro_chil_t": 2
+    },
+    {
+      "etos": 1996,
+      "agelados_gala_paradosi_chil_t": 607.8,
+      "provio_gala_paradosi_chil_t": 343.2,
+      "katsikisio_gala_paradosi_chil_t": 155,
+      "gala_katanalosis_chil_t": 342,
+      "giaourti_chil_t": 113.3,
+      "tyri_chil_t": 109.4,
+      "voutyro_chil_t": 1.6
+    },
+    {
+      "etos": 1997,
+      "agelados_gala_paradosi_chil_t": 616.7,
+      "provio_gala_paradosi_chil_t": 376.8,
+      "katsikisio_gala_paradosi_chil_t": 153.8,
+      "gala_katanalosis_chil_t": 382.7,
+      "giaourti_chil_t": 80,
+      "tyri_chil_t": 118.6,
+      "voutyro_chil_t": 1.6
+    },
+    {
+      "etos": 1998,
+      "agelados_gala_paradosi_chil_t": 647.9,
+      "provio_gala_paradosi_chil_t": 418.5,
+      "katsikisio_gala_paradosi_chil_t": 157.2,
+      "gala_katanalosis_chil_t": 372.2,
+      "giaourti_chil_t": 98.1,
+      "tyri_chil_t": 143,
+      "voutyro_chil_t": 1.3
+    },
+    {
+      "etos": 1999,
+      "agelados_gala_paradosi_chil_t": 655.8,
+      "provio_gala_paradosi_chil_t": 431.6,
+      "katsikisio_gala_paradosi_chil_t": 169.3,
+      "gala_katanalosis_chil_t": 372.3,
+      "giaourti_chil_t": 95.5,
+      "tyri_chil_t": 143.3,
+      "voutyro_chil_t": 1.8
+    },
+    {
+      "etos": 2000,
+      "agelados_gala_paradosi_chil_t": 669.5,
+      "provio_gala_paradosi_chil_t": 435.6,
+      "katsikisio_gala_paradosi_chil_t": 204.6,
+      "gala_katanalosis_chil_t": 408.4,
+      "giaourti_chil_t": 101.2,
+      "tyri_chil_t": 142.5,
+      "voutyro_chil_t": 1.5
+    },
+    {
+      "etos": 2001,
+      "agelados_gala_paradosi_chil_t": 706,
+      "provio_gala_paradosi_chil_t": 489.2,
+      "katsikisio_gala_paradosi_chil_t": 232.3,
+      "gala_katanalosis_chil_t": 428.5,
+      "giaourti_chil_t": 99.1,
+      "tyri_chil_t": 160.5,
+      "voutyro_chil_t": 1.5
+    },
+    {
+      "etos": 2002,
+      "agelados_gala_paradosi_chil_t": 678.1,
+      "provio_gala_paradosi_chil_t": 471.5,
+      "katsikisio_gala_paradosi_chil_t": 221.1,
+      "gala_katanalosis_chil_t": 415,
+      "giaourti_chil_t": 105.7,
+      "tyri_chil_t": 162.1,
+      "voutyro_chil_t": 1.9
+    },
+    {
+      "etos": 2003,
+      "agelados_gala_paradosi_chil_t": 661.4,
+      "provio_gala_paradosi_chil_t": 472.1,
+      "katsikisio_gala_paradosi_chil_t": 230.9,
+      "gala_katanalosis_chil_t": 472.3,
+      "giaourti_chil_t": 111.7,
+      "tyri_chil_t": 146.6,
+      "voutyro_chil_t": 1.4
+    },
+    {
+      "etos": 2004,
+      "agelados_gala_paradosi_chil_t": 687,
+      "provio_gala_paradosi_chil_t": 455.9,
+      "katsikisio_gala_paradosi_chil_t": 184.5,
+      "gala_katanalosis_chil_t": 397.8,
+      "giaourti_chil_t": 136.5,
+      "tyri_chil_t": 159,
+      "voutyro_chil_t": 1.4
+    },
+    {
+      "etos": 2005,
+      "agelados_gala_paradosi_chil_t": 660,
+      "provio_gala_paradosi_chil_t": 472.9,
+      "katsikisio_gala_paradosi_chil_t": 225.4,
+      "gala_katanalosis_chil_t": 435.8,
+      "giaourti_chil_t": 106.6,
+      "tyri_chil_t": 156,
+      "voutyro_chil_t": 1.6
+    },
+    {
+      "etos": 2006,
+      "agelados_gala_paradosi_chil_t": 669.7,
+      "provio_gala_paradosi_chil_t": 467,
+      "katsikisio_gala_paradosi_chil_t": 213.6,
+      "gala_katanalosis_chil_t": 435.3,
+      "giaourti_chil_t": 118.3,
+      "tyri_chil_t": 153.9,
+      "voutyro_chil_t": 1.5
+    },
+    {
+      "etos": 2007,
+      "agelados_gala_paradosi_chil_t": 716.2,
+      "provio_gala_paradosi_chil_t": 515.7,
+      "katsikisio_gala_paradosi_chil_t": 170.2,
+      "gala_katanalosis_chil_t": 448.1,
+      "giaourti_chil_t": 139.7,
+      "tyri_chil_t": 187.7,
+      "voutyro_chil_t": 1.5
+    },
+    {
+      "etos": 2008,
+      "agelados_gala_paradosi_chil_t": 705.9,
+      "provio_gala_paradosi_chil_t": 495.9,
+      "katsikisio_gala_paradosi_chil_t": 146.2,
+      "gala_katanalosis_chil_t": 454.8,
+      "giaourti_chil_t": 138.6,
+      "tyri_chil_t": 185.7,
+      "voutyro_chil_t": ""
+    },
+    {
+      "etos": 2009,
+      "agelados_gala_paradosi_chil_t": 685,
+      "provio_gala_paradosi_chil_t": 529.7,
+      "katsikisio_gala_paradosi_chil_t": 154.1,
+      "gala_katanalosis_chil_t": 466.7,
+      "giaourti_chil_t": 132.5,
+      "tyri_chil_t": 195.3,
+      "voutyro_chil_t": 1.1
+    },
+    {
+      "etos": 2010,
+      "agelados_gala_paradosi_chil_t": 672.9,
+      "provio_gala_paradosi_chil_t": 549.7,
+      "katsikisio_gala_paradosi_chil_t": 151.6,
+      "gala_katanalosis_chil_t": 460.6,
+      "giaourti_chil_t": 130,
+      "tyri_chil_t": 208.8,
+      "voutyro_chil_t": ""
+    },
+    {
+      "etos": 2011,
+      "agelados_gala_paradosi_chil_t": 639,
+      "provio_gala_paradosi_chil_t": 518.6,
+      "katsikisio_gala_paradosi_chil_t": 132.6,
+      "gala_katanalosis_chil_t": 467.8,
+      "giaourti_chil_t": 125.1,
+      "tyri_chil_t": 192.5,
+      "voutyro_chil_t": ""
+    },
+    {
+      "etos": 2012,
+      "agelados_gala_paradosi_chil_t": 637.4,
+      "provio_gala_paradosi_chil_t": 496.3,
+      "katsikisio_gala_paradosi_chil_t": 114.5,
+      "gala_katanalosis_chil_t": 488.4,
+      "giaourti_chil_t": 124.3,
+      "tyri_chil_t": 195,
+      "voutyro_chil_t": 1.3
+    },
+    {
+      "etos": 2013,
+      "agelados_gala_paradosi_chil_t": 606.6,
+      "provio_gala_paradosi_chil_t": 519.5,
+      "katsikisio_gala_paradosi_chil_t": 123,
+      "gala_katanalosis_chil_t": 441.4,
+      "giaourti_chil_t": 127.3,
+      "tyri_chil_t": 187,
+      "voutyro_chil_t": ""
+    },
+    {
+      "etos": 2014,
+      "agelados_gala_paradosi_chil_t": 614.6,
+      "provio_gala_paradosi_chil_t": 540.4,
+      "katsikisio_gala_paradosi_chil_t": 128.7,
+      "gala_katanalosis_chil_t": 448.6,
+      "giaourti_chil_t": 144,
+      "tyri_chil_t": 190,
+      "voutyro_chil_t": 0
+    },
+    {
+      "etos": 2015,
+      "agelados_gala_paradosi_chil_t": 602.6,
+      "provio_gala_paradosi_chil_t": 548.3,
+      "katsikisio_gala_paradosi_chil_t": 129.7,
+      "gala_katanalosis_chil_t": 439.4,
+      "giaourti_chil_t": 153.2,
+      "tyri_chil_t": 188.3,
+      "voutyro_chil_t": 1.2
+    },
+    {
+      "etos": 2016,
+      "agelados_gala_paradosi_chil_t": 601.5,
+      "provio_gala_paradosi_chil_t": 606.2,
+      "katsikisio_gala_paradosi_chil_t": 141.8,
+      "gala_katanalosis_chil_t": 413.5,
+      "giaourti_chil_t": 168.7,
+      "tyri_chil_t": 203.8,
+      "voutyro_chil_t": 1.3
+    },
+    {
+      "etos": 2017,
+      "agelados_gala_paradosi_chil_t": 602.5,
+      "provio_gala_paradosi_chil_t": 650.9,
+      "katsikisio_gala_paradosi_chil_t": 149.5,
+      "gala_katanalosis_chil_t": 410.5,
+      "giaourti_chil_t": 180.4,
+      "tyri_chil_t": 218.8,
+      "voutyro_chil_t": 1.5
+    },
+    {
+      "etos": 2018,
+      "agelados_gala_paradosi_chil_t": 620.9,
+      "provio_gala_paradosi_chil_t": 672.9,
+      "katsikisio_gala_paradosi_chil_t": 152.5,
+      "gala_katanalosis_chil_t": 421.2,
+      "giaourti_chil_t": 197.1,
+      "tyri_chil_t": 219.3,
+      "voutyro_chil_t": 2.1
+    },
+    {
+      "etos": 2019,
+      "agelados_gala_paradosi_chil_t": 632.97,
+      "provio_gala_paradosi_chil_t": 643.03,
+      "katsikisio_gala_paradosi_chil_t": 143.54,
+      "gala_katanalosis_chil_t": 428.24,
+      "giaourti_chil_t": 214.55,
+      "tyri_chil_t": 207.43,
+      "voutyro_chil_t": 2.29
+    },
+    {
+      "etos": 2020,
+      "agelados_gala_paradosi_chil_t": 652.65,
+      "provio_gala_paradosi_chil_t": 683.95,
+      "katsikisio_gala_paradosi_chil_t": 156.17,
+      "gala_katanalosis_chil_t": 402.32,
+      "giaourti_chil_t": 226.35,
+      "tyri_chil_t": 228.19,
+      "voutyro_chil_t": 2.58
+    },
+    {
+      "etos": 2021,
+      "agelados_gala_paradosi_chil_t": 665.92,
+      "provio_gala_paradosi_chil_t": 708,
+      "katsikisio_gala_paradosi_chil_t": 163.8,
+      "gala_katanalosis_chil_t": 391.6,
+      "giaourti_chil_t": 234.09,
+      "tyri_chil_t": 237.82,
+      "voutyro_chil_t": 2.7
+    },
+    {
+      "etos": 2022,
+      "agelados_gala_paradosi_chil_t": 643.07,
+      "provio_gala_paradosi_chil_t": 715.11,
+      "katsikisio_gala_paradosi_chil_t": 160.24,
+      "gala_katanalosis_chil_t": 366.72,
+      "giaourti_chil_t": 228.73,
+      "tyri_chil_t": 242.86,
+      "voutyro_chil_t": 2.4
+    },
+    {
+      "etos": 2023,
+      "agelados_gala_paradosi_chil_t": 636.58,
+      "provio_gala_paradosi_chil_t": 732.38,
+      "katsikisio_gala_paradosi_chil_t": 160.17,
+      "gala_katanalosis_chil_t": 355.1,
+      "giaourti_chil_t": 244.64,
+      "tyri_chil_t": 251.72,
+      "voutyro_chil_t": 2.16
+    },
+    {
+      "etos": 2024,
+      "agelados_gala_paradosi_chil_t": 638.85,
+      "provio_gala_paradosi_chil_t": 730.53,
+      "katsikisio_gala_paradosi_chil_t": 156.2,
+      "gala_katanalosis_chil_t": 353.15,
+      "giaourti_chil_t": 293.47,
+      "tyri_chil_t": 255.72,
+      "voutyro_chil_t": 2.56
+    },
+    {
+      "etos": 2025,
+      "agelados_gala_paradosi_chil_t": 651.54,
+      "provio_gala_paradosi_chil_t": 737.1,
+      "katsikisio_gala_paradosi_chil_t": 158.89,
+      "gala_katanalosis_chil_t": 335.68,
+      "giaourti_chil_t": 424.37,
+      "tyri_chil_t": 262.49,
+      "voutyro_chil_t": 2.73
+    }
+  ],
+  "meta": {
+    "title": "Παραγωγή γάλακτος και γαλακτοκομικών προϊόντων στην Ελλάδα (1990–2025) - Free Download",
+    "description": "Ετήσιες ποσότητες αγελαδινού, πρόβειου και κατσικίσιου γάλακτος που παραδόθηκαν στα γαλακτοκομεία και παραγωγή γάλακτος κατανάλωσης, γιαουρτιού, τυριού και βουτύρου στην Ελλάδα, σε χιλιάδες τόνους (1990–2025). Πηγή: Eurostat (apro_mk_pobta). Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Παραγωγή γάλακτος και γαλακτοκομικών προϊόντων στην Ελλάδα (1990–2025) | ListBase",
+    "seo_description": "Download Παραγωγή γάλακτος και γαλακτοκομικών προϊόντων στην Ελλάδα (1990–2025) — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-06T02:19:59.741Z",
-  "total_datasets": 563,
-  "total_records": 206396,
+  "generated": "2026-12-06T02:20:08.174Z",
+  "total_datasets": 564,
+  "total_records": 206432,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -4885,6 +4885,35 @@
         "xlsx": {
           "name": "el-makedoniki-kouzina_EL.xlsx",
           "size": 17449
+        }
+      }
+    },
+    {
+      "id": "el-paragogi-galaktokomikon-proionton",
+      "name": "Παραγωγή γάλακτος και γαλακτοκομικών προϊόντων στην Ελλάδα (1990–2025)",
+      "category": "food",
+      "record_count": 36,
+      "columns": [
+        "etos",
+        "agelados_gala_paradosi_chil_t",
+        "provio_gala_paradosi_chil_t",
+        "katsikisio_gala_paradosi_chil_t",
+        "gala_katanalosis_chil_t",
+        "giaourti_chil_t",
+        "tyri_chil_t",
+        "voutyro_chil_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+      "updated": "2026-12",
+      "size": 13931,
+      "files": {
+        "csv": {
+          "name": "el-paragogi-galaktokomikon-proionton_EL.csv",
+          "size": 2320
+        },
+        "xlsx": {
+          "name": "el-paragogi-galaktokomikon-proionton_EL.xlsx",
+          "size": 8594
         }
       }
     },
