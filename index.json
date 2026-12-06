@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-06T02:19:50.810Z",
-  "total_datasets": 562,
-  "total_records": 206361,
+  "generated": "2026-12-06T02:19:59.741Z",
+  "total_datasets": 563,
+  "total_records": 206396,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -2619,6 +2619,37 @@
         "xlsx": {
           "name": "el-dimotika-apovlita-ana-katoiko_EL.xlsx",
           "size": 7576
+        }
+      }
+    },
+    {
+      "id": "el-ekpompes-aerion-thermokipiou-ana-tomea",
+      "name": "Εκπομπές αερίων του θερμοκηπίου στην Ελλάδα ανά τομέα (1990–2024)",
+      "category": "environment",
+      "record_count": 35,
+      "columns": [
+        "etos",
+        "synolo_choris_lulucf_ekat_t_co2eq",
+        "energeiaki_viomichania_ekat_t_co2eq",
+        "metapoiisi_kafsi_ekat_t_co2eq",
+        "metafores_ekat_t_co2eq",
+        "alloi_tomeis_kafsis_ekat_t_co2eq",
+        "viomichanikes_diergasies_ekat_t_co2eq",
+        "georgia_ekat_t_co2eq",
+        "apovlita_ekat_t_co2eq",
+        "lulucf_ekat_t_co2eq"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+      "updated": "2026-12",
+      "size": 18814,
+      "files": {
+        "csv": {
+          "name": "el-ekpompes-aerion-thermokipiou-ana-tomea_EL.csv",
+          "size": 3227
+        },
+        "xlsx": {
+          "name": "el-ekpompes-aerion-thermokipiou-ana-tomea_EL.xlsx",
+          "size": 9261
         }
       }
     },

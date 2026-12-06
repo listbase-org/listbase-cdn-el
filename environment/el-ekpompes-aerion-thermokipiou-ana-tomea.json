@@ -1,0 +1,496 @@
+{
+  "id": "el-ekpompes-aerion-thermokipiou-ana-tomea",
+  "name": "Εκπομπές αερίων του θερμοκηπίου στην Ελλάδα ανά τομέα (1990–2024)",
+  "title": "Εκπομπές αερίων του θερμοκηπίου στην Ελλάδα ανά τομέα (1990–2024)",
+  "description": "Ετήσιες εκπομπές αερίων του θερμοκηπίου στην Ελλάδα σε εκατομμύρια τόνους ισοδυνάμου CO2, συνολικά και ανά τομέα (ενέργεια, μεταποίηση, μεταφορές, βιομηχανικές διεργασίες, γεωργία, απόβλητα, LULUCF), 1990–2024. Πηγή: Eurostat (env_air_gge).",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "synolo_choris_lulucf_ekat_t_co2eq",
+      "label": "Synolo Choris Lulucf Ekat T Co2eq",
+      "type": "number"
+    },
+    {
+      "key": "energeiaki_viomichania_ekat_t_co2eq",
+      "label": "Energeiaki Viomichania Ekat T Co2eq",
+      "type": "number"
+    },
+    {
+      "key": "metapoiisi_kafsi_ekat_t_co2eq",
+      "label": "Metapoiisi Kafsi Ekat T Co2eq",
+      "type": "number"
+    },
+    {
+      "key": "metafores_ekat_t_co2eq",
+      "label": "Metafores Ekat T Co2eq",
+      "type": "number"
+    },
+    {
+      "key": "alloi_tomeis_kafsis_ekat_t_co2eq",
+      "label": "Alloi Tomeis Kafsis Ekat T Co2eq",
+      "type": "number"
+    },
+    {
+      "key": "viomichanikes_diergasies_ekat_t_co2eq",
+      "label": "Viomichanikes Diergasies Ekat T Co2eq",
+      "type": "number"
+    },
+    {
+      "key": "georgia_ekat_t_co2eq",
+      "label": "Georgia Ekat T Co2eq",
+      "type": "number"
+    },
+    {
+      "key": "apovlita_ekat_t_co2eq",
+      "label": "Apovlita Ekat T Co2eq",
+      "type": "number"
+    },
+    {
+      "key": "lulucf_ekat_t_co2eq",
+      "label": "Lulucf Ekat T Co2eq",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "etos": 1990,
+      "synolo_choris_lulucf_ekat_t_co2eq": 103.984,
+      "energeiaki_viomichania_ekat_t_co2eq": 43.238,
+      "metapoiisi_kafsi_ekat_t_co2eq": 9.4,
+      "metafores_ekat_t_co2eq": 14.503,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 8.643,
+      "viomichanikes_diergasies_ekat_t_co2eq": 10.932,
+      "georgia_ekat_t_co2eq": 10.535,
+      "apovlita_ekat_t_co2eq": 5.384,
+      "lulucf_ekat_t_co2eq": -2.316
+    },
+    {
+      "etos": 1991,
+      "synolo_choris_lulucf_ekat_t_co2eq": 104.005,
+      "energeiaki_viomichania_ekat_t_co2eq": 42.073,
+      "metapoiisi_kafsi_ekat_t_co2eq": 9.45,
+      "metafores_ekat_t_co2eq": 15.313,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 9.043,
+      "viomichanikes_diergasies_ekat_t_co2eq": 10.854,
+      "georgia_ekat_t_co2eq": 10.549,
+      "apovlita_ekat_t_co2eq": 5.356,
+      "lulucf_ekat_t_co2eq": -2.448
+    },
+    {
+      "etos": 1992,
+      "synolo_choris_lulucf_ekat_t_co2eq": 105.286,
+      "energeiaki_viomichania_ekat_t_co2eq": 44.361,
+      "metapoiisi_kafsi_ekat_t_co2eq": 9.106,
+      "metafores_ekat_t_co2eq": 15.69,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 8.656,
+      "viomichanikes_diergasies_ekat_t_co2eq": 10.321,
+      "georgia_ekat_t_co2eq": 10.271,
+      "apovlita_ekat_t_co2eq": 5.465,
+      "lulucf_ekat_t_co2eq": -2.604
+    },
+    {
+      "etos": 1993,
+      "synolo_choris_lulucf_ekat_t_co2eq": 104.826,
+      "energeiaki_viomichania_ekat_t_co2eq": 44.26,
+      "metapoiisi_kafsi_ekat_t_co2eq": 8.82,
+      "metafores_ekat_t_co2eq": 15.884,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 8.511,
+      "viomichanikes_diergasies_ekat_t_co2eq": 10.641,
+      "georgia_ekat_t_co2eq": 9.791,
+      "apovlita_ekat_t_co2eq": 5.523,
+      "lulucf_ekat_t_co2eq": -3.09
+    },
+    {
+      "etos": 1994,
+      "synolo_choris_lulucf_ekat_t_co2eq": 107.456,
+      "energeiaki_viomichania_ekat_t_co2eq": 46.244,
+      "metapoiisi_kafsi_ekat_t_co2eq": 8.67,
+      "metafores_ekat_t_co2eq": 16.197,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 8.566,
+      "viomichanikes_diergasies_ekat_t_co2eq": 11.13,
+      "georgia_ekat_t_co2eq": 9.524,
+      "apovlita_ekat_t_co2eq": 5.693,
+      "lulucf_ekat_t_co2eq": -2.827
+    },
+    {
+      "etos": 1995,
+      "synolo_choris_lulucf_ekat_t_co2eq": 109.58,
+      "energeiaki_viomichania_ekat_t_co2eq": 45.007,
+      "metapoiisi_kafsi_ekat_t_co2eq": 9.548,
+      "metafores_ekat_t_co2eq": 16.541,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 8.625,
+      "viomichanikes_diergasies_ekat_t_co2eq": 12.818,
+      "georgia_ekat_t_co2eq": 9.888,
+      "apovlita_ekat_t_co2eq": 5.701,
+      "lulucf_ekat_t_co2eq": -3.079
+    },
+    {
+      "etos": 1996,
+      "synolo_choris_lulucf_ekat_t_co2eq": 112.615,
+      "energeiaki_viomichania_ekat_t_co2eq": 44.184,
+      "metapoiisi_kafsi_ekat_t_co2eq": 10.163,
+      "metafores_ekat_t_co2eq": 16.986,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 10.551,
+      "viomichanikes_diergasies_ekat_t_co2eq": 13.47,
+      "georgia_ekat_t_co2eq": 9.938,
+      "apovlita_ekat_t_co2eq": 5.812,
+      "lulucf_ekat_t_co2eq": -2.4
+    },
+    {
+      "etos": 1997,
+      "synolo_choris_lulucf_ekat_t_co2eq": 117.47,
+      "energeiaki_viomichania_ekat_t_co2eq": 47.632,
+      "metapoiisi_kafsi_ekat_t_co2eq": 10.272,
+      "metafores_ekat_t_co2eq": 17.716,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 10.82,
+      "viomichanikes_diergasies_ekat_t_co2eq": 13.908,
+      "georgia_ekat_t_co2eq": 9.865,
+      "apovlita_ekat_t_co2eq": 5.768,
+      "lulucf_ekat_t_co2eq": -2.197
+    },
+    {
+      "etos": 1998,
+      "synolo_choris_lulucf_ekat_t_co2eq": 122.993,
+      "energeiaki_viomichania_ekat_t_co2eq": 50.161,
+      "metapoiisi_kafsi_ekat_t_co2eq": 10.226,
+      "metafores_ekat_t_co2eq": 19.55,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 11.169,
+      "viomichanikes_diergasies_ekat_t_co2eq": 14.55,
+      "georgia_ekat_t_co2eq": 9.822,
+      "apovlita_ekat_t_co2eq": 5.968,
+      "lulucf_ekat_t_co2eq": -2.22
+    },
+    {
+      "etos": 1999,
+      "synolo_choris_lulucf_ekat_t_co2eq": 122.985,
+      "energeiaki_viomichania_ekat_t_co2eq": 50.459,
+      "metapoiisi_kafsi_ekat_t_co2eq": 9.207,
+      "metafores_ekat_t_co2eq": 19.877,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 10.989,
+      "viomichanikes_diergasies_ekat_t_co2eq": 15.245,
+      "georgia_ekat_t_co2eq": 9.735,
+      "apovlita_ekat_t_co2eq": 5.914,
+      "lulucf_ekat_t_co2eq": -2.744
+    },
+    {
+      "etos": 2000,
+      "synolo_choris_lulucf_ekat_t_co2eq": 126.659,
+      "energeiaki_viomichania_ekat_t_co2eq": 54.915,
+      "metapoiisi_kafsi_ekat_t_co2eq": 9.926,
+      "metafores_ekat_t_co2eq": 18.811,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 11.603,
+      "viomichanikes_diergasies_ekat_t_co2eq": 14.282,
+      "georgia_ekat_t_co2eq": 9.564,
+      "apovlita_ekat_t_co2eq": 5.923,
+      "lulucf_ekat_t_co2eq": -2.567
+    },
+    {
+      "etos": 2001,
+      "synolo_choris_lulucf_ekat_t_co2eq": 127.731,
+      "energeiaki_viomichania_ekat_t_co2eq": 55.433,
+      "metapoiisi_kafsi_ekat_t_co2eq": 10.05,
+      "metafores_ekat_t_co2eq": 19.713,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 12.461,
+      "viomichanikes_diergasies_ekat_t_co2eq": 13.797,
+      "georgia_ekat_t_co2eq": 9.537,
+      "apovlita_ekat_t_co2eq": 5.051,
+      "lulucf_ekat_t_co2eq": -2.695
+    },
+    {
+      "etos": 2002,
+      "synolo_choris_lulucf_ekat_t_co2eq": 127.719,
+      "energeiaki_viomichania_ekat_t_co2eq": 54.854,
+      "metapoiisi_kafsi_ekat_t_co2eq": 9.503,
+      "metafores_ekat_t_co2eq": 20.034,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 13.025,
+      "viomichanikes_diergasies_ekat_t_co2eq": 13.972,
+      "georgia_ekat_t_co2eq": 9.537,
+      "apovlita_ekat_t_co2eq": 5.001,
+      "lulucf_ekat_t_co2eq": -2.992
+    },
+    {
+      "etos": 2003,
+      "synolo_choris_lulucf_ekat_t_co2eq": 131.569,
+      "energeiaki_viomichania_ekat_t_co2eq": 56.1,
+      "metapoiisi_kafsi_ekat_t_co2eq": 9.174,
+      "metafores_ekat_t_co2eq": 21.105,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 14.964,
+      "viomichanikes_diergasies_ekat_t_co2eq": 13.832,
+      "georgia_ekat_t_co2eq": 9.513,
+      "apovlita_ekat_t_co2eq": 5.138,
+      "lulucf_ekat_t_co2eq": -2.744
+    },
+    {
+      "etos": 2004,
+      "synolo_choris_lulucf_ekat_t_co2eq": 132.214,
+      "energeiaki_viomichania_ekat_t_co2eq": 57.421,
+      "metapoiisi_kafsi_ekat_t_co2eq": 8.691,
+      "metafores_ekat_t_co2eq": 21.514,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 14.122,
+      "viomichanikes_diergasies_ekat_t_co2eq": 13.989,
+      "georgia_ekat_t_co2eq": 9.541,
+      "apovlita_ekat_t_co2eq": 5.146,
+      "lulucf_ekat_t_co2eq": -2.723
+    },
+    {
+      "etos": 2005,
+      "synolo_choris_lulucf_ekat_t_co2eq": 136.747,
+      "energeiaki_viomichania_ekat_t_co2eq": 58.243,
+      "metapoiisi_kafsi_ekat_t_co2eq": 10.228,
+      "metafores_ekat_t_co2eq": 21.821,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 14.782,
+      "viomichanikes_diergasies_ekat_t_co2eq": 14.774,
+      "georgia_ekat_t_co2eq": 9.337,
+      "apovlita_ekat_t_co2eq": 5.256,
+      "lulucf_ekat_t_co2eq": -3.552
+    },
+    {
+      "etos": 2006,
+      "synolo_choris_lulucf_ekat_t_co2eq": 133.27,
+      "energeiaki_viomichania_ekat_t_co2eq": 56.07,
+      "metapoiisi_kafsi_ekat_t_co2eq": 10.466,
+      "metafores_ekat_t_co2eq": 22.513,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 14.683,
+      "viomichanikes_diergasies_ekat_t_co2eq": 12.522,
+      "georgia_ekat_t_co2eq": 9.245,
+      "apovlita_ekat_t_co2eq": 5.446,
+      "lulucf_ekat_t_co2eq": -3.614
+    },
+    {
+      "etos": 2007,
+      "synolo_choris_lulucf_ekat_t_co2eq": 135.883,
+      "energeiaki_viomichania_ekat_t_co2eq": 59.554,
+      "metapoiisi_kafsi_ekat_t_co2eq": 10.052,
+      "metafores_ekat_t_co2eq": 23.131,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 13.298,
+      "viomichanikes_diergasies_ekat_t_co2eq": 12.924,
+      "georgia_ekat_t_co2eq": 9.369,
+      "apovlita_ekat_t_co2eq": 5.275,
+      "lulucf_ekat_t_co2eq": -2.181
+    },
+    {
+      "etos": 2008,
+      "synolo_choris_lulucf_ekat_t_co2eq": 132.518,
+      "energeiaki_viomichania_ekat_t_co2eq": 58.198,
+      "metapoiisi_kafsi_ekat_t_co2eq": 9.426,
+      "metafores_ekat_t_co2eq": 22.414,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 12.959,
+      "viomichanikes_diergasies_ekat_t_co2eq": 12.712,
+      "georgia_ekat_t_co2eq": 9.092,
+      "apovlita_ekat_t_co2eq": 5.302,
+      "lulucf_ekat_t_co2eq": -3.342
+    },
+    {
+      "etos": 2009,
+      "synolo_choris_lulucf_ekat_t_co2eq": 125.326,
+      "energeiaki_viomichania_ekat_t_co2eq": 54.651,
+      "metapoiisi_kafsi_ekat_t_co2eq": 7.528,
+      "metafores_ekat_t_co2eq": 25.231,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 11.1,
+      "viomichanikes_diergasies_ekat_t_co2eq": 10.977,
+      "georgia_ekat_t_co2eq": 8.882,
+      "apovlita_ekat_t_co2eq": 5.017,
+      "lulucf_ekat_t_co2eq": -3.439
+    },
+    {
+      "etos": 2010,
+      "synolo_choris_lulucf_ekat_t_co2eq": 119.234,
+      "energeiaki_viomichania_ekat_t_co2eq": 52.196,
+      "metapoiisi_kafsi_ekat_t_co2eq": 6.892,
+      "metafores_ekat_t_co2eq": 22.448,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 9.987,
+      "viomichanikes_diergasies_ekat_t_co2eq": 11.434,
+      "georgia_ekat_t_co2eq": 9.199,
+      "apovlita_ekat_t_co2eq": 5.34,
+      "lulucf_ekat_t_co2eq": -3.411
+    },
+    {
+      "etos": 2011,
+      "synolo_choris_lulucf_ekat_t_co2eq": 116.257,
+      "energeiaki_viomichania_ekat_t_co2eq": 54,
+      "metapoiisi_kafsi_ekat_t_co2eq": 4.979,
+      "metafores_ekat_t_co2eq": 20.094,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 11.304,
+      "viomichanikes_diergasies_ekat_t_co2eq": 10.044,
+      "georgia_ekat_t_co2eq": 8.965,
+      "apovlita_ekat_t_co2eq": 5.086,
+      "lulucf_ekat_t_co2eq": -3.521
+    },
+    {
+      "etos": 2012,
+      "synolo_choris_lulucf_ekat_t_co2eq": 113.01,
+      "energeiaki_viomichania_ekat_t_co2eq": 54.672,
+      "metapoiisi_kafsi_ekat_t_co2eq": 5.52,
+      "metafores_ekat_t_co2eq": 16.724,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 9.682,
+      "viomichanikes_diergasies_ekat_t_co2eq": 10.858,
+      "georgia_ekat_t_co2eq": 8.839,
+      "apovlita_ekat_t_co2eq": 4.839,
+      "lulucf_ekat_t_co2eq": -3.56
+    },
+    {
+      "etos": 2013,
+      "synolo_choris_lulucf_ekat_t_co2eq": 103.356,
+      "energeiaki_viomichania_ekat_t_co2eq": 49.353,
+      "metapoiisi_kafsi_ekat_t_co2eq": 5.283,
+      "metafores_ekat_t_co2eq": 16.503,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 5.262,
+      "viomichanikes_diergasies_ekat_t_co2eq": 11.574,
+      "georgia_ekat_t_co2eq": 8.755,
+      "apovlita_ekat_t_co2eq": 4.958,
+      "lulucf_ekat_t_co2eq": -2.558
+    },
+    {
+      "etos": 2014,
+      "synolo_choris_lulucf_ekat_t_co2eq": 99.941,
+      "energeiaki_viomichania_ekat_t_co2eq": 45.924,
+      "metapoiisi_kafsi_ekat_t_co2eq": 5.466,
+      "metafores_ekat_t_co2eq": 16.53,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 5.164,
+      "viomichanikes_diergasies_ekat_t_co2eq": 11.942,
+      "georgia_ekat_t_co2eq": 8.347,
+      "apovlita_ekat_t_co2eq": 5.036,
+      "lulucf_ekat_t_co2eq": -2.008
+    },
+    {
+      "etos": 2015,
+      "synolo_choris_lulucf_ekat_t_co2eq": 96.078,
+      "energeiaki_viomichania_ekat_t_co2eq": 40.9,
+      "metapoiisi_kafsi_ekat_t_co2eq": 5.243,
+      "metafores_ekat_t_co2eq": 17.076,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 6.635,
+      "viomichanikes_diergasies_ekat_t_co2eq": 11.585,
+      "georgia_ekat_t_co2eq": 8.166,
+      "apovlita_ekat_t_co2eq": 5.027,
+      "lulucf_ekat_t_co2eq": -3.472
+    },
+    {
+      "etos": 2016,
+      "synolo_choris_lulucf_ekat_t_co2eq": 92.403,
+      "energeiaki_viomichania_ekat_t_co2eq": 37.012,
+      "metapoiisi_kafsi_ekat_t_co2eq": 5.355,
+      "metafores_ekat_t_co2eq": 17.414,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 6.136,
+      "viomichanikes_diergasies_ekat_t_co2eq": 12.093,
+      "georgia_ekat_t_co2eq": 8.157,
+      "apovlita_ekat_t_co2eq": 5.11,
+      "lulucf_ekat_t_co2eq": -4.051
+    },
+    {
+      "etos": 2017,
+      "synolo_choris_lulucf_ekat_t_co2eq": 96.252,
+      "energeiaki_viomichania_ekat_t_co2eq": 39.93,
+      "metapoiisi_kafsi_ekat_t_co2eq": 5.781,
+      "metafores_ekat_t_co2eq": 17.188,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 6.194,
+      "viomichanikes_diergasies_ekat_t_co2eq": 12.388,
+      "georgia_ekat_t_co2eq": 8.189,
+      "apovlita_ekat_t_co2eq": 5.327,
+      "lulucf_ekat_t_co2eq": -3.802
+    },
+    {
+      "etos": 2018,
+      "synolo_choris_lulucf_ekat_t_co2eq": 93.018,
+      "energeiaki_viomichania_ekat_t_co2eq": 38.257,
+      "metapoiisi_kafsi_ekat_t_co2eq": 5.119,
+      "metafores_ekat_t_co2eq": 17.419,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 5.435,
+      "viomichanikes_diergasies_ekat_t_co2eq": 11.998,
+      "georgia_ekat_t_co2eq": 8.121,
+      "apovlita_ekat_t_co2eq": 5.509,
+      "lulucf_ekat_t_co2eq": -4.644
+    },
+    {
+      "etos": 2019,
+      "synolo_choris_lulucf_ekat_t_co2eq": 86.312,
+      "energeiaki_viomichania_ekat_t_co2eq": 31.971,
+      "metapoiisi_kafsi_ekat_t_co2eq": 4.616,
+      "metafores_ekat_t_co2eq": 17.81,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 5.951,
+      "viomichanikes_diergasies_ekat_t_co2eq": 11.35,
+      "georgia_ekat_t_co2eq": 8.101,
+      "apovlita_ekat_t_co2eq": 5.563,
+      "lulucf_ekat_t_co2eq": -5.085
+    },
+    {
+      "etos": 2020,
+      "synolo_choris_lulucf_ekat_t_co2eq": 75.821,
+      "energeiaki_viomichania_ekat_t_co2eq": 24.482,
+      "metapoiisi_kafsi_ekat_t_co2eq": 4.451,
+      "metafores_ekat_t_co2eq": 15.276,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 6.598,
+      "viomichanikes_diergasies_ekat_t_co2eq": 10.118,
+      "georgia_ekat_t_co2eq": 8.421,
+      "apovlita_ekat_t_co2eq": 5.684,
+      "lulucf_ekat_t_co2eq": -5.144
+    },
+    {
+      "etos": 2021,
+      "synolo_choris_lulucf_ekat_t_co2eq": 77.904,
+      "energeiaki_viomichania_ekat_t_co2eq": 25.473,
+      "metapoiisi_kafsi_ekat_t_co2eq": 4.825,
+      "metafores_ekat_t_co2eq": 16.705,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 6.048,
+      "viomichanikes_diergasies_ekat_t_co2eq": 9.888,
+      "georgia_ekat_t_co2eq": 8.356,
+      "apovlita_ekat_t_co2eq": 6.107,
+      "lulucf_ekat_t_co2eq": -5.07
+    },
+    {
+      "etos": 2022,
+      "synolo_choris_lulucf_ekat_t_co2eq": 77.584,
+      "energeiaki_viomichania_ekat_t_co2eq": 24.735,
+      "metapoiisi_kafsi_ekat_t_co2eq": 4.474,
+      "metafores_ekat_t_co2eq": 17.907,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 6.555,
+      "viomichanikes_diergasies_ekat_t_co2eq": 8.937,
+      "georgia_ekat_t_co2eq": 7.981,
+      "apovlita_ekat_t_co2eq": 6.214,
+      "lulucf_ekat_t_co2eq": -5.125
+    },
+    {
+      "etos": 2023,
+      "synolo_choris_lulucf_ekat_t_co2eq": 71.944,
+      "energeiaki_viomichania_ekat_t_co2eq": 20.949,
+      "metapoiisi_kafsi_ekat_t_co2eq": 4.347,
+      "metafores_ekat_t_co2eq": 17.537,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 5.077,
+      "viomichanikes_diergasies_ekat_t_co2eq": 8.908,
+      "georgia_ekat_t_co2eq": 8.206,
+      "apovlita_ekat_t_co2eq": 6.179,
+      "lulucf_ekat_t_co2eq": -4.234
+    },
+    {
+      "etos": 2024,
+      "synolo_choris_lulucf_ekat_t_co2eq": 73.282,
+      "energeiaki_viomichania_ekat_t_co2eq": 21.203,
+      "metapoiisi_kafsi_ekat_t_co2eq": 4.693,
+      "metafores_ekat_t_co2eq": 18.23,
+      "alloi_tomeis_kafsis_ekat_t_co2eq": 5.121,
+      "viomichanikes_diergasies_ekat_t_co2eq": 8.872,
+      "georgia_ekat_t_co2eq": 8.115,
+      "apovlita_ekat_t_co2eq": 6.249,
+      "lulucf_ekat_t_co2eq": -4.476
+    }
+  ],
+  "meta": {
+    "title": "Εκπομπές αερίων του θερμοκηπίου στην Ελλάδα ανά τομέα (1990–2024) - Free Download",
+    "description": "Ετήσιες εκπομπές αερίων του θερμοκηπίου στην Ελλάδα σε εκατομμύρια τόνους ισοδυνάμου CO2, συνολικά και ανά τομέα (ενέργεια, μεταποίηση, μεταφορές, βιομηχανικές διεργασίες, γεωργία, απόβλητα, LULUCF), 1990–2024. Πηγή: Eurostat (env_air_gge). Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Εκπομπές αερίων του θερμοκηπίου στην Ελλάδα ανά τομέα (1990–2024) | ListBase",
+    "seo_description": "Download Εκπομπές αερίων του θερμοκηπίου στην Ελλάδα ανά τομέα (1990–2024) — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table"
+    ]
+  }
+}
