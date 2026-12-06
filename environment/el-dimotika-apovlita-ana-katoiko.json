@@ -1,0 +1,261 @@
+{
+  "id": "el-dimotika-apovlita-ana-katoiko",
+  "name": "Αστικά απόβλητα ανά κάτοικο στην Ελλάδα (1995–2024)",
+  "title": "Αστικά απόβλητα ανά κάτοικο στην Ελλάδα (1995–2024)",
+  "description": "Παραγόμενα αστικά (δημοτικά) απόβλητα ανά κάτοικο στην Ελλάδα και ο τρόπος διαχείρισής τους: υγειονομική ταφή, ανακύκλωση υλικών και κομποστοποίηση, σε κιλά ανά κάτοικο (1995–2024). Πηγή: Eurostat (env_wasmun).",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "paragomena_kg_ana_katoiko",
+      "label": "Paragomena Kg Ana Katoiko",
+      "type": "number"
+    },
+    {
+      "key": "yfantosi_kg_ana_katoiko",
+      "label": "Yfantosi Kg Ana Katoiko",
+      "type": "number"
+    },
+    {
+      "key": "anakyklosi_ylikon_kg_ana_katoiko",
+      "label": "Anakyklosi Ylikon Kg Ana Katoiko",
+      "type": "number"
+    },
+    {
+      "key": "kompostopoiisi_kg_ana_katoiko",
+      "label": "Kompostopoiisi Kg Ana Katoiko",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "etos": 1995,
+      "paragomena_kg_ana_katoiko": 303,
+      "yfantosi_kg_ana_katoiko": 312,
+      "anakyklosi_ylikon_kg_ana_katoiko": "",
+      "kompostopoiisi_kg_ana_katoiko": ""
+    },
+    {
+      "etos": 1996,
+      "paragomena_kg_ana_katoiko": 339,
+      "yfantosi_kg_ana_katoiko": 324,
+      "anakyklosi_ylikon_kg_ana_katoiko": "",
+      "kompostopoiisi_kg_ana_katoiko": ""
+    },
+    {
+      "etos": 1997,
+      "paragomena_kg_ana_katoiko": 366,
+      "yfantosi_kg_ana_katoiko": 332,
+      "anakyklosi_ylikon_kg_ana_katoiko": 31,
+      "kompostopoiisi_kg_ana_katoiko": 3
+    },
+    {
+      "etos": 1998,
+      "paragomena_kg_ana_katoiko": 381,
+      "yfantosi_kg_ana_katoiko": 347,
+      "anakyklosi_ylikon_kg_ana_katoiko": 31,
+      "kompostopoiisi_kg_ana_katoiko": 3
+    },
+    {
+      "etos": 1999,
+      "paragomena_kg_ana_katoiko": 396,
+      "yfantosi_kg_ana_katoiko": 361,
+      "anakyklosi_ylikon_kg_ana_katoiko": 32,
+      "kompostopoiisi_kg_ana_katoiko": 3
+    },
+    {
+      "etos": 2000,
+      "paragomena_kg_ana_katoiko": 412,
+      "yfantosi_kg_ana_katoiko": 375,
+      "anakyklosi_ylikon_kg_ana_katoiko": 33,
+      "kompostopoiisi_kg_ana_katoiko": 3
+    },
+    {
+      "etos": 2001,
+      "paragomena_kg_ana_katoiko": 420,
+      "yfantosi_kg_ana_katoiko": 383,
+      "anakyklosi_ylikon_kg_ana_katoiko": 34,
+      "kompostopoiisi_kg_ana_katoiko": 3
+    },
+    {
+      "etos": 2002,
+      "paragomena_kg_ana_katoiko": 426,
+      "yfantosi_kg_ana_katoiko": 388,
+      "anakyklosi_ylikon_kg_ana_katoiko": 34,
+      "kompostopoiisi_kg_ana_katoiko": 3
+    },
+    {
+      "etos": 2003,
+      "paragomena_kg_ana_katoiko": 431,
+      "yfantosi_kg_ana_katoiko": 396,
+      "anakyklosi_ylikon_kg_ana_katoiko": 35,
+      "kompostopoiisi_kg_ana_katoiko": 0
+    },
+    {
+      "etos": 2004,
+      "paragomena_kg_ana_katoiko": 436,
+      "yfantosi_kg_ana_katoiko": 392,
+      "anakyklosi_ylikon_kg_ana_katoiko": 44,
+      "kompostopoiisi_kg_ana_katoiko": 0
+    },
+    {
+      "etos": 2005,
+      "paragomena_kg_ana_katoiko": 442,
+      "yfantosi_kg_ana_katoiko": 391,
+      "anakyklosi_ylikon_kg_ana_katoiko": 49,
+      "kompostopoiisi_kg_ana_katoiko": 3
+    },
+    {
+      "etos": 2006,
+      "paragomena_kg_ana_katoiko": 447,
+      "yfantosi_kg_ana_katoiko": 390,
+      "anakyklosi_ylikon_kg_ana_katoiko": 50,
+      "kompostopoiisi_kg_ana_katoiko": 7
+    },
+    {
+      "etos": 2007,
+      "paragomena_kg_ana_katoiko": 453,
+      "yfantosi_kg_ana_katoiko": 362,
+      "anakyklosi_ylikon_kg_ana_katoiko": 82,
+      "kompostopoiisi_kg_ana_katoiko": 9
+    },
+    {
+      "etos": 2008,
+      "paragomena_kg_ana_katoiko": 458,
+      "yfantosi_kg_ana_katoiko": 377,
+      "anakyklosi_ylikon_kg_ana_katoiko": 72,
+      "kompostopoiisi_kg_ana_katoiko": 9
+    },
+    {
+      "etos": 2009,
+      "paragomena_kg_ana_katoiko": 464,
+      "yfantosi_kg_ana_katoiko": 376,
+      "anakyklosi_ylikon_kg_ana_katoiko": 84,
+      "kompostopoiisi_kg_ana_katoiko": 3
+    },
+    {
+      "etos": 2010,
+      "paragomena_kg_ana_katoiko": 532,
+      "yfantosi_kg_ana_katoiko": 441,
+      "anakyklosi_ylikon_kg_ana_katoiko": 78,
+      "kompostopoiisi_kg_ana_katoiko": 13
+    },
+    {
+      "etos": 2011,
+      "paragomena_kg_ana_katoiko": 503,
+      "yfantosi_kg_ana_katoiko": 412,
+      "anakyklosi_ylikon_kg_ana_katoiko": 75,
+      "kompostopoiisi_kg_ana_katoiko": 14
+    },
+    {
+      "etos": 2012,
+      "paragomena_kg_ana_katoiko": 495,
+      "yfantosi_kg_ana_katoiko": 408,
+      "anakyklosi_ylikon_kg_ana_katoiko": 68,
+      "kompostopoiisi_kg_ana_katoiko": 16
+    },
+    {
+      "etos": 2013,
+      "paragomena_kg_ana_katoiko": 483,
+      "yfantosi_kg_ana_katoiko": 404,
+      "anakyklosi_ylikon_kg_ana_katoiko": 59,
+      "kompostopoiisi_kg_ana_katoiko": 17
+    },
+    {
+      "etos": 2014,
+      "paragomena_kg_ana_katoiko": 490,
+      "yfantosi_kg_ana_katoiko": 412,
+      "anakyklosi_ylikon_kg_ana_katoiko": 60,
+      "kompostopoiisi_kg_ana_katoiko": 15
+    },
+    {
+      "etos": 2015,
+      "paragomena_kg_ana_katoiko": 490,
+      "yfantosi_kg_ana_katoiko": 411,
+      "anakyklosi_ylikon_kg_ana_katoiko": 65,
+      "kompostopoiisi_kg_ana_katoiko": 13
+    },
+    {
+      "etos": 2016,
+      "paragomena_kg_ana_katoiko": 501,
+      "yfantosi_kg_ana_katoiko": 412,
+      "anakyklosi_ylikon_kg_ana_katoiko": 69,
+      "kompostopoiisi_kg_ana_katoiko": 17
+    },
+    {
+      "etos": 2017,
+      "paragomena_kg_ana_katoiko": 507,
+      "yfantosi_kg_ana_katoiko": 406,
+      "anakyklosi_ylikon_kg_ana_katoiko": 75,
+      "kompostopoiisi_kg_ana_katoiko": 21
+    },
+    {
+      "etos": 2018,
+      "paragomena_kg_ana_katoiko": 519,
+      "yfantosi_kg_ana_katoiko": 407,
+      "anakyklosi_ylikon_kg_ana_katoiko": 78,
+      "kompostopoiisi_kg_ana_katoiko": 26
+    },
+    {
+      "etos": 2019,
+      "paragomena_kg_ana_katoiko": 528,
+      "yfantosi_kg_ana_katoiko": 410,
+      "anakyklosi_ylikon_kg_ana_katoiko": 85,
+      "kompostopoiisi_kg_ana_katoiko": 27
+    },
+    {
+      "etos": 2020,
+      "paragomena_kg_ana_katoiko": 504,
+      "yfantosi_kg_ana_katoiko": 405,
+      "anakyklosi_ylikon_kg_ana_katoiko": 83,
+      "kompostopoiisi_kg_ana_katoiko": 8
+    },
+    {
+      "etos": 2021,
+      "paragomena_kg_ana_katoiko": 512,
+      "yfantosi_kg_ana_katoiko": 413,
+      "anakyklosi_ylikon_kg_ana_katoiko": 81,
+      "kompostopoiisi_kg_ana_katoiko": 8
+    },
+    {
+      "etos": 2022,
+      "paragomena_kg_ana_katoiko": 520,
+      "yfantosi_kg_ana_katoiko": 420,
+      "anakyklosi_ylikon_kg_ana_katoiko": 82,
+      "kompostopoiisi_kg_ana_katoiko": 7
+    },
+    {
+      "etos": 2023,
+      "paragomena_kg_ana_katoiko": 524,
+      "yfantosi_kg_ana_katoiko": 422,
+      "anakyklosi_ylikon_kg_ana_katoiko": 84,
+      "kompostopoiisi_kg_ana_katoiko": 7
+    },
+    {
+      "etos": 2024,
+      "paragomena_kg_ana_katoiko": 533,
+      "yfantosi_kg_ana_katoiko": 428,
+      "anakyklosi_ylikon_kg_ana_katoiko": 83,
+      "kompostopoiisi_kg_ana_katoiko": 9
+    }
+  ],
+  "meta": {
+    "title": "Αστικά απόβλητα ανά κάτοικο στην Ελλάδα (1995–2024) - Free Download",
+    "description": "Παραγόμενα αστικά (δημοτικά) απόβλητα ανά κάτοικο στην Ελλάδα και ο τρόπος διαχείρισής τους: υγειονομική ταφή, ανακύκλωση υλικών και κομποστοποίηση, σε κιλά ανά κάτοικο (1995–2024). Πηγή: Eurostat (env_wasmun). Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Αστικά απόβλητα ανά κάτοικο στην Ελλάδα (1995–2024) | ListBase",
+    "seo_description": "Download Αστικά απόβλητα ανά κάτοικο στην Ελλάδα (1995–2024) — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table"
+    ]
+  }
+}

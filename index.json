@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-05T02:14:37.486Z",
-  "total_datasets": 561,
-  "total_records": 206331,
+  "generated": "2026-12-06T02:19:50.810Z",
+  "total_datasets": 562,
+  "total_records": 206361,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -2593,6 +2593,32 @@
         "xlsx": {
           "name": "el-attikis-seismoi-2006-2026_EL.xlsx",
           "size": 32130
+        }
+      }
+    },
+    {
+      "id": "el-dimotika-apovlita-ana-katoiko",
+      "name": "Αστικά απόβλητα ανά κάτοικο στην Ελλάδα (1995–2024)",
+      "category": "environment",
+      "record_count": 30,
+      "columns": [
+        "etos",
+        "paragomena_kg_ana_katoiko",
+        "yfantosi_kg_ana_katoiko",
+        "anakyklosi_ylikon_kg_ana_katoiko",
+        "kompostopoiisi_kg_ana_katoiko"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table",
+      "updated": "2026-12",
+      "size": 8560,
+      "files": {
+        "csv": {
+          "name": "el-dimotika-apovlita-ana-katoiko_EL.csv",
+          "size": 974
+        },
+        "xlsx": {
+          "name": "el-dimotika-apovlita-ana-katoiko_EL.xlsx",
+          "size": 7576
         }
       }
     },
