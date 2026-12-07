@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-06T02:20:08.174Z",
-  "total_datasets": 564,
-  "total_records": 206432,
+  "generated": "2026-12-07T02:16:27.839Z",
+  "total_datasets": 565,
+  "total_records": 206551,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "environment",
@@ -2281,6 +2281,32 @@
         "xlsx": {
           "name": "el-tmimata-anotatis-ekpaidefsis_EL.xlsx",
           "size": 18576
+        }
+      }
+    },
+    {
+      "id": "el-ellinikes-tainies-dekaetias-1950",
+      "name": "Ελληνικές ταινίες της δεκαετίας του 1950",
+      "category": "entertainment",
+      "record_count": 119,
+      "columns": [
+        "year",
+        "title",
+        "director",
+        "cast",
+        "genre"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_ελληνικών_ταινιών_δεκαετίας_1950",
+      "updated": "2026-12",
+      "size": 40367,
+      "files": {
+        "csv": {
+          "name": "el-ellinikes-tainies-dekaetias-1950_EL.csv",
+          "size": 27429
+        },
+        "xlsx": {
+          "name": "el-ellinikes-tainies-dekaetias-1950_EL.xlsx",
+          "size": 14692
         }
       }
     },
