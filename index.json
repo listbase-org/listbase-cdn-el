@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-07T02:16:36.721Z",
-  "total_datasets": 566,
-  "total_records": 206604,
+  "generated": "2026-12-07T02:16:45.827Z",
+  "total_datasets": 567,
+  "total_records": 206648,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -6809,6 +6809,35 @@
         "xlsx": {
           "name": "el-erga-operas-ellinon-syntheton_EL.xlsx",
           "size": 9513
+        }
+      }
+    },
+    {
+      "id": "el-kypros-sti-eurovision",
+      "name": "Συμμετοχές της Κύπρου στη Eurovision",
+      "category": "music",
+      "record_count": 44,
+      "columns": [
+        "year",
+        "artist",
+        "song",
+        "language",
+        "final_place",
+        "final_points",
+        "semifinal_place",
+        "semifinal_points"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Συμμετοχή_της_Κύπρου_στη_Eurovision",
+      "updated": "2026-12",
+      "size": 15639,
+      "files": {
+        "csv": {
+          "name": "el-kypros-sti-eurovision_EL.csv",
+          "size": 5831
+        },
+        "xlsx": {
+          "name": "el-kypros-sti-eurovision_EL.xlsx",
+          "size": 9733
         }
       }
     },

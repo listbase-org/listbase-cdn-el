@@ -1,0 +1,506 @@
+{
+  "id": "el-kypros-sti-eurovision",
+  "name": "Συμμετοχές της Κύπρου στη Eurovision",
+  "title": "Συμμετοχές της Κύπρου στη Eurovision",
+  "description": "Όλες οι συμμετοχές της Κύπρου στον Διαγωνισμό Τραγουδιού της Eurovision από το 1981, με καλλιτέχνη, τραγούδι, γλώσσα, θέση και βαθμούς σε τελικό και ημιτελικό.",
+  "category": "music",
+  "source": "https://el.wikipedia.org/wiki/Συμμετοχή_της_Κύπρου_στη_Eurovision",
+  "source_url": "https://el.wikipedia.org/wiki/Συμμετοχή_της_Κύπρου_στη_Eurovision",
+  "updated": "2026-12",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "artist",
+      "label": "Artist",
+      "type": "string"
+    },
+    {
+      "key": "song",
+      "label": "Song",
+      "type": "string"
+    },
+    {
+      "key": "language",
+      "label": "Language",
+      "type": "string"
+    },
+    {
+      "key": "final_place",
+      "label": "Final Place",
+      "type": "number"
+    },
+    {
+      "key": "final_points",
+      "label": "Final Points",
+      "type": "number"
+    },
+    {
+      "key": "semifinal_place",
+      "label": "Semifinal Place",
+      "type": "string"
+    },
+    {
+      "key": "semifinal_points",
+      "label": "Semifinal Points",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1981,
+      "artist": "Island",
+      "song": "Μόνικα",
+      "language": "Ελληνικά",
+      "final_place": 6,
+      "final_points": 69,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1982,
+      "artist": "Άννα Βίσση",
+      "song": "Μόνο η Αγάπη",
+      "language": "Ελληνικά",
+      "final_place": 5,
+      "final_points": 85,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1983,
+      "artist": "Σταύρος Σιδεράς & Κωνσταντίνα",
+      "song": "Η αγάπη ακόμα ζει",
+      "language": "Ελληνικά",
+      "final_place": 16,
+      "final_points": 26,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1984,
+      "artist": "Andy Paul",
+      "song": "Άννα Μαρία Λένα",
+      "language": "Ελληνικά",
+      "final_place": 15,
+      "final_points": 31,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1985,
+      "artist": "Λία Βίσση",
+      "song": "Το κατάλαβα αργά",
+      "language": "Ελληνικά",
+      "final_place": 16,
+      "final_points": 15,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1986,
+      "artist": "Ελπίδα",
+      "song": "Τώρα ζω",
+      "language": "Ελληνικά",
+      "final_place": 20,
+      "final_points": 4,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1987,
+      "artist": "Αλέξια",
+      "song": "Άσπρο-μαύρο",
+      "language": "Ελληνικά",
+      "final_place": 7,
+      "final_points": 80,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1988,
+      "artist": "Γιάννης Δημητρίου & Scott Adams",
+      "song": "Θυμάμαι",
+      "language": "Ελληνικά",
+      "final_place": "Αποχώρησε",
+      "final_points": "Αποχώρησε",
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1989,
+      "artist": "Φανή Πολυμέρη & Γιάννης Σαββιδάκης",
+      "song": "Απόψε ας βρεθούμε",
+      "language": "Ελληνικά",
+      "final_place": 11,
+      "final_points": 51,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1990,
+      "artist": "Χάρης Αναστασίου",
+      "song": "Μιλάς πολύ",
+      "language": "Ελληνικά",
+      "final_place": 14,
+      "final_points": 36,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1991,
+      "artist": "Έλενα Πατρόκλου",
+      "song": "SOS",
+      "language": "Ελληνικά",
+      "final_place": 9,
+      "final_points": 60,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1992,
+      "artist": "Ευρυδίκη",
+      "song": "Ταιριάζουμε",
+      "language": "Ελληνικά",
+      "final_place": 11,
+      "final_points": 57,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1993,
+      "artist": "Κυριάκος Ζουμπουλάκης & Δήμος Βαν Μπέκε",
+      "song": "Μη Σταματάς",
+      "language": "Ελληνικά",
+      "final_place": 19,
+      "final_points": 17,
+      "semifinal_place": "Kvalifikacija za Millstreet",
+      "semifinal_points": "Kvalifikacija za Millstreet"
+    },
+    {
+      "year": 1994,
+      "artist": "Ευρυδίκη",
+      "song": "Είμαι άνθρωπος κι εγώ",
+      "language": "Ελληνικά",
+      "final_place": 11,
+      "final_points": 51,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1995,
+      "artist": "Άλεξ Παναγή",
+      "song": "Στη Φωτιά",
+      "language": "Ελληνικά",
+      "final_place": 9,
+      "final_points": 79,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1996,
+      "artist": "Κωνσταντίνος Χριστοφόρου",
+      "song": "Μόνο για μας",
+      "language": "Ελληνικά",
+      "final_place": 9,
+      "final_points": 72,
+      "semifinal_place": 15,
+      "semifinal_points": 42
+    },
+    {
+      "year": 1997,
+      "artist": "Χαρά & Άνδρος Κωνσταντίνου",
+      "song": "Μάνα μου",
+      "language": "Ελληνικά",
+      "final_place": 5,
+      "final_points": 98,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1998,
+      "artist": "Μιχάλης Χατζηγιάννης",
+      "song": "Γένεσις",
+      "language": "Ελληνικά",
+      "final_place": 11,
+      "final_points": 37,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 1999,
+      "artist": "Μαρλέν Αγγελίδου",
+      "song": "Θα 'ναι έρωτας",
+      "language": "Ελληνικά",
+      "final_place": 22,
+      "final_points": 2,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 2000,
+      "artist": "Voice",
+      "song": "Νόμιζα",
+      "language": "Ελληνικά, Ιταλικά",
+      "final_place": 21,
+      "final_points": 8,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 2002,
+      "artist": "One",
+      "song": "Gimme",
+      "language": "Αγγλικά",
+      "final_place": 6,
+      "final_points": 85,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 2003,
+      "artist": "Στέλιος Κωνσταντάς",
+      "song": "Feeling Alive",
+      "language": "Αγγλικά",
+      "final_place": 20,
+      "final_points": 15,
+      "semifinal_place": "Όχι ημιτελικοί",
+      "semifinal_points": "Όχι ημιτελικοί"
+    },
+    {
+      "year": 2004,
+      "artist": "Λίζα Αντρέας",
+      "song": "Stronger Every Minute",
+      "language": "Αγγλικά",
+      "final_place": 5,
+      "final_points": 170,
+      "semifinal_place": 5,
+      "semifinal_points": 149
+    },
+    {
+      "year": 2005,
+      "artist": "Κωνσταντίνος Χριστοφόρου",
+      "song": "Έλα-έλα",
+      "language": "Αγγλικά",
+      "final_place": 18,
+      "final_points": 46,
+      "semifinal_place": "Top 12 το 2004",
+      "semifinal_points": "Top 12 το 2004"
+    },
+    {
+      "year": 2006,
+      "artist": "Αννέτ Αρτάνι",
+      "song": "Why Angels Cry",
+      "language": "Αγγλικά",
+      "final_place": "Δεν προκρίθηκε",
+      "final_points": "Δεν προκρίθηκε",
+      "semifinal_place": 15,
+      "semifinal_points": 57
+    },
+    {
+      "year": 2007,
+      "artist": "Ευρυδίκη",
+      "song": "Comme ci, comme ça",
+      "language": "Γαλλικά",
+      "final_place": "Δεν προκρίθηκε",
+      "final_points": "Δεν προκρίθηκε",
+      "semifinal_place": 15,
+      "semifinal_points": 65
+    },
+    {
+      "year": 2008,
+      "artist": "Ευδοκία Καδή",
+      "song": "Femme Fatale",
+      "language": "Ελληνικά",
+      "final_place": "Δεν προκρίθηκε",
+      "final_points": "Δεν προκρίθηκε",
+      "semifinal_place": 15,
+      "semifinal_points": 36
+    },
+    {
+      "year": 2009,
+      "artist": "Χριστίνα Μεταξά",
+      "song": "Firefly",
+      "language": "Αγγλικά",
+      "final_place": "Δεν προκρίθηκε",
+      "final_points": "Δεν προκρίθηκε",
+      "semifinal_place": 14,
+      "semifinal_points": 32
+    },
+    {
+      "year": 2010,
+      "artist": "Τζον Λίλιγκριν & The Islanders",
+      "song": "Life Looks Better in Spring",
+      "language": "Αγγλικά",
+      "final_place": 21,
+      "final_points": 27,
+      "semifinal_place": 10,
+      "semifinal_points": 67
+    },
+    {
+      "year": 2011,
+      "artist": "Χρίστος Μυλόρδος",
+      "song": "Σαν άγγελος σ' αγάπησα",
+      "language": "Ελληνικά",
+      "final_place": "Δεν προκρίθηκε",
+      "final_points": "Δεν προκρίθηκε",
+      "semifinal_place": 18,
+      "semifinal_points": 16
+    },
+    {
+      "year": 2012,
+      "artist": "Ήβη Αδάμου",
+      "song": "La La Love",
+      "language": "Αγγλικά",
+      "final_place": 16,
+      "final_points": 65,
+      "semifinal_place": 7,
+      "semifinal_points": 91
+    },
+    {
+      "year": 2013,
+      "artist": "Δέσποινα Ολυμπίου",
+      "song": "Αν Με Θυμάσαι",
+      "language": "Ελληνικά",
+      "final_place": "Δεν προκρίθηκε",
+      "final_points": "Δεν προκρίθηκε",
+      "semifinal_place": 15,
+      "semifinal_points": 11
+    },
+    {
+      "year": 2015,
+      "artist": "Γιάννης Καραγιάννης",
+      "song": "One Thing I Should Have Done",
+      "language": "Αγγλικά",
+      "final_place": 22,
+      "final_points": 11,
+      "semifinal_place": 6,
+      "semifinal_points": 87
+    },
+    {
+      "year": 2016,
+      "artist": "Minus One",
+      "song": "Alter Ego",
+      "language": "Αγγλικά",
+      "final_place": 21,
+      "final_points": 96,
+      "semifinal_place": 8,
+      "semifinal_points": 164
+    },
+    {
+      "year": 2017,
+      "artist": "Hovig",
+      "song": "Gravity",
+      "language": "Αγγλικά",
+      "final_place": 21,
+      "final_points": 68,
+      "semifinal_place": 5,
+      "semifinal_points": 164
+    },
+    {
+      "year": 2018,
+      "artist": "Ελένη Φουρέιρα",
+      "song": "Fuego",
+      "language": "Αγγλικά",
+      "final_place": 2,
+      "final_points": 436,
+      "semifinal_place": 2,
+      "semifinal_points": 262
+    },
+    {
+      "year": 2019,
+      "artist": "Τάμτα",
+      "song": "Replay",
+      "language": "Αγγλικά",
+      "final_place": 13,
+      "final_points": 109,
+      "semifinal_place": 9,
+      "semifinal_points": 149
+    },
+    {
+      "year": 2020,
+      "artist": "Sandro Nicolas",
+      "song": "Running",
+      "language": "Αγγλικά",
+      "final_place": "Ακυρώθηκε",
+      "final_points": "Ακυρώθηκε",
+      "semifinal_place": "Ακυρώθηκε",
+      "semifinal_points": "Ακυρώθηκε"
+    },
+    {
+      "year": 2021,
+      "artist": "Έλενα Τσαγκρινού",
+      "song": "El diablo",
+      "language": "Αγγλικά",
+      "final_place": 16,
+      "final_points": 94,
+      "semifinal_place": 6,
+      "semifinal_points": 170
+    },
+    {
+      "year": 2022,
+      "artist": "Ανδρομάχη",
+      "song": "Έλα",
+      "language": "Αγγλικά, Ελληνικά",
+      "final_place": "Δεν προκρίθηκε",
+      "final_points": "Δεν προκρίθηκε",
+      "semifinal_place": 12,
+      "semifinal_points": 63
+    },
+    {
+      "year": 2023,
+      "artist": "Άντριου Λάμπρου",
+      "song": "Break a Broken Heart",
+      "language": "Αγγλικά",
+      "final_place": 12,
+      "final_points": 126,
+      "semifinal_place": 7,
+      "semifinal_points": 94
+    },
+    {
+      "year": 2024,
+      "artist": "Σίλια Καψή",
+      "song": "Liar",
+      "language": "Αγγλικά",
+      "final_place": 15,
+      "final_points": 78,
+      "semifinal_place": 6,
+      "semifinal_points": 67
+    },
+    {
+      "year": 2025,
+      "artist": "Theo Evan",
+      "song": "Shh",
+      "language": "Αγγλικά",
+      "final_place": "Δεν προκρίθηκε",
+      "final_points": "Δεν προκρίθηκε",
+      "semifinal_place": 11,
+      "semifinal_points": 44
+    },
+    {
+      "year": 2026,
+      "artist": "Αντιγόνη",
+      "song": "Jalla",
+      "language": "Αγγλικά, Ελληνικά",
+      "final_place": 19,
+      "final_points": 75,
+      "semifinal_place": 10,
+      "semifinal_points": 122
+    }
+  ],
+  "meta": {
+    "title": "Συμμετοχές της Κύπρου στη Eurovision - Free Download",
+    "description": "Όλες οι συμμετοχές της Κύπρου στον Διαγωνισμό Τραγουδιού της Eurovision από το 1981, με καλλιτέχνη, τραγούδι, γλώσσα, θέση και βαθμούς σε τελικό και ημιτελικό. Contains 44 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Συμμετοχές της Κύπρου στη Eurovision | ListBase",
+    "seo_description": "Download Συμμετοχές της Κύπρου στη Eurovision — 44 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 44 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Συμμετοχή_της_Κύπρου_στη_Eurovision"
+    ]
+  }
+}
