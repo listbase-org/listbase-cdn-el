@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-07T02:16:45.827Z",
-  "total_datasets": 567,
-  "total_records": 206648,
+  "generated": "2026-12-08T02:11:12.169Z",
+  "total_datasets": 568,
+  "total_records": 206678,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -6442,6 +6442,30 @@
         "xlsx": {
           "name": "el-mathites-xenes-glosses-ana-vathmida_EL.xlsx",
           "size": 9076
+        }
+      }
+    },
+    {
+      "id": "el-dioikitika-protodikeia",
+      "name": "Διοικητικά Πρωτοδικεία της Ελλάδας",
+      "category": "law",
+      "record_count": 30,
+      "columns": [
+        "court",
+        "seat",
+        "appellate_court"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Διοικητικό_Πρωτοδικείο",
+      "updated": "2026-12",
+      "size": 8032,
+      "files": {
+        "csv": {
+          "name": "el-dioikitika-protodikeia_EL.csv",
+          "size": 4108
+        },
+        "xlsx": {
+          "name": "el-dioikitika-protodikeia_EL.xlsx",
+          "size": 7765
         }
       }
     },
