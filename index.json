@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-08T02:11:12.169Z",
-  "total_datasets": 568,
-  "total_records": 206678,
+  "generated": "2026-12-08T02:11:22.333Z",
+  "total_datasets": 569,
+  "total_records": 206761,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -6137,6 +6137,35 @@
         "xlsx": {
           "name": "el-iroa-mnimeia_EL.xlsx",
           "size": 53442
+        }
+      }
+    },
+    {
+      "id": "el-maches-ellinikis-epanastasis-1821",
+      "name": "Μάχες και πολιορκίες της Ελληνικής Επανάστασης του 1821",
+      "category": "history",
+      "record_count": 83,
+      "columns": [
+        "name",
+        "date",
+        "year",
+        "type",
+        "location",
+        "lat",
+        "lon",
+        "wikidata"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q182062",
+      "updated": "2026-12",
+      "size": 23773,
+      "files": {
+        "csv": {
+          "name": "el-maches-ellinikis-epanastasis-1821_EL.csv",
+          "size": 10061
+        },
+        "xlsx": {
+          "name": "el-maches-ellinikis-epanastasis-1821_EL.xlsx",
+          "size": 12400
         }
       }
     },
