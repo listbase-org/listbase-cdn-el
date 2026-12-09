@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-09T02:19:44.948Z",
-  "total_datasets": 571,
-  "total_records": 206894,
+  "generated": "2026-12-09T02:19:53.965Z",
+  "total_datasets": 572,
+  "total_records": 206937,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -13992,6 +13992,34 @@
         "xlsx": {
           "name": "el-taktika-meli-akadimias-athinon_EL.xlsx",
           "size": 16363
+        }
+      }
+    },
+    {
+      "id": "el-vathytera-spilaia-elladas",
+      "name": "Τα βαθύτερα σπήλαια και βάραθρα της Ελλάδας",
+      "category": "science",
+      "record_count": 43,
+      "columns": [
+        "rank",
+        "name",
+        "depth_m",
+        "length_m",
+        "altitude_m",
+        "prefecture",
+        "mountain"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_βαθύτερων_σπηλαίων_στην_Ελλάδα",
+      "updated": "2026-12",
+      "size": 12656,
+      "files": {
+        "csv": {
+          "name": "el-vathytera-spilaia-elladas_EL.csv",
+          "size": 4378
+        },
+        "xlsx": {
+          "name": "el-vathytera-spilaia-elladas_EL.xlsx",
+          "size": 9217
         }
       }
     },

@@ -1,0 +1,448 @@
+{
+  "id": "el-vathytera-spilaia-elladas",
+  "name": "Τα βαθύτερα σπήλαια και βάραθρα της Ελλάδας",
+  "title": "Τα βαθύτερα σπήλαια και βάραθρα της Ελλάδας",
+  "description": "Κατάταξη των βαθύτερων σπηλαίων και σπηλαιοβαράθρων της Ελλάδας με βάθος, μήκος και υψόμετρο εισόδου σε μέτρα, νομό, ορεινό όγκο και συντεταγμένες όπου είναι διαθέσιμες.",
+  "category": "science",
+  "source": "https://el.wikipedia.org/wiki/Κατάλογος_βαθύτερων_σπηλαίων_στην_Ελλάδα",
+  "source_url": "https://el.wikipedia.org/wiki/Κατάλογος_βαθύτερων_σπηλαίων_στην_Ελλάδα",
+  "updated": "2026-12",
+  "record_count": 43,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "depth_m",
+      "label": "Depth M",
+      "type": "number"
+    },
+    {
+      "key": "length_m",
+      "label": "Length M",
+      "type": "number"
+    },
+    {
+      "key": "altitude_m",
+      "label": "Altitude M",
+      "type": "number"
+    },
+    {
+      "key": "prefecture",
+      "label": "Prefecture",
+      "type": "string"
+    },
+    {
+      "key": "mountain",
+      "label": "Mountain",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "name": "Γουργούθακας",
+      "depth_m": 1129,
+      "length_m": 2464,
+      "altitude_m": 1550,
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Λευκά Όρη"
+    },
+    {
+      "rank": 2,
+      "name": "Λιοντάρι",
+      "depth_m": 1110,
+      "length_m": 4003,
+      "altitude_m": 1650,
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Λευκά Όρη"
+    },
+    {
+      "rank": 3,
+      "name": "Ταφκούρα",
+      "depth_m": 860,
+      "length_m": 6570,
+      "altitude_m": 1485,
+      "prefecture": "Νομός Ρεθύμνου",
+      "mountain": "Ίδη"
+    },
+    {
+      "rank": 4,
+      "name": "Στέρνες",
+      "depth_m": 729,
+      "length_m": 10741,
+      "altitude_m": 2085,
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Λευκά όρη"
+    },
+    {
+      "rank": 5,
+      "name": "Καταβόθρα Πελετών",
+      "depth_m": 620,
+      "length_m": 1195,
+      "altitude_m": 645,
+      "prefecture": "Νομός Αρκαδίας",
+      "mountain": "Πάρνωνας"
+    },
+    {
+      "rank": 6,
+      "name": "Σπηλαιοβάραθρο Πραλίνας",
+      "depth_m": 617,
+      "length_m": 816,
+      "altitude_m": 1500,
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Λευκά όρη"
+    },
+    {
+      "rank": 7,
+      "name": "Η τρύπα του Όρνιου",
+      "depth_m": 601,
+      "length_m": 100,
+      "altitude_m": 1750,
+      "prefecture": "Νομός Ιωαννίνων",
+      "mountain": "Τύμφη"
+    },
+    {
+      "rank": 8,
+      "name": "Στοιχειωμένη",
+      "depth_m": 580,
+      "length_m": 887,
+      "altitude_m": "",
+      "prefecture": "Νομός Βοιωτίας",
+      "mountain": "Ελικώνας"
+    },
+    {
+      "rank": 9,
+      "name": "Κέραμος 2 ή LOC81",
+      "depth_m": 561,
+      "length_m": 1600,
+      "altitude_m": 1750,
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Λευκά Όρη"
+    },
+    {
+      "rank": 10,
+      "name": "Κολοσσός",
+      "depth_m": 553,
+      "length_m": 800,
+      "altitude_m": "",
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Λευκά όρη"
+    },
+    {
+      "rank": 11,
+      "name": "Τάφκος στα Πετραδολάκια",
+      "depth_m": 473,
+      "length_m": 1500,
+      "altitude_m": "",
+      "prefecture": "Νομός Ρεθύμνου",
+      "mountain": "Ίδη"
+    },
+    {
+      "rank": 12,
+      "name": "Έπος 2 ή Χάσμα του Έπους",
+      "depth_m": 455,
+      "length_m": "",
+      "altitude_m": "",
+      "prefecture": "Νομός Ιωαννίνων",
+      "mountain": "Γκαμήλα"
+    },
+    {
+      "rank": 13,
+      "name": "Άκολη Ψαρής ή Ψ207",
+      "depth_m": 442,
+      "length_m": "",
+      "altitude_m": "",
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Λευκά Όρη"
+    },
+    {
+      "rank": 14,
+      "name": "Έπος 1 ή Χάσμα του Έπους",
+      "depth_m": 442,
+      "length_m": "",
+      "altitude_m": "",
+      "prefecture": "Νομός Ιωαννίνων",
+      "mountain": "Γκαμήλα"
+    },
+    {
+      "rank": 15,
+      "name": "Προβατίνα",
+      "depth_m": 408,
+      "length_m": "",
+      "altitude_m": 1810,
+      "prefecture": "Νομός Ιωαννίνων",
+      "mountain": "Γκαμήλα"
+    },
+    {
+      "rank": 16,
+      "name": "Διπλοτάφκι",
+      "depth_m": 400,
+      "length_m": 1033,
+      "altitude_m": "",
+      "prefecture": "Νομός Ρεθύμνου",
+      "mountain": "Ίδη"
+    },
+    {
+      "rank": 17,
+      "name": "Η τρύπα της Λυγερής",
+      "depth_m": 386,
+      "length_m": 591,
+      "altitude_m": "",
+      "prefecture": "Νομός Ιωαννίνων",
+      "mountain": "Γκαμήλα"
+    },
+    {
+      "rank": 18,
+      "name": "Πρόπαντες",
+      "depth_m": 360,
+      "length_m": "",
+      "altitude_m": "",
+      "prefecture": "Νομός Αρκαδίας",
+      "mountain": "Πάρνωνας"
+    },
+    {
+      "rank": 19,
+      "name": "Παπά Λάκκος",
+      "depth_m": 350,
+      "length_m": "",
+      "altitude_m": "",
+      "prefecture": "Νομός Ευβοίας",
+      "mountain": "Κοτυλαία"
+    },
+    {
+      "rank": 20,
+      "name": "Μαυρο Σκιάδι",
+      "depth_m": 342,
+      "length_m": "",
+      "altitude_m": "",
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Λευκά όρη"
+    },
+    {
+      "rank": 21,
+      "name": "Τάφκος του Μεσακού",
+      "depth_m": 326,
+      "length_m": "",
+      "altitude_m": "",
+      "prefecture": "Νομός Ρεθύμνου",
+      "mountain": "Ίδη"
+    },
+    {
+      "rank": 22,
+      "name": "Παπασπηλιά",
+      "depth_m": 325,
+      "length_m": 740,
+      "altitude_m": "",
+      "prefecture": "Νομός Ευβοίας",
+      "mountain": "Κοτυλαία"
+    },
+    {
+      "rank": 23,
+      "name": "Τρύπα της Νύφης",
+      "depth_m": 299,
+      "length_m": "",
+      "altitude_m": 1320,
+      "prefecture": "Νομός Ιωαννίνων",
+      "mountain": "Γκαμήλα"
+    },
+    {
+      "rank": 24,
+      "name": "Φτερόλακα ή Καταβόθρα Ποσοβός",
+      "depth_m": 290,
+      "length_m": 390,
+      "altitude_m": 1100,
+      "prefecture": "Νομός Φωκίδος",
+      "mountain": "Παρνασσός"
+    },
+    {
+      "rank": 25,
+      "name": "Του Τζανή ο Σπήλιος ή Καταβόθρα ή Χωνος",
+      "depth_m": 280,
+      "length_m": 2500,
+      "altitude_m": 1047,
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Ομαλός"
+    },
+    {
+      "rank": 26,
+      "name": "Μηλέα",
+      "depth_m": 270,
+      "length_m": 2500,
+      "altitude_m": 740,
+      "prefecture": "Νομός Εύβοιας",
+      "mountain": "Κοτυλαία"
+    },
+    {
+      "rank": 27,
+      "name": "Βάραθρο του Προκόπη",
+      "depth_m": 270,
+      "length_m": "",
+      "altitude_m": 500,
+      "prefecture": "Νομός Εύβοιας",
+      "mountain": "Όλυμπος Ευβοίας"
+    },
+    {
+      "rank": 28,
+      "name": "Μπέζντενες",
+      "depth_m": 268,
+      "length_m": 1150,
+      "altitude_m": 450,
+      "prefecture": "Νομός Ιωαννίνων",
+      "mountain": ""
+    },
+    {
+      "rank": 29,
+      "name": "LO50",
+      "depth_m": 267,
+      "length_m": "",
+      "altitude_m": "",
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Λευκά Όρη"
+    },
+    {
+      "rank": 30,
+      "name": "Καταβόθρα στη λάκκα του Τσεκούρα",
+      "depth_m": 260,
+      "length_m": "",
+      "altitude_m": 803,
+      "prefecture": "Νομός Εύβοιας",
+      "mountain": "Κοτυλαία"
+    },
+    {
+      "rank": 31,
+      "name": "Τρύπα του Κολάκ ή Τρύπα των Γερμανών",
+      "depth_m": 260,
+      "length_m": "",
+      "altitude_m": 1700,
+      "prefecture": "Νομός Αρκαδίας",
+      "mountain": "Σαίτα"
+    },
+    {
+      "rank": 32,
+      "name": "Βαλότρυπα",
+      "depth_m": 250,
+      "length_m": "",
+      "altitude_m": "",
+      "prefecture": "Νομός Μαγνησίας",
+      "mountain": "Σαίτα"
+    },
+    {
+      "rank": 33,
+      "name": "Gouffre des vires",
+      "depth_m": 230,
+      "length_m": "",
+      "altitude_m": "",
+      "prefecture": "Νομός Ιωαννίνων",
+      "mountain": "Γκαμήλα"
+    },
+    {
+      "rank": 34,
+      "name": "Χώνος Σάρχου",
+      "depth_m": 228,
+      "length_m": 1134,
+      "altitude_m": 276,
+      "prefecture": "Νομός Ηρακλείου",
+      "mountain": "Ίδη"
+    },
+    {
+      "rank": 35,
+      "name": "Σπιάρα του Τσεπέλοβου",
+      "depth_m": 228,
+      "length_m": "",
+      "altitude_m": 1040,
+      "prefecture": "Νομός Ιωαννίνων",
+      "mountain": "Γκαμήλα"
+    },
+    {
+      "rank": 36,
+      "name": "Κορίτσι ή Μύθια Καμπαθούρα",
+      "depth_m": 223,
+      "length_m": 475,
+      "altitude_m": 1303,
+      "prefecture": "Νομός Ρεθύμνου",
+      "mountain": "Ίδη"
+    },
+    {
+      "rank": 37,
+      "name": "Βάραθρο Χελιδορέας",
+      "depth_m": 220,
+      "length_m": "",
+      "altitude_m": 1005,
+      "prefecture": "Νομός Κορινθίας",
+      "mountain": "Πιτσαδέικο βουνό"
+    },
+    {
+      "rank": 38,
+      "name": "P280",
+      "depth_m": 215,
+      "length_m": "",
+      "altitude_m": 1560,
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Λευκά Όρη"
+    },
+    {
+      "rank": 39,
+      "name": "Βάραθρο στον Κοσμά",
+      "depth_m": 214,
+      "length_m": "",
+      "altitude_m": "",
+      "prefecture": "Νομός Αρκαδίας",
+      "mountain": "Πάρνωνας"
+    },
+    {
+      "rank": 40,
+      "name": "Βάραθρο των Σκορπιών",
+      "depth_m": 210,
+      "length_m": "",
+      "altitude_m": 370,
+      "prefecture": "Νομός Αρκαδίας",
+      "mountain": "Πάρνωνας"
+    },
+    {
+      "rank": 41,
+      "name": "Δευτερόκι Ασμέ ή AM15",
+      "depth_m": 209,
+      "length_m": "",
+      "altitude_m": 1900,
+      "prefecture": "Νομός Χανίων",
+      "mountain": "Λευκά Όρη"
+    },
+    {
+      "rank": 42,
+      "name": "Ψακοφάραγγο ή Τάφκος",
+      "depth_m": 205,
+      "length_m": 882,
+      "altitude_m": 1312,
+      "prefecture": "Νομός Ηρακλείου",
+      "mountain": "Ίδη"
+    },
+    {
+      "rank": 43,
+      "name": "Τρύπα του Κάτι",
+      "depth_m": 200,
+      "length_m": "",
+      "altitude_m": 1450,
+      "prefecture": "Νομός Ιωαννίνων",
+      "mountain": ""
+    }
+  ],
+  "meta": {
+    "title": "Τα βαθύτερα σπήλαια και βάραθρα της Ελλάδας - Free Download",
+    "description": "Κατάταξη των βαθύτερων σπηλαίων και σπηλαιοβαράθρων της Ελλάδας με βάθος, μήκος και υψόμετρο εισόδου σε μέτρα, νομό, ορεινό όγκο και συντεταγμένες όπου είναι διαθέσιμες. Contains 43 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Τα βαθύτερα σπήλαια και βάραθρα της Ελλάδας | ListBase",
+    "seo_description": "Download Τα βαθύτερα σπήλαια και βάραθρα της Ελλάδας — 43 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 43 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κατάλογος_βαθύτερων_σπηλαίων_στην_Ελλάδα"
+    ]
+  }
+}
