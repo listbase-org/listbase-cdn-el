@@ -1,0 +1,254 @@
+{
+  "id": "el-anna-vissi-studio-album-poliseis",
+  "name": "Δισκογραφία Άννας Βίσση: προσωπικά άλμπουμ, πωλήσεις και πιστοποιήσεις",
+  "title": "Δισκογραφία Άννας Βίσση: προσωπικά άλμπουμ, πωλήσεις και πιστοποιήσεις",
+  "description": "Τα προσωπικά στούντιο άλμπουμ της Άννας Βίσση (1977–2019) με έτος κυκλοφορίας, πωλήσεις αντιτύπων και πιστοποίηση (χρυσός/πλατινένιος δίσκος).",
+  "category": "music",
+  "source": "https://el.wikipedia.org/wiki/Άννα_Βίσση_(δισκογραφία)",
+  "source_url": "https://el.wikipedia.org/wiki/Άννα_Βίσση_(δισκογραφία)",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "sales",
+      "label": "Sales",
+      "type": "number"
+    },
+    {
+      "key": "certification",
+      "label": "Certification",
+      "type": "string"
+    },
+    {
+      "key": "sales_and_certification_note",
+      "label": "Sales And Certification Note",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1977,
+      "title": "Ας κάνουμε απόψε μιαν αρχή",
+      "sales": 40000,
+      "certification": "",
+      "sales_and_certification_note": "40.000"
+    },
+    {
+      "year": 1979,
+      "title": "Κίτρινο γαλάζιο",
+      "sales": 100000,
+      "certification": "Πλατινένιος",
+      "sales_and_certification_note": "100.000 (Πλατινένιος)"
+    },
+    {
+      "year": 1980,
+      "title": "Ναι",
+      "sales": 80000,
+      "certification": "Χρυσός",
+      "sales_and_certification_note": "80.000 (Χρυσός)"
+    },
+    {
+      "year": 1981,
+      "title": "Άννα Βίσση",
+      "sales": 50000,
+      "certification": "Χρυσός",
+      "sales_and_certification_note": "50.000 (Χρυσός)"
+    },
+    {
+      "year": 1982,
+      "title": "Είμαι το σήμερα και είσαι το χθες",
+      "sales": "",
+      "certification": "",
+      "sales_and_certification_note": "- (αποσύρθηκε το 1983, επανακυκλοφόρησε για πρώτη φορά το 2018)"
+    },
+    {
+      "year": 1984,
+      "title": "Να 'χες καρδιά",
+      "sales": 50000,
+      "certification": "Χρυσός",
+      "sales_and_certification_note": "50.000 (Χρυσός)"
+    },
+    {
+      "year": 1985,
+      "title": "Κάτι συμβαίνει",
+      "sales": 80000,
+      "certification": "Χρυσός",
+      "sales_and_certification_note": "80.000 (Χρυσός)"
+    },
+    {
+      "year": 1986,
+      "title": "Η επόμενη κίνηση",
+      "sales": 180000,
+      "certification": "Πλατινένιος",
+      "sales_and_certification_note": "180.000 (Πλατινένιος)"
+    },
+    {
+      "year": 1988,
+      "title": "Τώρα",
+      "sales": 70000,
+      "certification": "Χρυσός",
+      "sales_and_certification_note": "70.000 (Χρυσός)"
+    },
+    {
+      "year": 1988,
+      "title": "Έμπνευση",
+      "sales": 50000,
+      "certification": "Χρυσός",
+      "sales_and_certification_note": "50.000 (Χρυσός)"
+    },
+    {
+      "year": 1989,
+      "title": "Φωτιά",
+      "sales": 180000,
+      "certification": "Πλατινένιος",
+      "sales_and_certification_note": "180.000 (Πλατινένιος)"
+    },
+    {
+      "year": 1990,
+      "title": "Είμαι",
+      "sales": 75000,
+      "certification": "Χρυσός",
+      "sales_and_certification_note": "75.000 (Χρυσός)"
+    },
+    {
+      "year": 1991,
+      "title": "Δαίμονες",
+      "sales": 60000,
+      "certification": "Πλατινένιος",
+      "sales_and_certification_note": "60.000 (Πλατινένιος)"
+    },
+    {
+      "year": 1992,
+      "title": "Εμείς",
+      "sales": 50000,
+      "certification": "Χρυσός",
+      "sales_and_certification_note": "50.000 (Χρυσός)"
+    },
+    {
+      "year": 1992,
+      "title": "Λάμπω",
+      "sales": 50000,
+      "certification": "Χρυσός",
+      "sales_and_certification_note": "50.000 (Χρυσός)"
+    },
+    {
+      "year": 1994,
+      "title": "Ρε",
+      "sales": 30000,
+      "certification": "Χρυσός",
+      "sales_and_certification_note": "30.000 (Χρυσός)"
+    },
+    {
+      "year": 1995,
+      "title": "Ω! Κύπρος",
+      "sales": 20000,
+      "certification": "",
+      "sales_and_certification_note": "20.000"
+    },
+    {
+      "year": 1996,
+      "title": "Κλίμα Τροπικό",
+      "sales": 105000,
+      "certification": "2x Πλατινένιο",
+      "sales_and_certification_note": "105.000 (2x Πλατινένιο)"
+    },
+    {
+      "year": 1997,
+      "title": "Τραύμα",
+      "sales": 180000,
+      "certification": "3x Πλατινένιο",
+      "sales_and_certification_note": "180.000 (3x Πλατινένιο)"
+    },
+    {
+      "year": 1998,
+      "title": "Αντίδοτο",
+      "sales": 160000,
+      "certification": "3x Πλατινένιο",
+      "sales_and_certification_note": "160.000 (3x Πλατινένιο)"
+    },
+    {
+      "year": 2000,
+      "title": "Everything I am",
+      "sales": 25000,
+      "certification": "Χρυσό",
+      "sales_and_certification_note": "25.000 (Χρυσό)"
+    },
+    {
+      "year": 2000,
+      "title": "Κραυγή",
+      "sales": 400000,
+      "certification": "8x Πλατινένιο",
+      "sales_and_certification_note": "400.000 (8x Πλατινένιο)"
+    },
+    {
+      "year": 2002,
+      "title": "Χ",
+      "sales": 120000,
+      "certification": "3x Πλατινένιο",
+      "sales_and_certification_note": "120.000 (3x Πλατινένιο)"
+    },
+    {
+      "year": 2003,
+      "title": "Παράξενες Εικόνες",
+      "sales": 120000,
+      "certification": "3x Πλατινένιο",
+      "sales_and_certification_note": "120.000 (3x Πλατινένιο)"
+    },
+    {
+      "year": 2005,
+      "title": "Nylon",
+      "sales": 90000,
+      "certification": "2x Πλατινένιο",
+      "sales_and_certification_note": "90.000 (2x Πλατινένιο)"
+    },
+    {
+      "year": 2008,
+      "title": "Απαγορευμένο",
+      "sales": 48000,
+      "certification": "4x Πλατινένιο",
+      "sales_and_certification_note": "48.000 (4x Πλατινένιο)"
+    },
+    {
+      "year": 2010,
+      "title": "Αγάπη είναι εσύ",
+      "sales": "",
+      "certification": "",
+      "sales_and_certification_note": "10.000 στα δισκοπωλεία (Χρυσός) + 95.000 με την Real News (8x Πλατινένιος)"
+    },
+    {
+      "year": 2015,
+      "title": "Συνέντευξη",
+      "sales": 12000,
+      "certification": "Πλατινένιος",
+      "sales_and_certification_note": "12.000 (Πλατινένιος)"
+    },
+    {
+      "year": 2019,
+      "title": "Ηλιοτρόπια",
+      "sales": 12000,
+      "certification": "Πλατινένιος",
+      "sales_and_certification_note": "12.000 (Πλατινένιος)"
+    }
+  ],
+  "meta": {
+    "title": "Δισκογραφία Άννας Βίσση: προσωπικά άλμπουμ, πωλήσεις και πιστοποιήσεις - Free Download",
+    "description": "Τα προσωπικά στούντιο άλμπουμ της Άννας Βίσση (1977–2019) με έτος κυκλοφορίας, πωλήσεις αντιτύπων και πιστοποίηση (χρυσός/πλατινένιος δίσκος). Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Δισκογραφία Άννας Βίσση: προσωπικά άλμπουμ, πωλήσεις και πιστοποιήσεις | ListBase",
+    "seo_description": "Download Δισκογραφία Άννας Βίσση: προσωπικά άλμπουμ, πωλήσεις και πιστοποιήσεις — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Άννα_Βίσση_(δισκογραφία)"
+    ]
+  }
+}
