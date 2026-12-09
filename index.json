@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-09T02:19:36.170Z",
-  "total_datasets": 570,
-  "total_records": 206790,
+  "generated": "2026-12-09T02:19:44.948Z",
+  "total_datasets": 571,
+  "total_records": 206894,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -14122,6 +14122,33 @@
         "xlsx": {
           "name": "el-gennisis-thanatoi-ana-perifereia_EL.xlsx",
           "size": 13845
+        }
+      }
+    },
+    {
+      "id": "el-kindynos-ftocheias-ana-perifereia",
+      "name": "Κίνδυνος φτώχειας και κοινωνικού αποκλεισμού ανά περιφέρεια της Ελλάδας (2018–2025)",
+      "category": "society",
+      "record_count": 104,
+      "columns": [
+        "perifereia",
+        "kodikos_nuts",
+        "etos",
+        "kindynos_ftocheias_i_koinonikou_apokleismou_pososto",
+        "kindynos_ftocheias_pososto",
+        "synolo_elladas_arope_pososto"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps11n/default/table",
+      "updated": "2026-12",
+      "size": 32872,
+      "files": {
+        "csv": {
+          "name": "el-kindynos-ftocheias-ana-perifereia_EL.csv",
+          "size": 9055
+        },
+        "xlsx": {
+          "name": "el-kindynos-ftocheias-ana-perifereia_EL.xlsx",
+          "size": 9876
         }
       }
     },

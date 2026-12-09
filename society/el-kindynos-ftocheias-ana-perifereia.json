@@ -1,0 +1,888 @@
+{
+  "id": "el-kindynos-ftocheias-ana-perifereia",
+  "name": "Κίνδυνος φτώχειας και κοινωνικού αποκλεισμού ανά περιφέρεια της Ελλάδας (2018–2025)",
+  "title": "Κίνδυνος φτώχειας και κοινωνικού αποκλεισμού ανά περιφέρεια της Ελλάδας (2018–2025)",
+  "description": "Ποσοστό (%) του πληθυσμού σε κίνδυνο φτώχειας ή κοινωνικού αποκλεισμού (AROPE) και ποσοστό κινδύνου φτώχειας ανά περιφέρεια (NUTS 2) της Ελλάδας και έτος (2018–2025), με το σύνολο της χώρας για σύγκριση, στοιχεία Eurostat.",
+  "category": "society",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps11n/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps11n/default/table",
+  "updated": "2026-12",
+  "record_count": 104,
+  "columns": [
+    {
+      "key": "perifereia",
+      "label": "Perifereia",
+      "type": "string"
+    },
+    {
+      "key": "kodikos_nuts",
+      "label": "Kodikos Nuts",
+      "type": "string"
+    },
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "kindynos_ftocheias_i_koinonikou_apokleismou_pososto",
+      "label": "Kindynos Ftocheias I Koinonikou Apokleismou Pososto",
+      "type": "number"
+    },
+    {
+      "key": "kindynos_ftocheias_pososto",
+      "label": "Kindynos Ftocheias Pososto",
+      "type": "number"
+    },
+    {
+      "key": "synolo_elladas_arope_pososto",
+      "label": "Synolo Elladas Arope Pososto",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 27,
+      "kindynos_ftocheias_pososto": 15.4,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 24.5,
+      "kindynos_ftocheias_pososto": 13.7,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 21.8,
+      "kindynos_ftocheias_pososto": 12.1,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 21.6,
+      "kindynos_ftocheias_pososto": 12.9,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 21.8,
+      "kindynos_ftocheias_pososto": 13.8,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 22.7,
+      "kindynos_ftocheias_pososto": 14.2,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 22.7,
+      "kindynos_ftocheias_pososto": 13.7,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 23.6,
+      "kindynos_ftocheias_pososto": 13.7,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 31.9,
+      "kindynos_ftocheias_pososto": 20.8,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 30.7,
+      "kindynos_ftocheias_pososto": 20.7,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 28.5,
+      "kindynos_ftocheias_pososto": 21.4,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 28.1,
+      "kindynos_ftocheias_pososto": 22.7,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 27.8,
+      "kindynos_ftocheias_pososto": 24.6,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 30.4,
+      "kindynos_ftocheias_pososto": 26.9,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 33.2,
+      "kindynos_ftocheias_pososto": 30,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 27.9,
+      "kindynos_ftocheias_pososto": 22.5,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 31.6,
+      "kindynos_ftocheias_pososto": 17.5,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 30.1,
+      "kindynos_ftocheias_pososto": 16.9,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 23.3,
+      "kindynos_ftocheias_pososto": 14,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 23.2,
+      "kindynos_ftocheias_pososto": 17.5,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 22.6,
+      "kindynos_ftocheias_pososto": 15.8,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 20.5,
+      "kindynos_ftocheias_pososto": 14.8,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 20.3,
+      "kindynos_ftocheias_pososto": 16,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 27.5,
+      "kindynos_ftocheias_pososto": 18,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 34.8,
+      "kindynos_ftocheias_pososto": 20.4,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 30.5,
+      "kindynos_ftocheias_pososto": 15.2,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 26.5,
+      "kindynos_ftocheias_pososto": 14.1,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 28.8,
+      "kindynos_ftocheias_pososto": 14.9,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 17.8,
+      "kindynos_ftocheias_pososto": 10.1,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 18.5,
+      "kindynos_ftocheias_pososto": 11.1,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 20.7,
+      "kindynos_ftocheias_pososto": 14.2,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 18.2,
+      "kindynos_ftocheias_pososto": 12.7,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 33.5,
+      "kindynos_ftocheias_pososto": 21.8,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 34,
+      "kindynos_ftocheias_pososto": 24.3,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 33.5,
+      "kindynos_ftocheias_pososto": 26.1,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 35.3,
+      "kindynos_ftocheias_pososto": 29,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 32.3,
+      "kindynos_ftocheias_pososto": 26.1,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 31.9,
+      "kindynos_ftocheias_pososto": 25.9,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 33.8,
+      "kindynos_ftocheias_pososto": 23.1,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 31.6,
+      "kindynos_ftocheias_pososto": 26.8,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 29.3,
+      "kindynos_ftocheias_pososto": 18.9,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 30.6,
+      "kindynos_ftocheias_pososto": 20.6,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 29.5,
+      "kindynos_ftocheias_pososto": 21.7,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 33.7,
+      "kindynos_ftocheias_pososto": 25.5,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 30.4,
+      "kindynos_ftocheias_pososto": 23.8,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 29.6,
+      "kindynos_ftocheias_pososto": 23.2,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 31,
+      "kindynos_ftocheias_pososto": 25.4,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 33,
+      "kindynos_ftocheias_pososto": 24.2,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 36.5,
+      "kindynos_ftocheias_pososto": 24.8,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 33.6,
+      "kindynos_ftocheias_pososto": 21.6,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 32.8,
+      "kindynos_ftocheias_pososto": 25.3,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 28.9,
+      "kindynos_ftocheias_pososto": 21.5,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 29.8,
+      "kindynos_ftocheias_pososto": 25.4,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 32.7,
+      "kindynos_ftocheias_pososto": 25,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 36.3,
+      "kindynos_ftocheias_pososto": 27.4,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 29.5,
+      "kindynos_ftocheias_pososto": 21.7,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 31.1,
+      "kindynos_ftocheias_pososto": 20.1,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 26.8,
+      "kindynos_ftocheias_pososto": 17.4,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 26.2,
+      "kindynos_ftocheias_pososto": 17.4,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 28,
+      "kindynos_ftocheias_pososto": 21.1,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 19.7,
+      "kindynos_ftocheias_pososto": 15.8,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 20.1,
+      "kindynos_ftocheias_pososto": 16.9,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 19.6,
+      "kindynos_ftocheias_pososto": 15.2,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 25.3,
+      "kindynos_ftocheias_pososto": 22,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 32.9,
+      "kindynos_ftocheias_pososto": 21.6,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 28.3,
+      "kindynos_ftocheias_pososto": 19,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 28.5,
+      "kindynos_ftocheias_pososto": 19.1,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 26.1,
+      "kindynos_ftocheias_pososto": 19.7,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 24.2,
+      "kindynos_ftocheias_pososto": 18.7,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 24.7,
+      "kindynos_ftocheias_pososto": 20.7,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 25.8,
+      "kindynos_ftocheias_pososto": 20.7,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 30.5,
+      "kindynos_ftocheias_pososto": 25,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 26.2,
+      "kindynos_ftocheias_pososto": 17.2,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 22.3,
+      "kindynos_ftocheias_pososto": 13.9,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 15.7,
+      "kindynos_ftocheias_pososto": 10,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 29.4,
+      "kindynos_ftocheias_pososto": 20.1,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 31.8,
+      "kindynos_ftocheias_pososto": 22.6,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 27.7,
+      "kindynos_ftocheias_pososto": 18.1,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 41.4,
+      "kindynos_ftocheias_pososto": 21.2,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 35.7,
+      "kindynos_ftocheias_pososto": 22.4,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 41.1,
+      "kindynos_ftocheias_pososto": 24.5,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 39.8,
+      "kindynos_ftocheias_pososto": 23.8,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 43.7,
+      "kindynos_ftocheias_pososto": 27,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 42,
+      "kindynos_ftocheias_pososto": 28.5,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 37.2,
+      "kindynos_ftocheias_pososto": 26.7,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 35.2,
+      "kindynos_ftocheias_pososto": 26.8,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 35.2,
+      "kindynos_ftocheias_pososto": 30.6,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 27.9,
+      "kindynos_ftocheias_pososto": 23,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 28.7,
+      "kindynos_ftocheias_pososto": 19.1,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 28.3,
+      "kindynos_ftocheias_pososto": 20.3,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 28.3,
+      "kindynos_ftocheias_pososto": 19.9,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 30.8,
+      "kindynos_ftocheias_pososto": 24.2,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 31.8,
+      "kindynos_ftocheias_pososto": 25.4,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 22.8,
+      "kindynos_ftocheias_pososto": 18.7,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 25.7,
+      "kindynos_ftocheias_pososto": 20.6,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 27.4,
+      "kindynos_ftocheias_pososto": 24.6,
+      "synolo_elladas_arope_pososto": 27.5
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2018,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 29.2,
+      "kindynos_ftocheias_pososto": 19,
+      "synolo_elladas_arope_pososto": 30.3
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2019,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 35.1,
+      "kindynos_ftocheias_pososto": 19.7,
+      "synolo_elladas_arope_pososto": 29
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2020,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 33.4,
+      "kindynos_ftocheias_pososto": 20.4,
+      "synolo_elladas_arope_pososto": 27.4
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2021,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 35.8,
+      "kindynos_ftocheias_pososto": 24.2,
+      "synolo_elladas_arope_pososto": 28.3
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2022,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 36.9,
+      "kindynos_ftocheias_pososto": 23.4,
+      "synolo_elladas_arope_pososto": 26.3
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2023,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 35.7,
+      "kindynos_ftocheias_pososto": 26.8,
+      "synolo_elladas_arope_pososto": 26.1
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2024,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 32.3,
+      "kindynos_ftocheias_pososto": 25.7,
+      "synolo_elladas_arope_pososto": 26.9
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2025,
+      "kindynos_ftocheias_i_koinonikou_apokleismou_pososto": 38.1,
+      "kindynos_ftocheias_pososto": 30.1,
+      "synolo_elladas_arope_pososto": 27.5
+    }
+  ],
+  "meta": {
+    "title": "Κίνδυνος φτώχειας και κοινωνικού αποκλεισμού ανά περιφέρεια της Ελλάδας (2018–2025) - Free Download",
+    "description": "Ποσοστό (%) του πληθυσμού σε κίνδυνο φτώχειας ή κοινωνικού αποκλεισμού (AROPE) και ποσοστό κινδύνου φτώχειας ανά περιφέρεια (NUTS 2) της Ελλάδας και έτος (2018–2025), με το σύνολο της χώρας για σύγκριση, στοιχεία Eurostat. Contains 104 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Κίνδυνος φτώχειας και κοινωνικού αποκλεισμού ανά περιφέρεια της Ελλάδας (2018–2025) | ListBase",
+    "seo_description": "Download Κίνδυνος φτώχειας και κοινωνικού αποκλεισμού ανά περιφέρεια της Ελλάδας (2018–2025) — 104 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 104 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/ilc_peps11n/default/table"
+    ]
+  }
+}
