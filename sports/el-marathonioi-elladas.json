@@ -1,0 +1,184 @@
+{
+  "id": "el-marathonioi-elladas",
+  "name": "Μαραθώνιοι αγώνες της Ελλάδας",
+  "title": "Μαραθώνιοι αγώνες της Ελλάδας",
+  "description": "Κατάλογος μαραθωνίων αγώνων δρόμου και βουνού στην Ελλάδα με πόλη/περιοχή, είδος, μήνα διεξαγωγής, έτος έναρξης και ιστότοπο.",
+  "category": "sports",
+  "source": "https://el.wikipedia.org/wiki/Κατάλογος_μαραθωνίων_της_Ελλάδας",
+  "source_url": "https://el.wikipedia.org/wiki/Κατάλογος_μαραθωνίων_της_Ελλάδας",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "month",
+      "label": "Month",
+      "type": "string"
+    },
+    {
+      "key": "first_held",
+      "label": "First Held",
+      "type": "number"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Μαραθώνιος Αθήνας. «Ο Αυθεντικός»",
+      "location": "Μαραθώνας - Αθήνα",
+      "type": "Δρόμου",
+      "month": "Νοέμβριος",
+      "first_held": 1972,
+      "website": "athensauthenticmarathon.gr"
+    },
+    {
+      "name": "Μαραθώνιος Ολύμπου",
+      "location": "Δίον - Λιτόχωρο",
+      "type": "Βουνού",
+      "month": "Ιούνιος",
+      "first_held": 2004,
+      "website": "olympus-marathon.com"
+    },
+    {
+      "name": "Μαραθώνιος Μεσσήνης",
+      "location": "Μεσσήνη",
+      "type": "Δρόμου",
+      "month": "Μάρτιος",
+      "first_held": 2004,
+      "website": "marathon.messini.gr"
+    },
+    {
+      "name": "Διεθνής Μαραθώνιος «Μέγας Αλέξανδρος»",
+      "location": "Πέλλα - Θεσσαλονίκη",
+      "type": "Δρόμου",
+      "month": "Απρίλιος",
+      "first_held": 2006,
+      "website": "atgm.gr"
+    },
+    {
+      "name": "Hercules Mountain Marathon",
+      "location": "Υπάτη",
+      "type": "Βουνού",
+      "month": "Σεπτέμβριος",
+      "first_held": 2007,
+      "website": "trahina.gr"
+    },
+    {
+      "name": "Διεθνής Μαραθώνιος Ρόδου",
+      "location": "Ρόδος",
+      "type": "Δρόμου",
+      "month": "Απρίλιος",
+      "first_held": 2014,
+      "website": "rhodesmarathon.gr"
+    },
+    {
+      "name": "Μαραθώνιος Ναυπλίου",
+      "location": "Ναύπλιο",
+      "type": "Δρόμου",
+      "month": "Μάρτιος",
+      "first_held": 2014,
+      "website": "nafplio-marathon.gr"
+    },
+    {
+      "name": "Διεθνής Μαραθώνιος Ολυμπίας",
+      "location": "Αρχαία Ολυμπία",
+      "type": "Δρόμου",
+      "month": "Νοέμβριος",
+      "first_held": 2015,
+      "website": "olympiamarathon.gr"
+    },
+    {
+      "name": "Μαραθώνιος Κρήτης",
+      "location": "Χανιά",
+      "type": "Δρόμου",
+      "month": "Απρίλιος",
+      "first_held": 2016,
+      "website": "crete-marathon.gr"
+    },
+    {
+      "name": "Kissavos Marathon Race",
+      "location": "Αγιά Λάρισας",
+      "type": "Βουνού",
+      "month": "Απρίλιος",
+      "first_held": 2017,
+      "website": "kissavosmarathonrace.gr"
+    },
+    {
+      "name": "Sfakia Sky Marathon",
+      "location": "Λουτρό Χανίων",
+      "type": "Βουνού",
+      "month": "Οκτώβριος",
+      "first_held": 2021,
+      "website": "sfakiaskymarathon.com"
+    },
+    {
+      "name": "Μαραθώνιος Υμηττού",
+      "location": "Αθήνα",
+      "type": "Βουνού",
+      "month": "Μάρτιος",
+      "first_held": 2021,
+      "website": "efklis.gr"
+    },
+    {
+      "name": "Lake Plastiras Trail",
+      "location": "Λίμνη Πλαστήρα",
+      "type": "Βουνού",
+      "month": "Απρίλιος",
+      "first_held": 2023,
+      "website": "lakeplastirastrail.gr"
+    },
+    {
+      "name": "Koumaria Marathon",
+      "location": "Πάτρα",
+      "type": "Βουνού",
+      "month": "Φεβρουάριος",
+      "first_held": 2023,
+      "website": "diava.gr"
+    },
+    {
+      "name": "Thessaloniki City Marathon",
+      "location": "Θεσσαλονίκη",
+      "type": "Δρόμου",
+      "month": "Νοέμβριος",
+      "first_held": 2025,
+      "website": "olympicdayrun.gr"
+    },
+    {
+      "name": "Μαραθώνιος Ηπείρου «Βασιλιάς Πύρρος»",
+      "location": "Άρτα",
+      "type": "Δρόμου",
+      "month": "Μάρτιος",
+      "first_held": 2026,
+      "website": "epirusmarathon.gr"
+    }
+  ],
+  "meta": {
+    "title": "Μαραθώνιοι αγώνες της Ελλάδας - Free Download",
+    "description": "Κατάλογος μαραθωνίων αγώνων δρόμου και βουνού στην Ελλάδα με πόλη/περιοχή, είδος, μήνα διεξαγωγής, έτος έναρξης και ιστότοπο. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Μαραθώνιοι αγώνες της Ελλάδας | ListBase",
+    "seo_description": "Download Μαραθώνιοι αγώνες της Ελλάδας — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κατάλογος_μαραθωνίων_της_Ελλάδας"
+    ]
+  }
+}
