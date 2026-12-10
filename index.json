@@ -1,12 +1,12 @@
 {
   "lang": "el",
-  "generated": "2026-12-10T02:10:27.308Z",
-  "total_datasets": 574,
-  "total_records": 207098,
+  "generated": "2026-12-10T02:10:35.679Z",
+  "total_datasets": 575,
+  "total_records": 207108,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -344,6 +344,32 @@
         "xlsx": {
           "name": "el-sitira-ektasi-paragogi-ana-perifereia_EL.xlsx",
           "size": 9417
+        }
+      }
+    },
+    {
+      "id": "el-viologiki-georgia-ektaseis",
+      "name": "Βιολογική γεωργία στην Ελλάδα: εκτάσεις ανά έτος (2012–2021)",
+      "category": "agriculture",
+      "record_count": 10,
+      "columns": [
+        "etos",
+        "synoliki_viologiki_ektasi_ha",
+        "plirws_metatrapeisa_ha",
+        "ypo_metatropi_ha",
+        "pososto_tis_chrisimopoioumenis_georgikis_ektasis"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table",
+      "updated": "2026-12",
+      "size": 4872,
+      "files": {
+        "csv": {
+          "name": "el-viologiki-georgia-ektaseis_EL.csv",
+          "size": 544
+        },
+        "xlsx": {
+          "name": "el-viologiki-georgia-ektaseis_EL.xlsx",
+          "size": 7161
         }
       }
     },

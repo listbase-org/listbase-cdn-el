@@ -1,0 +1,121 @@
+{
+  "id": "el-viologiki-georgia-ektaseis",
+  "name": "Βιολογική γεωργία στην Ελλάδα: εκτάσεις ανά έτος (2012–2021)",
+  "title": "Βιολογική γεωργία στην Ελλάδα: εκτάσεις ανά έτος (2012–2021)",
+  "description": "Εκτάσεις βιολογικής γεωργίας στην Ελλάδα σε εκτάρια (σύνολο, πλήρως μετατραπείσες και υπό μετατροπή) και ποσοστό επί της χρησιμοποιούμενης γεωργικής έκτασης, ανά έτος (2012–2021). Πηγή: Eurostat (org_cropar, sdg_02_40).",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "synoliki_viologiki_ektasi_ha",
+      "label": "Synoliki Viologiki Ektasi Ha",
+      "type": "number"
+    },
+    {
+      "key": "plirws_metatrapeisa_ha",
+      "label": "Plirws Metatrapeisa Ha",
+      "type": "number"
+    },
+    {
+      "key": "ypo_metatropi_ha",
+      "label": "Ypo Metatropi Ha",
+      "type": "number"
+    },
+    {
+      "key": "pososto_tis_chrisimopoioumenis_georgikis_ektasis",
+      "label": "Pososto Tis Chrisimopoioumenis Georgikis Ektasis",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "etos": 2012,
+      "synoliki_viologiki_ektasi_ha": 462618,
+      "plirws_metatrapeisa_ha": 351804,
+      "ypo_metatropi_ha": 110813,
+      "pososto_tis_chrisimopoioumenis_georgikis_ektasis": 9.01
+    },
+    {
+      "etos": 2013,
+      "synoliki_viologiki_ektasi_ha": 383606,
+      "plirws_metatrapeisa_ha": 265078,
+      "ypo_metatropi_ha": 118529,
+      "pososto_tis_chrisimopoioumenis_georgikis_ektasis": 7.36
+    },
+    {
+      "etos": 2014,
+      "synoliki_viologiki_ektasi_ha": 362826,
+      "plirws_metatrapeisa_ha": 328193,
+      "ypo_metatropi_ha": 34633,
+      "pososto_tis_chrisimopoioumenis_georgikis_ektasis": 6.71
+    },
+    {
+      "etos": 2015,
+      "synoliki_viologiki_ektasi_ha": 407069,
+      "plirws_metatrapeisa_ha": 385400,
+      "ypo_metatropi_ha": 21669,
+      "pososto_tis_chrisimopoioumenis_georgikis_ektasis": 7.69
+    },
+    {
+      "etos": 2016,
+      "synoliki_viologiki_ektasi_ha": 342584,
+      "plirws_metatrapeisa_ha": 308279,
+      "ypo_metatropi_ha": 34305,
+      "pososto_tis_chrisimopoioumenis_georgikis_ektasis": 6.51
+    },
+    {
+      "etos": 2017,
+      "synoliki_viologiki_ektasi_ha": 410140,
+      "plirws_metatrapeisa_ha": 280733,
+      "ypo_metatropi_ha": 129407,
+      "pososto_tis_chrisimopoioumenis_georgikis_ektasis": 7.96
+    },
+    {
+      "etos": 2018,
+      "synoliki_viologiki_ektasi_ha": 492627,
+      "plirws_metatrapeisa_ha": 316753,
+      "ypo_metatropi_ha": 175874,
+      "pososto_tis_chrisimopoioumenis_georgikis_ektasis": 9.32
+    },
+    {
+      "etos": 2019,
+      "synoliki_viologiki_ektasi_ha": 528752,
+      "plirws_metatrapeisa_ha": 385782,
+      "ypo_metatropi_ha": 142970,
+      "pososto_tis_chrisimopoioumenis_georgikis_ektasis": 10.26
+    },
+    {
+      "etos": 2020,
+      "synoliki_viologiki_ektasi_ha": 534629,
+      "plirws_metatrapeisa_ha": 451065,
+      "ypo_metatropi_ha": 83563,
+      "pososto_tis_chrisimopoioumenis_georgikis_ektasis": 10.15
+    },
+    {
+      "etos": 2021,
+      "synoliki_viologiki_ektasi_ha": 635960,
+      "plirws_metatrapeisa_ha": 498637,
+      "ypo_metatropi_ha": 137323,
+      "pososto_tis_chrisimopoioumenis_georgikis_ektasis": 12.22
+    }
+  ],
+  "meta": {
+    "title": "Βιολογική γεωργία στην Ελλάδα: εκτάσεις ανά έτος (2012–2021) - Free Download",
+    "description": "Εκτάσεις βιολογικής γεωργίας στην Ελλάδα σε εκτάρια (σύνολο, πλήρως μετατραπείσες και υπό μετατροπή) και ποσοστό επί της χρησιμοποιούμενης γεωργικής έκτασης, ανά έτος (2012–2021). Πηγή: Eurostat (org_cropar, sdg_02_40). Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Βιολογική γεωργία στην Ελλάδα: εκτάσεις ανά έτος (2012–2021) | ListBase",
+    "seo_description": "Download Βιολογική γεωργία στην Ελλάδα: εκτάσεις ανά έτος (2012–2021) — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table"
+    ]
+  }
+}
