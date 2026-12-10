@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-09T02:19:53.965Z",
-  "total_datasets": 572,
-  "total_records": 206937,
+  "generated": "2026-12-10T02:10:18.404Z",
+  "total_datasets": 573,
+  "total_records": 207076,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -2231,6 +2231,32 @@
         "xlsx": {
           "name": "el-panepistimia_EL.xlsx",
           "size": 8723
+        }
+      }
+    },
+    {
+      "id": "el-proores-egkatalipsi-ekpaidefsis-ana-perifereia",
+      "name": "Πρόωρη εγκατάλειψη εκπαίδευσης και κατάρτισης ανά περιφέρεια της Ελλάδας (2010–2025)",
+      "category": "education",
+      "record_count": 139,
+      "columns": [
+        "perifereia",
+        "kodikos_nuts",
+        "etos",
+        "proores_egkatalipontes_pososto",
+        "synolo_elladas_pososto"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_16/default/table",
+      "updated": "2026-12",
+      "size": 33292,
+      "files": {
+        "csv": {
+          "name": "el-proores-egkatalipsi-ekpaidefsis-ana-perifereia_EL.csv",
+          "size": 11036
+        },
+        "xlsx": {
+          "name": "el-proores-egkatalipsi-ekpaidefsis-ana-perifereia_EL.xlsx",
+          "size": 10226
         }
       }
     },

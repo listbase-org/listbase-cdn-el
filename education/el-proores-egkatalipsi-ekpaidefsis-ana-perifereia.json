@@ -1,0 +1,1024 @@
+{
+  "id": "el-proores-egkatalipsi-ekpaidefsis-ana-perifereia",
+  "name": "Πρόωρη εγκατάλειψη εκπαίδευσης και κατάρτισης ανά περιφέρεια της Ελλάδας (2010–2025)",
+  "title": "Πρόωρη εγκατάλειψη εκπαίδευσης και κατάρτισης ανά περιφέρεια της Ελλάδας (2010–2025)",
+  "description": "Ποσοστό (%) των νέων 18–24 ετών που έχουν ολοκληρώσει το πολύ την κατώτερη δευτεροβάθμια εκπαίδευση και δεν συμμετέχουν σε εκπαίδευση ή κατάρτιση, ανά περιφέρεια (NUTS 2) και έτος (2010–2025), με το σύνολο της χώρας για σύγκριση. Πηγή: Eurostat (edat_lfse_16).",
+  "category": "education",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_16/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_16/default/table",
+  "updated": "2026-12",
+  "record_count": 139,
+  "columns": [
+    {
+      "key": "perifereia",
+      "label": "Perifereia",
+      "type": "string"
+    },
+    {
+      "key": "kodikos_nuts",
+      "label": "Kodikos Nuts",
+      "type": "string"
+    },
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "proores_egkatalipontes_pososto",
+      "label": "Proores Egkatalipontes Pososto",
+      "type": "number"
+    },
+    {
+      "key": "synolo_elladas_pososto",
+      "label": "Synolo Elladas Pososto",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 11.4,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 10.6,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 9.1,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 6.8,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2014,
+      "proores_egkatalipontes_pososto": 6.3,
+      "synolo_elladas_pososto": 9
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2015,
+      "proores_egkatalipontes_pososto": 5.7,
+      "synolo_elladas_pososto": 7.9
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2016,
+      "proores_egkatalipontes_pososto": 4.1,
+      "synolo_elladas_pososto": 6.2
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2017,
+      "proores_egkatalipontes_pososto": 2.8,
+      "synolo_elladas_pososto": 6
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2018,
+      "proores_egkatalipontes_pososto": 3.3,
+      "synolo_elladas_pososto": 4.7
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2019,
+      "proores_egkatalipontes_pososto": 4.1,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2020,
+      "proores_egkatalipontes_pososto": 4,
+      "synolo_elladas_pososto": 3.8
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2021,
+      "proores_egkatalipontes_pososto": 2.5,
+      "synolo_elladas_pososto": 3.2
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2022,
+      "proores_egkatalipontes_pososto": 3.9,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2023,
+      "proores_egkatalipontes_pososto": 2.9,
+      "synolo_elladas_pososto": 3.7
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2024,
+      "proores_egkatalipontes_pososto": 2.8,
+      "synolo_elladas_pososto": 3
+    },
+    {
+      "perifereia": "Περιφέρεια Αττικής",
+      "kodikos_nuts": "EL30",
+      "etos": 2025,
+      "proores_egkatalipontes_pososto": 2.4,
+      "synolo_elladas_pososto": 3
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 21.5,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 14.2,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 9.1,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 10.9,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2014,
+      "proores_egkatalipontes_pososto": 14.2,
+      "synolo_elladas_pososto": 9
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2015,
+      "proores_egkatalipontes_pososto": 17.3,
+      "synolo_elladas_pososto": 7.9
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2016,
+      "proores_egkatalipontes_pososto": 16.9,
+      "synolo_elladas_pososto": 6.2
+    },
+    {
+      "perifereia": "Περιφέρεια Βορείου Αιγαίου",
+      "kodikos_nuts": "EL41",
+      "etos": 2017,
+      "proores_egkatalipontes_pososto": 17.7,
+      "synolo_elladas_pososto": 6
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 25.3,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 18.9,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 17,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 22.1,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2014,
+      "proores_egkatalipontes_pososto": 9.5,
+      "synolo_elladas_pososto": 9
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2015,
+      "proores_egkatalipontes_pososto": 10.4,
+      "synolo_elladas_pososto": 7.9
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2016,
+      "proores_egkatalipontes_pososto": 10.7,
+      "synolo_elladas_pososto": 6.2
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2017,
+      "proores_egkatalipontes_pososto": 11.8,
+      "synolo_elladas_pososto": 6
+    },
+    {
+      "perifereia": "Περιφέρεια Νοτίου Αιγαίου",
+      "kodikos_nuts": "EL42",
+      "etos": 2020,
+      "proores_egkatalipontes_pososto": 8.2,
+      "synolo_elladas_pososto": 3.8
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 20.2,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 19.2,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 17.5,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 14.4,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2014,
+      "proores_egkatalipontes_pososto": 14,
+      "synolo_elladas_pososto": 9
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2015,
+      "proores_egkatalipontes_pososto": 10.8,
+      "synolo_elladas_pososto": 7.9
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2016,
+      "proores_egkatalipontes_pososto": 9,
+      "synolo_elladas_pososto": 6.2
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2017,
+      "proores_egkatalipontes_pososto": 9.5,
+      "synolo_elladas_pososto": 6
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2018,
+      "proores_egkatalipontes_pososto": 7.2,
+      "synolo_elladas_pososto": 4.7
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2019,
+      "proores_egkatalipontes_pososto": 5.9,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2020,
+      "proores_egkatalipontes_pososto": 4.7,
+      "synolo_elladas_pososto": 3.8
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2021,
+      "proores_egkatalipontes_pososto": 4.4,
+      "synolo_elladas_pososto": 3.2
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2022,
+      "proores_egkatalipontes_pososto": 6.6,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2023,
+      "proores_egkatalipontes_pososto": 6.9,
+      "synolo_elladas_pososto": 3.7
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2024,
+      "proores_egkatalipontes_pososto": 3.9,
+      "synolo_elladas_pososto": 3
+    },
+    {
+      "perifereia": "Περιφέρεια Κρήτης",
+      "kodikos_nuts": "EL43",
+      "etos": 2025,
+      "proores_egkatalipontes_pososto": 4.6,
+      "synolo_elladas_pososto": 3
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 20.5,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 20.2,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 21.6,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 21.8,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2014,
+      "proores_egkatalipontes_pososto": 19.7,
+      "synolo_elladas_pososto": 9
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2015,
+      "proores_egkatalipontes_pososto": 17.2,
+      "synolo_elladas_pososto": 7.9
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2016,
+      "proores_egkatalipontes_pososto": 11.1,
+      "synolo_elladas_pososto": 6.2
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2017,
+      "proores_egkatalipontes_pososto": 12.4,
+      "synolo_elladas_pososto": 6
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2018,
+      "proores_egkatalipontes_pososto": 8.5,
+      "synolo_elladas_pososto": 4.7
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2019,
+      "proores_egkatalipontes_pososto": 7.7,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2020,
+      "proores_egkatalipontes_pososto": 7.2,
+      "synolo_elladas_pososto": 3.8
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2021,
+      "proores_egkatalipontes_pososto": 4.9,
+      "synolo_elladas_pososto": 3.2
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2022,
+      "proores_egkatalipontes_pososto": 7.2,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2023,
+      "proores_egkatalipontes_pososto": 8.8,
+      "synolo_elladas_pososto": 3.7
+    },
+    {
+      "perifereia": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+      "kodikos_nuts": "EL51",
+      "etos": 2024,
+      "proores_egkatalipontes_pososto": 6.4,
+      "synolo_elladas_pososto": 3
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 9.1,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 8.8,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 7.8,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 8.1,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2014,
+      "proores_egkatalipontes_pososto": 8.4,
+      "synolo_elladas_pososto": 9
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2015,
+      "proores_egkatalipontes_pososto": 7.8,
+      "synolo_elladas_pososto": 7.9
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2016,
+      "proores_egkatalipontes_pososto": 5,
+      "synolo_elladas_pososto": 6.2
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2017,
+      "proores_egkatalipontes_pososto": 5,
+      "synolo_elladas_pososto": 6
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2018,
+      "proores_egkatalipontes_pososto": 4.1,
+      "synolo_elladas_pososto": 4.7
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2019,
+      "proores_egkatalipontes_pososto": 2,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2020,
+      "proores_egkatalipontes_pososto": 1.3,
+      "synolo_elladas_pososto": 3.8
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2021,
+      "proores_egkatalipontes_pososto": 1.7,
+      "synolo_elladas_pososto": 3.2
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2022,
+      "proores_egkatalipontes_pososto": 1.3,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2023,
+      "proores_egkatalipontes_pososto": 1.3,
+      "synolo_elladas_pososto": 3.7
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2024,
+      "proores_egkatalipontes_pososto": 1.2,
+      "synolo_elladas_pososto": 3
+    },
+    {
+      "perifereia": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "kodikos_nuts": "EL52",
+      "etos": 2025,
+      "proores_egkatalipontes_pososto": 1.4,
+      "synolo_elladas_pososto": 3
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 11.4,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 11.5,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 9.1,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 8.9,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Μακεδονίας",
+      "kodikos_nuts": "EL53",
+      "etos": 2015,
+      "proores_egkatalipontes_pososto": 7.2,
+      "synolo_elladas_pososto": 7.9
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 12.5,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 14.6,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 12.1,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ηπείρου",
+      "kodikos_nuts": "EL54",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 10.4,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 16.6,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 15.8,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 11.7,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 7.7,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2014,
+      "proores_egkatalipontes_pososto": 5.9,
+      "synolo_elladas_pososto": 9
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2015,
+      "proores_egkatalipontes_pososto": 7.9,
+      "synolo_elladas_pososto": 7.9
+    },
+    {
+      "perifereia": "Περιφέρεια Θεσσαλίας",
+      "kodikos_nuts": "EL61",
+      "etos": 2016,
+      "proores_egkatalipontes_pososto": 4.1,
+      "synolo_elladas_pososto": 6.2
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 12.4,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 15.9,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 14.7,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Ιονίων Νήσων",
+      "kodikos_nuts": "EL62",
+      "etos": 2014,
+      "proores_egkatalipontes_pososto": 16.3,
+      "synolo_elladas_pososto": 9
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 13.5,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 13.6,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 11.2,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 9.6,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2014,
+      "proores_egkatalipontes_pososto": 9.5,
+      "synolo_elladas_pososto": 9
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2015,
+      "proores_egkatalipontes_pososto": 5.4,
+      "synolo_elladas_pososto": 7.9
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2016,
+      "proores_egkatalipontes_pososto": 8.5,
+      "synolo_elladas_pososto": 6.2
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2017,
+      "proores_egkatalipontes_pososto": 12.1,
+      "synolo_elladas_pososto": 6
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2018,
+      "proores_egkatalipontes_pososto": 6,
+      "synolo_elladas_pososto": 4.7
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2019,
+      "proores_egkatalipontes_pososto": 3.7,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2020,
+      "proores_egkatalipontes_pososto": 5.4,
+      "synolo_elladas_pososto": 3.8
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2021,
+      "proores_egkatalipontes_pososto": 6.9,
+      "synolo_elladas_pososto": 3.2
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2022,
+      "proores_egkatalipontes_pososto": 6.9,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Δυτικής Ελλάδας",
+      "kodikos_nuts": "EL63",
+      "etos": 2025,
+      "proores_egkatalipontes_pososto": 4.1,
+      "synolo_elladas_pososto": 3
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 18.6,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 20.2,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 15.5,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 16.6,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2014,
+      "proores_egkatalipontes_pososto": 14.7,
+      "synolo_elladas_pososto": 9
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2015,
+      "proores_egkatalipontes_pososto": 9.7,
+      "synolo_elladas_pososto": 7.9
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2016,
+      "proores_egkatalipontes_pososto": 9.7,
+      "synolo_elladas_pososto": 6.2
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2017,
+      "proores_egkatalipontes_pososto": 11.4,
+      "synolo_elladas_pososto": 6
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2018,
+      "proores_egkatalipontes_pososto": 10.1,
+      "synolo_elladas_pososto": 4.7
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2019,
+      "proores_egkatalipontes_pososto": 10.2,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2020,
+      "proores_egkatalipontes_pososto": 7,
+      "synolo_elladas_pososto": 3.8
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2021,
+      "proores_egkatalipontes_pososto": 11.1,
+      "synolo_elladas_pososto": 3.2
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2022,
+      "proores_egkatalipontes_pososto": 16.9,
+      "synolo_elladas_pososto": 4.1
+    },
+    {
+      "perifereia": "Περιφέρεια Στερεάς Ελλάδας",
+      "kodikos_nuts": "EL64",
+      "etos": 2023,
+      "proores_egkatalipontes_pososto": 13.6,
+      "synolo_elladas_pososto": 3.7
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2010,
+      "proores_egkatalipontes_pososto": 17.6,
+      "synolo_elladas_pososto": 13.5
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2011,
+      "proores_egkatalipontes_pososto": 19.3,
+      "synolo_elladas_pososto": 12.9
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2012,
+      "proores_egkatalipontes_pososto": 15.2,
+      "synolo_elladas_pososto": 11.3
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2013,
+      "proores_egkatalipontes_pososto": 14,
+      "synolo_elladas_pososto": 10.1
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2014,
+      "proores_egkatalipontes_pososto": 14.8,
+      "synolo_elladas_pososto": 9
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2015,
+      "proores_egkatalipontes_pososto": 14.6,
+      "synolo_elladas_pososto": 7.9
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2016,
+      "proores_egkatalipontes_pososto": 12.5,
+      "synolo_elladas_pososto": 6.2
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2017,
+      "proores_egkatalipontes_pososto": 8.3,
+      "synolo_elladas_pososto": 6
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2023,
+      "proores_egkatalipontes_pososto": 6.7,
+      "synolo_elladas_pososto": 3.7
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2024,
+      "proores_egkatalipontes_pososto": 12,
+      "synolo_elladas_pososto": 3
+    },
+    {
+      "perifereia": "Περιφέρεια Πελοποννήσου",
+      "kodikos_nuts": "EL65",
+      "etos": 2025,
+      "proores_egkatalipontes_pososto": 10.4,
+      "synolo_elladas_pososto": 3
+    }
+  ],
+  "meta": {
+    "title": "Πρόωρη εγκατάλειψη εκπαίδευσης και κατάρτισης ανά περιφέρεια της Ελλάδας (2010–2025) - Free Download",
+    "description": "Ποσοστό (%) των νέων 18–24 ετών που έχουν ολοκληρώσει το πολύ την κατώτερη δευτεροβάθμια εκπαίδευση και δεν συμμετέχουν σε εκπαίδευση ή κατάρτιση, ανά περιφέρεια (NUTS 2) και έτος (2010–2025), με το σύνολο της χώρας για σύγκριση. Πηγή: Eurostat (edat_lfse_16). Contains 139 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Πρόωρη εγκατάλειψη εκπαίδευσης και κατάρτισης ανά περιφέρεια της Ελλάδας (2010–2025) | ListBase",
+    "seo_description": "Download Πρόωρη εγκατάλειψη εκπαίδευσης και κατάρτισης ανά περιφέρεια της Ελλάδας (2010–2025) — 139 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 139 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_16/default/table"
+    ]
+  }
+}
