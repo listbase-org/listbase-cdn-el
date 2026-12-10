@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-10T02:10:18.404Z",
-  "total_datasets": 573,
-  "total_records": 207076,
+  "generated": "2026-12-10T02:10:27.308Z",
+  "total_datasets": 574,
+  "total_records": 207098,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "time",
@@ -14620,6 +14620,30 @@
         "xlsx": {
           "name": "el-arithmoi-ektaktis-anagkis_EL.xlsx",
           "size": 8378
+        }
+      }
+    },
+    {
+      "id": "el-eidikoi-tpe-apascholisi",
+      "name": "Ειδικοί Τεχνολογιών Πληροφορικής και Επικοινωνιών (ΤΠΕ) στην Ελλάδα (2004–2025)",
+      "category": "tech",
+      "record_count": 22,
+      "columns": [
+        "etos",
+        "eidikoi_tpe_chiliades",
+        "pososto_tis_apascholisis"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table",
+      "updated": "2026-12",
+      "size": 5120,
+      "files": {
+        "csv": {
+          "name": "el-eidikoi-tpe-apascholisi_EL.csv",
+          "size": 503
+        },
+        "xlsx": {
+          "name": "el-eidikoi-tpe-apascholisi_EL.xlsx",
+          "size": 7124
         }
       }
     },

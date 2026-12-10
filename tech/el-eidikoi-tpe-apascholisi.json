@@ -1,0 +1,151 @@
+{
+  "id": "el-eidikoi-tpe-apascholisi",
+  "name": "Ειδικοί Τεχνολογιών Πληροφορικής και Επικοινωνιών (ΤΠΕ) στην Ελλάδα (2004–2025)",
+  "title": "Ειδικοί Τεχνολογιών Πληροφορικής και Επικοινωνιών (ΤΠΕ) στην Ελλάδα (2004–2025)",
+  "description": "Αριθμός απασχολουμένων ειδικών ΤΠΕ στην Ελλάδα (σε χιλιάδες άτομα) και ποσοστό τους (%) επί της συνολικής απασχόλησης, ανά έτος (2004–2025) Σημείωση: διακοπή χρονοσειράς το 2011 λόγω αλλαγής ταξινόμησης επαγγελμάτων (ISCO-08). Πηγή: Eurostat (isoc_sks_itspt).",
+  "category": "tech",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "eidikoi_tpe_chiliades",
+      "label": "Eidikoi Tpe Chiliades",
+      "type": "number"
+    },
+    {
+      "key": "pososto_tis_apascholisis",
+      "label": "Pososto Tis Apascholisis",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "etos": 2004,
+      "eidikoi_tpe_chiliades": 122.6,
+      "pososto_tis_apascholisis": 2.8
+    },
+    {
+      "etos": 2005,
+      "eidikoi_tpe_chiliades": 123.1,
+      "pososto_tis_apascholisis": 2.8
+    },
+    {
+      "etos": 2006,
+      "eidikoi_tpe_chiliades": 124.8,
+      "pososto_tis_apascholisis": 2.8
+    },
+    {
+      "etos": 2007,
+      "eidikoi_tpe_chiliades": 128.7,
+      "pososto_tis_apascholisis": 2.8
+    },
+    {
+      "etos": 2008,
+      "eidikoi_tpe_chiliades": 127.5,
+      "pososto_tis_apascholisis": 2.8
+    },
+    {
+      "etos": 2009,
+      "eidikoi_tpe_chiliades": 127.5,
+      "pososto_tis_apascholisis": 2.8
+    },
+    {
+      "etos": 2010,
+      "eidikoi_tpe_chiliades": 128.4,
+      "pososto_tis_apascholisis": 2.9
+    },
+    {
+      "etos": 2011,
+      "eidikoi_tpe_chiliades": 71.9,
+      "pososto_tis_apascholisis": 1.8
+    },
+    {
+      "etos": 2012,
+      "eidikoi_tpe_chiliades": 68.5,
+      "pososto_tis_apascholisis": 1.9
+    },
+    {
+      "etos": 2013,
+      "eidikoi_tpe_chiliades": 69.7,
+      "pososto_tis_apascholisis": 2
+    },
+    {
+      "etos": 2014,
+      "eidikoi_tpe_chiliades": 59.6,
+      "pososto_tis_apascholisis": 1.7
+    },
+    {
+      "etos": 2015,
+      "eidikoi_tpe_chiliades": 56.9,
+      "pososto_tis_apascholisis": 1.6
+    },
+    {
+      "etos": 2016,
+      "eidikoi_tpe_chiliades": 66.1,
+      "pososto_tis_apascholisis": 1.8
+    },
+    {
+      "etos": 2017,
+      "eidikoi_tpe_chiliades": 75.3,
+      "pososto_tis_apascholisis": 2
+    },
+    {
+      "etos": 2018,
+      "eidikoi_tpe_chiliades": 84.4,
+      "pososto_tis_apascholisis": 2.2
+    },
+    {
+      "etos": 2019,
+      "eidikoi_tpe_chiliades": 78.9,
+      "pososto_tis_apascholisis": 2
+    },
+    {
+      "etos": 2020,
+      "eidikoi_tpe_chiliades": 78.9,
+      "pososto_tis_apascholisis": 2
+    },
+    {
+      "etos": 2021,
+      "eidikoi_tpe_chiliades": 93.4,
+      "pososto_tis_apascholisis": 2.4
+    },
+    {
+      "etos": 2022,
+      "eidikoi_tpe_chiliades": 103.1,
+      "pososto_tis_apascholisis": 2.5
+    },
+    {
+      "etos": 2023,
+      "eidikoi_tpe_chiliades": 100.5,
+      "pososto_tis_apascholisis": 2.4
+    },
+    {
+      "etos": 2024,
+      "eidikoi_tpe_chiliades": 107.2,
+      "pososto_tis_apascholisis": 2.5
+    },
+    {
+      "etos": 2025,
+      "eidikoi_tpe_chiliades": 110.4,
+      "pososto_tis_apascholisis": 2.5
+    }
+  ],
+  "meta": {
+    "title": "Ειδικοί Τεχνολογιών Πληροφορικής και Επικοινωνιών (ΤΠΕ) στην Ελλάδα (2004–2025) - Free Download",
+    "description": "Αριθμός απασχολουμένων ειδικών ΤΠΕ στην Ελλάδα (σε χιλιάδες άτομα) και ποσοστό τους (%) επί της συνολικής απασχόλησης, ανά έτος (2004–2025) Σημείωση: διακοπή χρονοσειράς το 2011 λόγω αλλαγής ταξινόμησης επαγγελμάτων (ISCO-08). Πηγή: Eurostat (isoc_sks_itspt). Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ειδικοί Τεχνολογιών Πληροφορικής και Επικοινωνιών (ΤΠΕ) στην Ελλάδα (2004–2025) | ListBase",
+    "seo_description": "Download Ειδικοί Τεχνολογιών Πληροφορικής και Επικοινωνιών (ΤΠΕ) στην Ελλάδα (2004–2025) — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table"
+    ]
+  }
+}
