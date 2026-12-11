@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-10T02:10:44.449Z",
-  "total_datasets": 576,
-  "total_records": 207124,
+  "generated": "2026-12-11T02:17:22.752Z",
+  "total_datasets": 577,
+  "total_records": 207307,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -6270,6 +6270,30 @@
         "xlsx": {
           "name": "el-vasileis-tis-elladas_EL.xlsx",
           "size": 8066
+        }
+      }
+    },
+    {
+      "id": "el-vyzantines-maches",
+      "name": "Κατάλογος βυζαντινών μαχών",
+      "category": "history",
+      "record_count": 183,
+      "columns": [
+        "century",
+        "year",
+        "event"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_βυζαντινών_μαχών",
+      "updated": "2026-12",
+      "size": 40540,
+      "files": {
+        "csv": {
+          "name": "el-vyzantines-maches_EL.csv",
+          "size": 27534
+        },
+        "xlsx": {
+          "name": "el-vyzantines-maches_EL.xlsx",
+          "size": 16099
         }
       }
     },
