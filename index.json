@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-14T02:22:52.861Z",
-  "total_datasets": 579,
-  "total_records": 207792,
+  "generated": "2026-12-14T02:23:01.338Z",
+  "total_datasets": 580,
+  "total_records": 207818,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -5043,6 +5043,33 @@
         "xlsx": {
           "name": "el-paragogi-galaktokomikon-proionton_EL.xlsx",
           "size": 8594
+        }
+      }
+    },
+    {
+      "id": "el-paragogi-kreatos-ana-eidos",
+      "name": "Παραγωγή κρέατος στην Ελλάδα ανά είδος (2000–2025)",
+      "category": "food",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "bovine_thousand_t",
+        "pig_thousand_t",
+        "sheep_thousand_t",
+        "goat_thousand_t",
+        "poultry_thousand_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table",
+      "updated": "2026-12",
+      "size": 7626,
+      "files": {
+        "csv": {
+          "name": "el-paragogi-kreatos-ana-eidos_EL.csv",
+          "size": 1350
+        },
+        "xlsx": {
+          "name": "el-paragogi-kreatos-ana-eidos_EL.xlsx",
+          "size": 7834
         }
       }
     },

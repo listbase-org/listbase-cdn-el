@@ -1,0 +1,264 @@
+{
+  "id": "el-paragogi-kreatos-ana-eidos",
+  "name": "Παραγωγή κρέατος στην Ελλάδα ανά είδος (2000–2025)",
+  "title": "Παραγωγή κρέατος στην Ελλάδα ανά είδος (2000–2025)",
+  "description": "Ετήσια παραγωγή κρέατος από σφαγές στην Ελλάδα (σε χιλιάδες τόνους βάρους σφαγίου) για βοοειδή, χοίρους, πρόβατα, αίγες και πουλερικά (2000–2025). Πηγή: Eurostat (apro_mt_pann).",
+  "category": "food",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "bovine_thousand_t",
+      "label": "Bovine Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "pig_thousand_t",
+      "label": "Pig Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "sheep_thousand_t",
+      "label": "Sheep Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "goat_thousand_t",
+      "label": "Goat Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "poultry_thousand_t",
+      "label": "Poultry Thousand T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "bovine_thousand_t": 63.32,
+      "pig_thousand_t": 141.37,
+      "sheep_thousand_t": 80.78,
+      "goat_thousand_t": 44.18,
+      "poultry_thousand_t": 144.58
+    },
+    {
+      "year": 2001,
+      "bovine_thousand_t": 59.85,
+      "pig_thousand_t": 136.63,
+      "sheep_thousand_t": 79.37,
+      "goat_thousand_t": 42.77,
+      "poultry_thousand_t": 147.7
+    },
+    {
+      "year": 2002,
+      "bovine_thousand_t": 61.97,
+      "pig_thousand_t": 139.41,
+      "sheep_thousand_t": 81.51,
+      "goat_thousand_t": 44.61,
+      "poultry_thousand_t": 148.28
+    },
+    {
+      "year": 2003,
+      "bovine_thousand_t": 61.82,
+      "pig_thousand_t": 133.61,
+      "sheep_thousand_t": 79.76,
+      "goat_thousand_t": 42.5,
+      "poultry_thousand_t": 152.77
+    },
+    {
+      "year": 2004,
+      "bovine_thousand_t": 62.47,
+      "pig_thousand_t": 136.67,
+      "sheep_thousand_t": 82.66,
+      "goat_thousand_t": 42.05,
+      "poultry_thousand_t": 161.06
+    },
+    {
+      "year": 2005,
+      "bovine_thousand_t": 58.21,
+      "pig_thousand_t": 130.45,
+      "sheep_thousand_t": 77.52,
+      "goat_thousand_t": 40.67,
+      "poultry_thousand_t": 162.86
+    },
+    {
+      "year": 2006,
+      "bovine_thousand_t": 60.69,
+      "pig_thousand_t": 122.81,
+      "sheep_thousand_t": 75.38,
+      "goat_thousand_t": 39.03,
+      "poultry_thousand_t": 153.65
+    },
+    {
+      "year": 2007,
+      "bovine_thousand_t": 57.69,
+      "pig_thousand_t": 121.61,
+      "sheep_thousand_t": 73.42,
+      "goat_thousand_t": 37.91,
+      "poultry_thousand_t": 162.27
+    },
+    {
+      "year": 2008,
+      "bovine_thousand_t": 56.87,
+      "pig_thousand_t": 119.03,
+      "sheep_thousand_t": 72.68,
+      "goat_thousand_t": 37.55,
+      "poultry_thousand_t": 171.75
+    },
+    {
+      "year": 2009,
+      "bovine_thousand_t": 57.17,
+      "pig_thousand_t": 117.58,
+      "sheep_thousand_t": 71.94,
+      "goat_thousand_t": 36.66,
+      "poultry_thousand_t": 174.1
+    },
+    {
+      "year": 2010,
+      "bovine_thousand_t": 58.03,
+      "pig_thousand_t": 113.72,
+      "sheep_thousand_t": 71.46,
+      "goat_thousand_t": 35.59,
+      "poultry_thousand_t": 178
+    },
+    {
+      "year": 2011,
+      "bovine_thousand_t": 59.23,
+      "pig_thousand_t": 115.12,
+      "sheep_thousand_t": 71.2,
+      "goat_thousand_t": 33.56,
+      "poultry_thousand_t": 175.23
+    },
+    {
+      "year": 2012,
+      "bovine_thousand_t": 56.16,
+      "pig_thousand_t": 114.63,
+      "sheep_thousand_t": 69.22,
+      "goat_thousand_t": 30.14,
+      "poultry_thousand_t": 181.65
+    },
+    {
+      "year": 2013,
+      "bovine_thousand_t": 50.12,
+      "pig_thousand_t": 108.64,
+      "sheep_thousand_t": 60.88,
+      "goat_thousand_t": 24.82,
+      "poultry_thousand_t": 180.47
+    },
+    {
+      "year": 2014,
+      "bovine_thousand_t": 46.04,
+      "pig_thousand_t": 96.24,
+      "sheep_thousand_t": 58.42,
+      "goat_thousand_t": 23.89,
+      "poultry_thousand_t": 190.53
+    },
+    {
+      "year": 2015,
+      "bovine_thousand_t": 41.92,
+      "pig_thousand_t": 90,
+      "sheep_thousand_t": 54.91,
+      "goat_thousand_t": 21.93,
+      "poultry_thousand_t": 189.63
+    },
+    {
+      "year": 2016,
+      "bovine_thousand_t": 40.17,
+      "pig_thousand_t": 93.5,
+      "sheep_thousand_t": 53.59,
+      "goat_thousand_t": 20.92,
+      "poultry_thousand_t": 212.65
+    },
+    {
+      "year": 2017,
+      "bovine_thousand_t": 44.11,
+      "pig_thousand_t": 81.18,
+      "sheep_thousand_t": 51.27,
+      "goat_thousand_t": 20.06,
+      "poultry_thousand_t": 214.3
+    },
+    {
+      "year": 2018,
+      "bovine_thousand_t": 39.63,
+      "pig_thousand_t": 81.83,
+      "sheep_thousand_t": 50.54,
+      "goat_thousand_t": 19.56,
+      "poultry_thousand_t": 219.91
+    },
+    {
+      "year": 2019,
+      "bovine_thousand_t": 33.46,
+      "pig_thousand_t": 81.03,
+      "sheep_thousand_t": 51.41,
+      "goat_thousand_t": 20.92,
+      "poultry_thousand_t": 229.95
+    },
+    {
+      "year": 2020,
+      "bovine_thousand_t": 34.73,
+      "pig_thousand_t": 76.04,
+      "sheep_thousand_t": 49.1,
+      "goat_thousand_t": 17.58,
+      "poultry_thousand_t": 239.14
+    },
+    {
+      "year": 2021,
+      "bovine_thousand_t": 33.04,
+      "pig_thousand_t": 70.33,
+      "sheep_thousand_t": 51.66,
+      "goat_thousand_t": 17.45,
+      "poultry_thousand_t": 238.69
+    },
+    {
+      "year": 2022,
+      "bovine_thousand_t": 35.53,
+      "pig_thousand_t": 74.51,
+      "sheep_thousand_t": 50.18,
+      "goat_thousand_t": 17.06,
+      "poultry_thousand_t": 248.77
+    },
+    {
+      "year": 2023,
+      "bovine_thousand_t": 35.68,
+      "pig_thousand_t": 67,
+      "sheep_thousand_t": 45.99,
+      "goat_thousand_t": 16.05,
+      "poultry_thousand_t": 273.89
+    },
+    {
+      "year": 2024,
+      "bovine_thousand_t": 32.44,
+      "pig_thousand_t": 59.54,
+      "sheep_thousand_t": 42.72,
+      "goat_thousand_t": 14.37,
+      "poultry_thousand_t": 278.21
+    },
+    {
+      "year": 2025,
+      "bovine_thousand_t": 33.99,
+      "pig_thousand_t": 57.64,
+      "sheep_thousand_t": 42.42,
+      "goat_thousand_t": 14.37,
+      "poultry_thousand_t": 318.61
+    }
+  ],
+  "meta": {
+    "title": "Παραγωγή κρέατος στην Ελλάδα ανά είδος (2000–2025) - Free Download",
+    "description": "Ετήσια παραγωγή κρέατος από σφαγές στην Ελλάδα (σε χιλιάδες τόνους βάρους σφαγίου) για βοοειδή, χοίρους, πρόβατα, αίγες και πουλερικά (2000–2025). Πηγή: Eurostat (apro_mt_pann). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Παραγωγή κρέατος στην Ελλάδα ανά είδος (2000–2025) | ListBase",
+    "seo_description": "Download Παραγωγή κρέατος στην Ελλάδα ανά είδος (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table"
+    ]
+  }
+}
