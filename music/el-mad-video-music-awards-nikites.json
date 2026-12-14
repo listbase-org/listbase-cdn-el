@@ -1,0 +1,2066 @@
+{
+  "id": "el-mad-video-music-awards-nikites",
+  "name": "Mad Video Music Awards — νικητές ανά έτος και κατηγορία (2004–2026)",
+  "title": "Mad Video Music Awards — νικητές ανά έτος και κατηγορία (2004–2026)",
+  "description": "Οι νικητές των ελληνικών μουσικών βραβείων Mad Video Music Awards ανά έτος απονομής και κατηγορία, από το 2004 έως το 2026.",
+  "category": "music",
+  "source": "https://el.wikipedia.org/wiki/Mad_Video_Music_Awards",
+  "source_url": "https://el.wikipedia.org/wiki/Mad_Video_Music_Awards",
+  "updated": "2026-12",
+  "record_count": 405,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2026,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος",
+      "winner": "Akylas"
+    },
+    {
+      "year": 2026,
+      "category": "Best Performer",
+      "winner": "Ελένη Φουρέιρα"
+    },
+    {
+      "year": 2026,
+      "category": "Καλλιτέχνης Pop",
+      "winner": "Apon (Παναγιώτης Σακκάτος)"
+    },
+    {
+      "year": 2026,
+      "category": "Καλλιτέχνης Urban",
+      "winner": "Rack"
+    },
+    {
+      "year": 2026,
+      "category": "Καλύτερο Urban",
+      "winner": "FY (Φίλιππος Γιαγκούλης) - Money Dance"
+    },
+    {
+      "year": 2026,
+      "category": "Καλλιτέχνης Λαϊκό",
+      "winner": "Θοδωρής Φέρρης"
+    },
+    {
+      "year": 2026,
+      "category": "Καλλιτέχνης Λαϊκό Modern",
+      "winner": "Κατερίνα Λιόλιου"
+    },
+    {
+      "year": 2026,
+      "category": "Τραγούδι της Χρονιάς Λαϊκό",
+      "winner": "Θοδωρής Φέρρης - Κατάματα"
+    },
+    {
+      "year": 2026,
+      "category": "Τραγούδι της Χρονιάς Digital",
+      "winner": "Κωνσταντίνος Αργυρός & Noizy - Νερό"
+    },
+    {
+      "year": 2026,
+      "category": "Τραγούδι της Χρονιάς Airplay",
+      "winner": "Άννα Βίσση - Όλα για όλα"
+    },
+    {
+      "year": 2026,
+      "category": "Τραγούδι της Χρονιάς Hip Hop",
+      "winner": "Saske - SAM"
+    },
+    {
+      "year": 2026,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "Toquel & LILA - Ποιος να σου το πει"
+    },
+    {
+      "year": 2026,
+      "category": "Καλύτερο Λαϊκό",
+      "winner": "Κατερίνα Λιόλιου - Λογαριασμός"
+    },
+    {
+      "year": 2026,
+      "category": "Καλύτερο Pop Adult",
+      "winner": "Μαρίνα Σάττι - Λόλα"
+    },
+    {
+      "year": 2026,
+      "category": "Καλύτερη Μπαλάντα",
+      "winner": "Apon (Παναγιώτης Σακκάτος) - Καθρέφτης"
+    },
+    {
+      "year": 2026,
+      "category": "Viral Hero",
+      "winner": "Fipster (Φίλιππος Ιωάννου)"
+    },
+    {
+      "year": 2026,
+      "category": "Viral Τραγούδι της Χρονιάς",
+      "winner": "Akylas - Φέρτο"
+    },
+    {
+      "year": 2026,
+      "category": "Βίντεο της Χρονιάς",
+      "winner": "Ελένη Φουρέιρα - Alleluia"
+    },
+    {
+      "year": 2026,
+      "category": "Άλμπουμ της Χρονιάς",
+      "winner": "Μαρίνα Σάττι - POP TOO"
+    },
+    {
+      "year": 2026,
+      "category": "Καλύτερο Τραγούδι Ταινίας και Σάουντρακ από ΕΚΚΟΜέΔ",
+      "winner": "Μίνως Μάτσας - Καποδίστριας"
+    },
+    {
+      "year": 2026,
+      "category": "Τιμητικό Βραβείο",
+      "winner": "Αντώνης Ρέμος"
+    },
+    {
+      "year": 2026,
+      "category": "Ειδικό Βραβείο",
+      "winner": "Ντάρα - Bangaranga"
+    },
+    {
+      "year": 2025,
+      "category": "Καλλιτέχνης της Χρονιάς Digital Sales",
+      "winner": "Sicario"
+    },
+    {
+      "year": 2025,
+      "category": "Καλύτερο Dance Κομμάτι",
+      "winner": "LILA - Κοινό Μυστικό"
+    },
+    {
+      "year": 2025,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος",
+      "winner": "Papazo (Βασίλης Παπαζώτος)"
+    },
+    {
+      "year": 2025,
+      "category": "Best Performer",
+      "winner": "Ελένη Φουρέιρα"
+    },
+    {
+      "year": 2025,
+      "category": "Καλλιτέχνης Pop",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2025,
+      "category": "Καλλιτέχνης Urban",
+      "winner": "Rack"
+    },
+    {
+      "year": 2025,
+      "category": "Καλύτερο Urban",
+      "winner": "Saske - Για σένα"
+    },
+    {
+      "year": 2025,
+      "category": "Καλλιτέχνης της Χρονιάς Viral",
+      "winner": "Ελένη Φουρέιρα"
+    },
+    {
+      "year": 2025,
+      "category": "Καλλιτέχνης Λαϊκό",
+      "winner": "Κωνσταντίνος Αργυρός"
+    },
+    {
+      "year": 2025,
+      "category": "Τραγούδι της Χρονιάς Digital",
+      "winner": "Apon (Παναγιώτης Σακκάτος) - Βοριάς"
+    },
+    {
+      "year": 2025,
+      "category": "Τραγούδι της Χρονιάς Airplay",
+      "winner": "Δέσποινα Βανδή & Mente Fuerte - Πανσέληνος"
+    },
+    {
+      "year": 2025,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "Δέσποινα Βανδή & Mente Fuerte - Πανσέληνος"
+    },
+    {
+      "year": 2025,
+      "category": "Καλύτερο Λαϊκό",
+      "winner": "Κατερίνα Λιόλιου - Ο Άνδρας των ονείρων μου"
+    },
+    {
+      "year": 2025,
+      "category": "Καλύτερο Pop Adult",
+      "winner": "Μαρίνα Σάττι - Αχ θάλασσα"
+    },
+    {
+      "year": 2025,
+      "category": "Καλύτερο Ελληνικό Χορευτικό",
+      "winner": "Αναστασία Δημητρά - Σιγά το Πράγμα"
+    },
+    {
+      "year": 2025,
+      "category": "Καλύτερη Μπαλάντα",
+      "winner": "Klavdia - Asteromata"
+    },
+    {
+      "year": 2025,
+      "category": "Viral Hero",
+      "winner": "Fipster (Φίλιππος Ιωάννου)"
+    },
+    {
+      "year": 2025,
+      "category": "Viral Τραγούδι της Χρονιάς",
+      "winner": "Άννα Βίσση - Σε Περίπτωση Που"
+    },
+    {
+      "year": 2025,
+      "category": "Βίντεο της Χρονιάς",
+      "winner": "Άννα Βίσση - Σε Περίπτωση Που"
+    },
+    {
+      "year": 2025,
+      "category": "Άλμπουμ της Χρονιάς",
+      "winner": "Μαρίνα Σάττι - P.O.P."
+    },
+    {
+      "year": 2024,
+      "category": "Καλλιτέχνης Λαϊκό",
+      "winner": "Κωνσταντίνος Αργυρός"
+    },
+    {
+      "year": 2024,
+      "category": "Καλλιτέχνης Pop/Λαϊκό",
+      "winner": "Δέσποινα Βανδή"
+    },
+    {
+      "year": 2024,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος",
+      "winner": "Sicario"
+    },
+    {
+      "year": 2024,
+      "category": "Best Performer",
+      "winner": "Ελένη Φουρέιρα"
+    },
+    {
+      "year": 2024,
+      "category": "Καλύτερος Καλλιτέχνης Pop",
+      "winner": "Μαρίνα Σάττι"
+    },
+    {
+      "year": 2024,
+      "category": "Καλύτερος Καλλιτέχνης Hip Hop",
+      "winner": "Rack"
+    },
+    {
+      "year": 2024,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "Apon (Παναγιώτης Σακκάτος) & Ελένη Φουρέιρα - Γδύσου"
+    },
+    {
+      "year": 2024,
+      "category": "Καλύτερο Λαϊκό",
+      "winner": "Κατερίνα Λιόλιου - Η γυναίκα της ζωής σου"
+    },
+    {
+      "year": 2024,
+      "category": "Καλύτερο Pop",
+      "winner": "Κωνσταντίνος Αργυρός - Ελπίδα"
+    },
+    {
+      "year": 2024,
+      "category": "Καλύτερο Χορευτικό Λαϊκό",
+      "winner": "Αναστασία Δημητρά - Σημάδι"
+    },
+    {
+      "year": 2024,
+      "category": "Καλύτερο Hip Hop Track",
+      "winner": "Toquel & LILA - Αλλού"
+    },
+    {
+      "year": 2024,
+      "category": "Καλύτερο Dance Track",
+      "winner": "Trannos (Χρήστος Στασινόπουλος) - Tik Tak"
+    },
+    {
+      "year": 2024,
+      "category": "Καλύτερη Μπαλάντα",
+      "winner": "Zaf (Γιάννης Ζαφειρίου) - Πες"
+    },
+    {
+      "year": 2024,
+      "category": "Viral Hero",
+      "winner": "Fipster (Φίλιππος Ιωάννου)"
+    },
+    {
+      "year": 2024,
+      "category": "Viral Τραγούδι της Χρονιάς",
+      "winner": "Μαρίνα Σπανού - Ταξίδι"
+    },
+    {
+      "year": 2024,
+      "category": "Βίντεο της Χρονιάς",
+      "winner": "Melisses - 30, 40"
+    },
+    {
+      "year": 2024,
+      "category": "Άλμπουμ της Χρονιάς",
+      "winner": "Αναστασία Δημητρά - Ευχή"
+    },
+    {
+      "year": 2024,
+      "category": "Τραγούδι της Χρονιάς Digital",
+      "winner": "LILA & Rack - Déjà Vu"
+    },
+    {
+      "year": 2024,
+      "category": "Τραγούδι της Χρονιάς Airplay",
+      "winner": "Γιώργος Σαμπάνης - Μόνο με σένα"
+    },
+    {
+      "year": 2024,
+      "category": "Τιμητικό Βραβείο MAD Icon",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2024,
+      "category": "Artist of the Year by MAD Radio 106,2",
+      "winner": "Shakira"
+    },
+    {
+      "year": 2024,
+      "category": "Songs of the Year by MAD Radio 106,2",
+      "winner": "Εντ Σίραν - Eyes Closed Best International: Σαμ Σμιθ & Κιμ Πέτρας - Unholy"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερος Άνδρας Καλλιτέχνης Adult",
+      "winner": "Κωνσταντίνος Αργυρός"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερη Γυναίκα Καλλιτέχνης Adult",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερο Συγκρότημα",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος",
+      "winner": "Sidarta"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερος Άνδρας Καλλιτέχνης Modern",
+      "winner": "Γιώργος Σαμπάνης"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερη Γυναίκα Καλλιτέχνης Modern",
+      "winner": "Ελένη Φουρέιρα"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "Έλενα Παπαρίζου, Marseaux & Joanne (Ιωάννα Γεωργακοπούλου) - Κάτσε Καλά (remix)"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερο Λαϊκό",
+      "winner": "Γιώργος Κακοσαίος - Κάνε μας τη χάρη"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερο Pop",
+      "winner": "Josephine - Τηλέφωνο"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερο Χορευτικό Λαϊκό",
+      "winner": "Αναστασία Δημητρά - Λίγο λίγο"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερο Hip Hop Track",
+      "winner": "Sidarta - Ακόμη"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερη Μπαλάντα",
+      "winner": "Χρήστος Μάστορας - Αν"
+    },
+    {
+      "year": 2023,
+      "category": "Viral Hero",
+      "winner": "Dat Lilly"
+    },
+    {
+      "year": 2023,
+      "category": "Viral Τραγούδι της Χρονιάς",
+      "winner": "Ελένη Φουρέιρα, Ayman, DJ Bobito (Νίκος Τζεμανάκης), FY (Φίλιππος Γιαγκούλης), Trannos (Χρήστος Στασινόπουλος) & Mente Fuerte - El Telephone (remix)"
+    },
+    {
+      "year": 2023,
+      "category": "Βίντεο της Χρονιάς",
+      "winner": "Ελένη Φουρέιρα, Ayman, DJ Bobito (Νίκος Τζεμανάκης), FY (Φίλιππος Γιαγκούλης), Trannos (Χρήστος Στασινόπουλος) & Mente Fuerte - El Telephone (remix)"
+    },
+    {
+      "year": 2023,
+      "category": "Καλύτερο Τραγούδι της Χρονιάς",
+      "winner": "Αναστασία Δημητρά - Αμαρτίες"
+    },
+    {
+      "year": 2023,
+      "category": "Άλμπουμ της Χρονιάς",
+      "winner": "Κωνσταντίνος Αργυρός - 22"
+    },
+    {
+      "year": 2023,
+      "category": "Τραγούδι της Χρονιάς Mad Radio 106,2",
+      "winner": "David Guetta & Bebe Rexha - I'm Good (Blue)"
+    },
+    {
+      "year": 2023,
+      "category": "Τιμητικό Βραβείο MAD Icon",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερος Άνδρας Καλλιτέχνης Adult",
+      "winner": "Κωνσταντίνος Αργυρός"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερη Γυναίκα Καλλιτέχνης Adult",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερο Συγκρότημα",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος",
+      "winner": "Αναστασία Δημητρά"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερος Άνδρας Καλλιτέχνης Modern",
+      "winner": "Γιώργος Σαμπάνης"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερη Γυναίκα Καλλιτέχνης Modern",
+      "winner": "Ελένη Φουρέιρα"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "Κωνσταντίνος Αργυρός & Rack - Τελικά"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερο Λαϊκό",
+      "winner": "Πέτρος Ιακωβίδης - Μου 'λειψες πολύ"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερο Pop",
+      "winner": "Josephine - Παλιόπαιδο"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερο Χορευτικό Λαϊκό",
+      "winner": "Στέφανος Πιτσίνιαγκας - Δυνατά (Τα τα τα)"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερη Μπαλάντα",
+      "winner": "Έλενα Παπαρίζου - Για ποια αγάπη"
+    },
+    {
+      "year": 2022,
+      "category": "Game Changer",
+      "winner": "Good Job Nicky"
+    },
+    {
+      "year": 2022,
+      "category": "Viral Hero",
+      "winner": "Dat Lilly"
+    },
+    {
+      "year": 2022,
+      "category": "Βίντεο της Χρονιάς",
+      "winner": "MadClip & Ελένη Φουρέιρα - Mporei"
+    },
+    {
+      "year": 2022,
+      "category": "Καλύτερο Τραγούδι της Χρονιάς",
+      "winner": "Γιώργος Μαζωνάκης - Τόσα βράδια"
+    },
+    {
+      "year": 2022,
+      "category": "Τιμητικό Βραβείο",
+      "winner": "Καίτη Γαρμπή"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος Τραγουδιστής",
+      "winner": "Γιώργος Κακοσαίος"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερη Γυναίκα-Τραγουδίστρια Modern",
+      "winner": "Ελένη Φουρέιρα"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερη Γυναίκα-Τραγουδίστρια Adult",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερος Άντρας-Τραγουδιστής Adult",
+      "winner": "Κωνσταντίνος Αργυρός"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερος Άντρας-Τραγουδιστής Modern",
+      "winner": "Γιώργος Σαμπάνης"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερο Group",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερο Video Trap",
+      "winner": "SNIK - Έτσι"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερο Video- Λαϊκό",
+      "winner": "Κωνσταντίνος Αργυρός - Αθήνα Μου"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερο Video-Ελληνικό Χορευτικό",
+      "winner": "Πέτρος Ιακωβίδης - Σ' Αγαπάω Σου Φώναξα"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερο Video-Μπαλάντα",
+      "winner": "Melisses - Μισή Καρδιά"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερο Video- Pop",
+      "winner": "Josephine - Εγώ (Acoustic Version)"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "MadClip & Josephine - Φήμη"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερο Video της Χρονιάς",
+      "winner": "Light & Hawk - Voodoo"
+    },
+    {
+      "year": 2021,
+      "category": "Καλύτερο Τραγούδι της Χρονιάς",
+      "winner": "Γιώργος Μαζωνάκης - Ώρες Μικρές"
+    },
+    {
+      "year": 2021,
+      "category": "Βραβείο Mad Radio 106,2",
+      "winner": "Τάμτα & Mente Fuerte - Δεν Είσαι Εδώ"
+    },
+    {
+      "year": 2021,
+      "category": "Τιμητικό Βραβείο Mad Music Icon",
+      "winner": "Νατάσα Θεοδωρίδου"
+    },
+    {
+      "year": 2020,
+      "category": "Best Male Modern",
+      "winner": "SNIK"
+    },
+    {
+      "year": 2020,
+      "category": "Best Female Modern",
+      "winner": "Ελένη Φουρέιρα"
+    },
+    {
+      "year": 2020,
+      "category": "Best Male Adult",
+      "winner": "Κωνσταντίνος Αργυρός"
+    },
+    {
+      "year": 2020,
+      "category": "Best Female Adult",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2020,
+      "category": "Best Group",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2020,
+      "category": "Best Newcomer",
+      "winner": "Λένα Ζευγαρά"
+    },
+    {
+      "year": 2020,
+      "category": "Best Hip Hop Track",
+      "winner": "\"Business\" (Toquel)"
+    },
+    {
+      "year": 2020,
+      "category": "Best Hip Hop Video",
+      "winner": "\"Hustla\" (MadClip)"
+    },
+    {
+      "year": 2020,
+      "category": "Song of the Year",
+      "winner": "\"Δεν Έχω Ιδέα\" (Χρήστος Μάστορας)"
+    },
+    {
+      "year": 2020,
+      "category": "Video of the Year",
+      "winner": "\"Señorita\" (SNIK & Τάμτα)"
+    },
+    {
+      "year": 2020,
+      "category": "Best Duet",
+      "winner": "\"Loquita\" (Claydee & Ελένη Φουρέιρα)"
+    },
+    {
+      "year": 2020,
+      "category": "Best Viral",
+      "winner": "Φάνης Λαμπρόπουλος & Νικόλας Ράπτης - \"Παρασκευάς\""
+    },
+    {
+      "year": 2019,
+      "category": "Best Male Modern",
+      "winner": "Κωνσταντίνος Αργυρός"
+    },
+    {
+      "year": 2019,
+      "category": "Best Female Modern",
+      "winner": "Ελένη Φουρέιρα"
+    },
+    {
+      "year": 2019,
+      "category": "Best Male Adult",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2019,
+      "category": "Best Female Adult",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2019,
+      "category": "Best Group",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2019,
+      "category": "Best Newcomer",
+      "winner": "FY (Φίλιππος Γιαγκούλης)"
+    },
+    {
+      "year": 2019,
+      "category": "Best Hip Hop",
+      "winner": "\"Mosca\" (Yung Light)"
+    },
+    {
+      "year": 2019,
+      "category": "Song of the Year",
+      "winner": "\"Γιατί\" (Melisses)"
+    },
+    {
+      "year": 2019,
+      "category": "Video of the Year",
+      "winner": "\"Medusa\" (SNIK)"
+    },
+    {
+      "year": 2019,
+      "category": "Coca Cola - Teen Icon",
+      "winner": "Natasha Kay"
+    },
+    {
+      "year": 2019,
+      "category": "Music Icon Special (Τιμητικό Βραβείο)",
+      "winner": "Βασίλης Καρράς"
+    },
+    {
+      "year": 2019,
+      "category": "Mad Radio 106,2 Song Of The Year",
+      "winner": "\" Fuego \" (Ελένη Φουρέιρα)"
+    },
+    {
+      "year": 2018,
+      "category": "Video of the Year",
+      "winner": "\"Είμαι Αλλού\" (Melisses)"
+    },
+    {
+      "year": 2018,
+      "category": "Best Male Modern",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2018,
+      "category": "Best Female Modern",
+      "winner": "Ελένη Φουρέιρα"
+    },
+    {
+      "year": 2018,
+      "category": "Best Male Adult",
+      "winner": "Κωνσταντίνος Αργυρός"
+    },
+    {
+      "year": 2018,
+      "category": "Best Female Adult",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2018,
+      "category": "Best Group",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2018,
+      "category": "Best Duet",
+      "winner": "\"Αν Με Δεις να Κλαίω\" (Έλενα Παπαρίζου & Αναστάσιος Ράμμος)"
+    },
+    {
+      "year": 2018,
+      "category": "Best Newcomer",
+      "winner": "The Players"
+    },
+    {
+      "year": 2018,
+      "category": "Best Hip Hop",
+      "winner": "SNIK"
+    },
+    {
+      "year": 2018,
+      "category": "Best Webstar",
+      "winner": "2J (Γιώργος Ιωάννου)"
+    },
+    {
+      "year": 2018,
+      "category": "Song of the Year",
+      "winner": "\"Ξημερώματα\" (Κωνσταντίνος Αργυρός)"
+    },
+    {
+      "year": 2018,
+      "category": "Mad Radio 106,2 International Song of the Year",
+      "winner": "\"Havana\" (Camila Cabello & Young Thug)"
+    },
+    {
+      "year": 2018,
+      "category": "Teen Icon",
+      "winner": "Marcus & Martinus"
+    },
+    {
+      "year": 2018,
+      "category": "Music Icon Special (Τιμητικό Βραβείο)",
+      "winner": "Πάνος Κιάμος"
+    },
+    {
+      "year": 2017,
+      "category": "Τιμητικό Βραβείο",
+      "winner": "Αντώνης Ρέμος"
+    },
+    {
+      "year": 2017,
+      "category": "Best Male Adult",
+      "winner": "Κωνσταντίνος Αργυρός"
+    },
+    {
+      "year": 2017,
+      "category": "Best Female Adult",
+      "winner": "Πάολα Φωκά"
+    },
+    {
+      "year": 2017,
+      "category": "Best Male Modern",
+      "winner": "Πάνος Μουζουράκης"
+    },
+    {
+      "year": 2017,
+      "category": "Best Female Modern",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2017,
+      "category": "Video Clip of the Year",
+      "winner": "\" This Is Love \" (Demy)"
+    },
+    {
+      "year": 2017,
+      "category": "Video Clip with a Cause",
+      "winner": "\"Δε Σου Χρωστάω Αγάπη\" (Ελένη Φουρέιρα)"
+    },
+    {
+      "year": 2017,
+      "category": "Best Collaboration",
+      "winner": "\"Νερό και Χώμα\" (Stavento & Μελίνα Ασλανίδου)"
+    },
+    {
+      "year": 2017,
+      "category": "Best New Artist",
+      "winner": "Βαγγέλης Κακουριώτης"
+    },
+    {
+      "year": 2017,
+      "category": "Superfans of the Year",
+      "winner": "Βαγγέλης Κακουριώτης"
+    },
+    {
+      "year": 2017,
+      "category": "Best Ballad Video Clip",
+      "winner": "\"Το Κύμα\" (Melisses)"
+    },
+    {
+      "year": 2017,
+      "category": "Best Video Clip of MAD Greekζ",
+      "winner": "\"Ανήσυχος Καιρός\" (Νατάσα Θεοδωρίδου)"
+    },
+    {
+      "year": 2017,
+      "category": "Best Group",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2017,
+      "category": "Best Alternative Video Clip",
+      "winner": "\"Αύγουστος\" (Πάνος Μουζουράκης)"
+    },
+    {
+      "year": 2017,
+      "category": "Best Dance Video Clip",
+      "winner": "\"Τι Κοιτάς;\" (Ελένη Φουρέιρα & Mike)"
+    },
+    {
+      "year": 2017,
+      "category": "Best Duet",
+      "winner": "\"Τι Κοιτάς;\" (Ελένη Φουρέιρα & Mike)"
+    },
+    {
+      "year": 2017,
+      "category": "Best Song Of The Year",
+      "winner": "\"Θυμάμαι\" (Παντελής Παντελίδης)"
+    },
+    {
+      "year": 2017,
+      "category": "Best Hip Hop Video Clip",
+      "winner": "\"Ferrari\" (SNIK)"
+    },
+    {
+      "year": 2017,
+      "category": "Best Artist of MAD TV Κύπρου",
+      "winner": "Γιώργος Παπαδόπουλος"
+    },
+    {
+      "year": 2016,
+      "category": "Τιμητικό Βραβείο",
+      "winner": "Άννα Βίσση"
+    },
+    {
+      "year": 2016,
+      "category": "Best Male Adult",
+      "winner": "Παντελής Παντελίδης"
+    },
+    {
+      "year": 2016,
+      "category": "Best Female Adult",
+      "winner": "Δέσποινα Βανδή"
+    },
+    {
+      "year": 2016,
+      "category": "Best Female Modern",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2016,
+      "category": "Best Male Modern",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2016,
+      "category": "Video Clip of the Year",
+      "winner": "\"Στο Θεό Με Πάει\" (Ελένη Φουρέιρα)"
+    },
+    {
+      "year": 2016,
+      "category": "Best Pop Video Clip",
+      "winner": "\"Φίλα Με\" (Σάκης Ρουβάς)"
+    },
+    {
+      "year": 2016,
+      "category": "Best Duet",
+      "winner": "\"Για Μια Θέση Στην Καρδιά Σου\" (Boys and Noise & Mike)"
+    },
+    {
+      "year": 2016,
+      "category": "Best New Artist",
+      "winner": "Κωνσταντίνος Κουφός"
+    },
+    {
+      "year": 2016,
+      "category": "Best Pop / Rock Video Clip",
+      "winner": "\"Πριν Πεις Σ' Αγαπώ\" (Γιώργος Σαμπάνης)"
+    },
+    {
+      "year": 2016,
+      "category": "Best Video Clip of MAD Greekζ",
+      "winner": "\"Το Συμπέρασμα\" (Κωνσταντίνος Αργυρός)"
+    },
+    {
+      "year": 2016,
+      "category": "Best Group",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2016,
+      "category": "Best Hip Hop Video Clip",
+      "winner": "\"Η Αλήθεια Μοιάζει Ψέμα\" (Demy)"
+    },
+    {
+      "year": 2016,
+      "category": "MAD TV Κύπρου Best Video Clip",
+      "winner": "\"Η Αλήθεια Μοιάζει Ψέμα\" (Demy)"
+    },
+    {
+      "year": 2016,
+      "category": "Best Dance Video Clip",
+      "winner": "\"Stand By Me Now\" (Playmen & Χρήστος Μάστορας)"
+    },
+    {
+      "year": 2016,
+      "category": "Best Song Of The Year",
+      "winner": "\"Με Στεναχωρεί\" (Stan)"
+    },
+    {
+      "year": 2016,
+      "category": "Mad Radio 106,2 Best Song Of The Year",
+      "winner": "\"Don't Be So Shy\" (Imany)"
+    },
+    {
+      "year": 2015,
+      "category": "Best Duet",
+      "winner": "\"Όσο Ο Κόσμος Θα Έχει Εσένα\" (Demy & Mike)"
+    },
+    {
+      "year": 2015,
+      "category": "Best Female Adult",
+      "winner": "Δέσποινα Βανδή"
+    },
+    {
+      "year": 2015,
+      "category": "Best New Artist",
+      "winner": "Μαρία Έλενα Κυριάκου"
+    },
+    {
+      "year": 2015,
+      "category": "Best Hip Hop Video Clip",
+      "winner": "\"Στην Άκρη Του Κόσμου\" (Stavento & Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2015,
+      "category": "Best Video Clip Duet",
+      "winner": "\"Στην Άκρη Του Κόσμου\" (Stavento & Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2015,
+      "category": "Best Video Clip of MAD Greekζ",
+      "winner": "\"Γίνεται\" (Παντελής Παντελίδης)"
+    },
+    {
+      "year": 2015,
+      "category": "Best Video Clip of the Year",
+      "winner": "\"Όταν Αγαπάς\" (Stan)"
+    },
+    {
+      "year": 2015,
+      "category": "Best Female Modern",
+      "winner": "Demy"
+    },
+    {
+      "year": 2015,
+      "category": "Best Video Clip Dance",
+      "winner": "\"Party Sleep Repeat (PSR)\" (Ελένη Φουρέιρα)"
+    },
+    {
+      "year": 2015,
+      "category": "MAD TV Κύπρου Best Video Clip",
+      "winner": "\"Party Sleep Repeat (PSR)\" (Ελένη Φουρέιρα)"
+    },
+    {
+      "year": 2015,
+      "category": "Mad Radio 106,2 Song Of The Year",
+      "winner": "\"Take Me To Church\" (Hozier)"
+    },
+    {
+      "year": 2015,
+      "category": "Best Male Modern",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2015,
+      "category": "Best Group",
+      "winner": "Boys and Noise"
+    },
+    {
+      "year": 2015,
+      "category": "Best Video Clip Pop",
+      "winner": "\"Μαζί Σου Μπορώ\" (Boys and Noise)"
+    },
+    {
+      "year": 2015,
+      "category": "Best Song Of The Year",
+      "winner": "\"Ένα\" (Melisses)"
+    },
+    {
+      "year": 2015,
+      "category": "Best Video Clip Pop / Rock",
+      "winner": "\"Ένα\" (Melisses)"
+    },
+    {
+      "year": 2015,
+      "category": "Best Male Adult",
+      "winner": "Παντελής Παντελίδης"
+    },
+    {
+      "year": 2015,
+      "category": "Best Greek International Act",
+      "winner": "Dimitri Vegas & Like Mike"
+    },
+    {
+      "year": 2014,
+      "category": "Video Clip της Χρονιάς",
+      "winner": "\"The Sun\" (Alex Leon, Demy & Epsilon)"
+    },
+    {
+      "year": 2014,
+      "category": "Καλύτερο τραγούδι",
+      "winner": "\"The Sun\" (Alex Leon, Demy & Epsilon)"
+    },
+    {
+      "year": 2014,
+      "category": "Video Clip Pop / Rock",
+      "winner": "\"Η Μόνη Επιλογή\" (Melisses)"
+    },
+    {
+      "year": 2014,
+      "category": "Video Clip Hip Hop",
+      "winner": "\"Παιχνίδια Ερωτικά\" (Stan)"
+    },
+    {
+      "year": 2014,
+      "category": "Video Clip Pop",
+      "winner": "\"Κάνε Κάτι\" (Boys and Noise)"
+    },
+    {
+      "year": 2014,
+      "category": "Video Clip Dance",
+      "winner": "\"Do It\" (Claydee & Ruby)"
+    },
+    {
+      "year": 2014,
+      "category": "Video Clip Sarkastick",
+      "winner": "\"Το Μέρος που Μ' Οφείλει\" (Τόμης Βαρσάλης)"
+    },
+    {
+      "year": 2014,
+      "category": "Καλύτερο dance act σε video clip",
+      "winner": "\"Κράτα Με\" (Πάολα)"
+    },
+    {
+      "year": 2014,
+      "category": "Video Clip MAD Greekζ",
+      "winner": "\"Όνειρο Ζω\" (Παντελής Παντελίδης)"
+    },
+    {
+      "year": 2014,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "\"Βουτιά Στο Κενό\" (Stavento & Δήμος Αναστασιάδης)"
+    },
+    {
+      "year": 2014,
+      "category": "Καλύτερος στίχος-ατάκα",
+      "winner": "\"Βουτιά Στο Κενό\" (Stavento & Δήμος Αναστασιάδης)"
+    },
+    {
+      "year": 2014,
+      "category": "Καλύτερη γυναίκα καλλιτέχνις",
+      "winner": "Δέσποινα Βανδή"
+    },
+    {
+      "year": 2014,
+      "category": "Καλύτερος Άνδρας Καλλιτέχνης",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2014,
+      "category": "Καλύτερο συγκρότημα",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2014,
+      "category": "Καλύτερος πρωτοεμφανιζόμενος καλλιτέχνης",
+      "winner": "Boys and Noise"
+    },
+    {
+      "year": 2014,
+      "category": "Καλλιτέχνης της Χρονιάς",
+      "winner": "Δέσποινα Βανδή"
+    },
+    {
+      "year": 2014,
+      "category": "Καλλιτέχνης της Χρονιάς στην Κύπρο",
+      "winner": "Κώστας Μαρτάκης"
+    },
+    {
+      "year": 2013,
+      "category": "Video Clip της Χρονιάς",
+      "winner": "\"Τώρα\" (Σάκης Ρουβάς)"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερο τραγούδι",
+      "winner": "\"Παιδί Γενναίο\" (Κωνσταντίνος Αργυρός)"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερο Video Clip Λαϊκό",
+      "winner": "\"Τα Σάββατα\" (Αντώνης Ρέμος)"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερο Video Clip Pop",
+      "winner": "\"Πόσες Χιλιάδες Καλοκαίρια\" (Demy)"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερο Video Clip Dance",
+      "winner": "\"All The Time\" (Playmen, Έλενα Παπαρίζου, Courtney & RiskyKidd)"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερο Video Clip Σαρκαστικό",
+      "winner": "\"ΔΝΤ\" (Kiss Madiam)"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερο Video Clip Pop / Rock",
+      "winner": "\"Ώρα Μηδέν\" (Γιώργος Σαμπάνης)"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερο Video Clip Hip Hop",
+      "winner": "\"Καλοκαιρινή Δροσιά\" (Stan)"
+    },
+    {
+      "year": 2013,
+      "category": "Fashion Icon σε Video Clip",
+      "winner": "\"Πιο Έρωτας Πεθαίνεις\" (Ελένη Φουρέιρα)"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "\"All The Time\" (Playmen, Έλενα Παπαρίζου, Courtney & RiskyKidd)"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερο Συγκρότημα",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερη Γυναίκα Καλλιτέχνις",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερος Άνδρας Καλλιτέχνης",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2013,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος Καλλιτέχνης",
+      "winner": "Παντελής Παντελίδης"
+    },
+    {
+      "year": 2013,
+      "category": "Καλλιτέχνης της Χρονιάς",
+      "winner": "Αντώνης Ρέμος"
+    },
+    {
+      "year": 2013,
+      "category": "Καλλιτέχνης της Χρονιάς στην Κύπρο",
+      "winner": "Vegas"
+    },
+    {
+      "year": 2012,
+      "category": "Video Clip της Χρονιάς",
+      "winner": "\"Θάρρος Ή Αλήθεια\" (Μιχάλης Χατζηγιάννης)"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερο Video Clip Like στα Λαϊκά",
+      "winner": "\"Αν Είσαι Ένα Αστέρι\" (Νίκος Βέρτης)"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερο Video Clip Greek Pop Super Heroes",
+      "winner": "\"Reggaeton\" (Ελένη Φουρέιρα)"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερο Video Clip Dance International Zone",
+      "winner": "\"I Am The One\" (OtherView & Mark F. Angelo)"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερο Video Clip Rock On Mixer",
+      "winner": "\"Σαν Σκιά\" (Melisses)"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερο Video Clip Σαρκαστικό",
+      "winner": "\"Καραμπόλα\" (Τάκης Δαρμίτης)"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερο Video Clip A-Katallilo Urban",
+      "winner": "\"Μια Ζωγραφιά (Ο Κόσμος Μας)\" (Μηδενιστής & Demy)"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερο Video Clip Alternative Local",
+      "winner": "\"Να Με Καταστρέψεις Γλυκά\" (Σταύρος Μιχαλακάκος)"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "\"Μια Ζωγραφιά (Ο Κόσμος Μας)\" (Μηδενιστής & Demy)"
+    },
+    {
+      "year": 2012,
+      "category": "Sexy Video Clip της Χρονιάς",
+      "winner": "\"Reggaeton\" (Ελένη Φουρέιρα)"
+    },
+    {
+      "year": 2012,
+      "category": "Fashion Icon σε Video Clip",
+      "winner": "\"Μην Πας Πουθενά\" (Γιώργος Μαζωνάκης)"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερος Στίχος-Ατάκα",
+      "winner": "\"Έχει Ο Καιρός Γυρίσματα\" (Δέσποινα Βανδή)"
+    },
+    {
+      "year": 2012,
+      "category": "Mad Radio 106,2 Track of the Year",
+      "winner": "\"Baby It's Over\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερο Συγκρότημα",
+      "winner": "Vegas"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερη Γυναίκα Καλλιτέχνις",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερος Άνδρας Καλλιτέχνης",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2012,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος Καλλιτέχνης",
+      "winner": "Demy"
+    },
+    {
+      "year": 2012,
+      "category": "Καλλιτέχνης της Χρονιάς",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2012,
+      "category": "Καλλιτέχνης της Χρονιάς στην Κύπρο",
+      "winner": "Ήβη Αδάμου"
+    },
+    {
+      "year": 2012,
+      "category": "Βραβείο Young Greece",
+      "winner": "Why Not! (Θεσσαλονίκη) (Video Edit)"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερο Video Clip Greek Pop Super Heroes",
+      "winner": "\"Παράφορα\" (Σάκης Ρουβάς)"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερο Video Clip Σαρκαστικό",
+      "winner": "\"Ο Μάγος Του Ροζ\" (Μάρκος Σεφερλής)"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερο Video Clip Rock On Mixer",
+      "winner": "\"Ο Φτωχός\" (Onirama)"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερο Video Clip A-Katallilo Urban",
+      "winner": "\"Σαν Έρθει η Μέρα\" (Stavento & Ήβη Αδάμου)"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερο Video Clip Dance International Zone",
+      "winner": "\"Call Me\" (Claydee & Dimension-X)"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερο Video Clip Alternative Local",
+      "winner": "\"Right From The Start\" (Tango With Lions)"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερος Άνδρας Καλλιτέχνης",
+      "winner": "Αντώνης Ρέμος"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερη Γυναίκα Καλλιτέχνις",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος Καλλιτέχνης",
+      "winner": "Ελένη Φουρέιρα"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "\"Φίλα Με Ακόμα\" (Πάνος Μουζουράκης & Κωστής Μαραβέγιας)"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερο Συγκρότημα",
+      "winner": "Onirama"
+    },
+    {
+      "year": 2011,
+      "category": "Καλλιτέχνης της Χρονιάς",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2011,
+      "category": "Video Clip της Χρονιάς",
+      "winner": "\"Παράφορα\" (Σάκης Ρουβάς)"
+    },
+    {
+      "year": 2011,
+      "category": "Sexy Video Clip της Χρονιάς",
+      "winner": "\"Το 'χω (Πομ-Πομ)\" (Ελένη Φουρέιρα)"
+    },
+    {
+      "year": 2011,
+      "category": "Fashion Icon σε Video Clip",
+      "winner": "\"Baby It's Over\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερο Video Clip Like στα Λαϊκά",
+      "winner": "\"Κακομαθημένο\" (Χρήστος Χολίδης)"
+    },
+    {
+      "year": 2011,
+      "category": "Mad Radio 106,2 Track of the Year",
+      "winner": "\"Last Summer\" (Nicko)"
+    },
+    {
+      "year": 2011,
+      "category": "Καλύτερος Στίχος-Ατάκα",
+      "winner": "\"Κομμένα πια τα Δανεικά (Même Pas Fatigué)\" (Αντώνης Ρέμος)"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερο Video Clip Greek Pop Super Heroes",
+      "winner": "\"Σπάσε Το Χρόνο\" (Σάκης Ρουβάς)"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερο Video Clip Dance International Zone",
+      "winner": "\"Stereo Love\" (Edward Maya & Vika Jigulina)"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερο Video Clip Σαρκαστικό",
+      "winner": "\"Ο Σταρ Των Σταρ\" (Ανδρέας Ευαγγελόπουλος)"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερο Video Clip Rock On Mixer",
+      "winner": "\"Πριν Μας Δει Κανείς\" (Μύρωνας Στρατής)"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερο Video Clip A-Katallilo Urban",
+      "winner": "\"Τους Πονάει\" (Vegas)"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερο Video Clip Alternative Local",
+      "winner": "\"Μαγικό Χαλί\" (Locomondo)"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερος Άνδρας Καλλιτέχνης",
+      "winner": "Μιχάλης Χατζηγιάννης"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερη Γυναίκα Καλλιτέχνις",
+      "winner": "Δέσποινα Βανδή"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος Καλλιτέχνης",
+      "winner": "Melisses"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "\"Θάρρος Ή Αλήθεια\" (Τάμτα & Σάκης Ρουβάς)"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερο Συγκρότημα",
+      "winner": "Onirama"
+    },
+    {
+      "year": 2010,
+      "category": "Καλλιτέχνης της Χρονιάς",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2010,
+      "category": "Video Clip της Χρονιάς",
+      "winner": "\"Θα 'Μαι Αλλιώς\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερη σκηνοθεσία Video Clip",
+      "winner": "\"Κρυφά\" (Melisses / Κωνσταντίνος Ρήγος)"
+    },
+    {
+      "year": 2010,
+      "category": "Sexy Video Clip της Χρονιάς",
+      "winner": "\"Αν Ήσουν Αγάπη\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2010,
+      "category": "Fashion Icon σε Videoclip",
+      "winner": "\"Σπάσε Το Χρόνο\" (Σάκης Ρουβάς)"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερο Video Clip Like στα Λαϊκά",
+      "winner": "\"Μια Κόκκινη Γραμμή\" (Νατάσα Θεοδωρίδου)"
+    },
+    {
+      "year": 2010,
+      "category": "Mad Radio 106,2 Track of the Year",
+      "winner": "\"Εξαιρέσεις\" (Γιώργος Ρους)"
+    },
+    {
+      "year": 2010,
+      "category": "Καλύτερος Στίχος-Ατάκα",
+      "winner": "\"Σφύριξα... Κι Έληξες\" (Πάνος Κιάμος)"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερο Video Clip Like στα Λαϊκά",
+      "winner": "\"Όλα Για Σένα\" (Νίκος Οικονομόπουλος)"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερο Video Clip Greek Pop Super Heroes",
+      "winner": "\"Πυροτεχνήματα\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερο Video Clip Dance International Zone",
+      "winner": "\"Pjanoo\" (Eric Prydz)"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερο Video Clip Rock On Mixer",
+      "winner": "\"Πάνω Απ' Όλα\" (Μύρωνας Στρατής)"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερο Video Clip A-Katallilo Urban",
+      "winner": "\"Πριν Σε Γνωρίσω\" (Stavento & Shaya)"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερο Video Clip Alternative Local",
+      "winner": "\"Shine\" (Cyanna)"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερος Άνδρας Καλλιτέχνης",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερη Γυναίκα Καλλιτέχνις",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος Καλλιτέχνης",
+      "winner": "Δήμος Αναστασιάδης"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "\"Κάνεις Λάθος\" (Μάρω Λύτρα & TNS)"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερο Συγκρότημα",
+      "winner": "Onirama"
+    },
+    {
+      "year": 2009,
+      "category": "Καλλιτέχνης της Χρονιάς",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2009,
+      "category": "Video Clip της Χρονιάς",
+      "winner": "\"Πυροτεχνήματα\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερη σκηνοθεσία Video Clip",
+      "winner": "\"Ανάποδα\" (Μιχάλης Χατζηγιάννης / White Room)"
+    },
+    {
+      "year": 2009,
+      "category": "Sexy Video Clip της Χρονιάς",
+      "winner": "\"Τώρα\" (LAVA & Κατερίνα Στικούδη)"
+    },
+    {
+      "year": 2009,
+      "category": "Fashion Icon της Χρονιάς",
+      "winner": "\"Στην Πυρά\" (Άννα Βίσση)"
+    },
+    {
+      "year": 2009,
+      "category": "Καλύτερος Στίχος-Ατάκα",
+      "winner": "\"Μπορείς απόψε να βγεις μ' όλες τις τσ...λες της γης\" (Στην Πυρά) (Άννα Βίσση)"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερο Video Clip Like στα Λαϊκά",
+      "winner": "\"Μόνο Για Σένα\" (Νίκος Βέρτης)"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερο Video Clip Greek Pop Super Heroes",
+      "winner": "\"Το Φιλί Της Ζωής\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερο Video Clip Dance International Zone",
+      "winner": "\"Love Is Gone\" (David Guetta & Chris Willis)"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερο Video Clip Σαρκαστικό",
+      "winner": "\"Συγγνώμη\" (Μαρίνα Δαμασκήνου)"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερο Video Clip Rock On Mixer",
+      "winner": "\"Μπουρδέλο\" (Νίκος Μίχας)"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερο Video Clip A-Katallilo Urban",
+      "winner": "\"Μέσα Σου\" (Stavento)"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερο Video Clip Alternative Local",
+      "winner": "\"Γαμήλιο Πάρτι\" (Locomondo)"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερος Άνδρας Καλλιτέχνης",
+      "winner": "Σάκης Ρουβάς"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερη Γυναίκα Καλλιτέχνις",
+      "winner": "Δέσποινα Βανδή"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερος Πρωτοεμφανιζόμενος Καλλιτέχνης",
+      "winner": "Νίκος Οικονομόπουλος"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερο Συγκρότημα",
+      "winner": "Onirama"
+    },
+    {
+      "year": 2008,
+      "category": "Καλλιτέχνης της Χρονιάς",
+      "winner": "Έλενα Παπαρίζου"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερο Ντουέτο/Συνεργασία",
+      "winner": "\"Ο Παράδεισος Δεν Φτιάχτηκε Για Εμάς\" (Μιχάλης Χατζηγιάννης & Δέσποινα Ολυμπίου)"
+    },
+    {
+      "year": 2008,
+      "category": "Video Clip της Χρονιάς",
+      "winner": "\"Ψηλά Το Κεφάλι\" (Goin' Through, TNS & Dope MC)"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερη σκηνοθεσία Video Clip",
+      "winner": "\"Αν Θα Μπορούσα Τον Κόσμο Να Άλλαζα\" (Βαγγέλης Καλαϊτζής)"
+    },
+    {
+      "year": 2008,
+      "category": "Sexy Video Clip της Χρονιάς",
+      "winner": "\"Μπουρδέλο\" (Νίκος Μίχας)"
+    },
+    {
+      "year": 2008,
+      "category": "Fashion Icon της Χρονιάς",
+      "winner": "\"Τρέξε\" (Πέγκυ Ζήνα)"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερος Στίχος-Ατάκα",
+      "winner": "\"Στην Υγειά Της Αχάριστης\" (Αλέκος Ζαζόπουλος)"
+    },
+    {
+      "year": 2008,
+      "category": "Καλύτερο Βουλγαρικό Video Clip (Από το MAD Βουλγαρίας)",
+      "winner": "\"To F**k\" (Planet Magic Live & Vassy)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip Σύγχρονο Λαϊκό",
+      "winner": "\"Ένα\" (Πέγκυ Ζήνα)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip Pop",
+      "winner": "\"Όλα Ή Τίποτα\" (Μιχάλης Χατζηγιάννης)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip Εναλλακτική Σκηνή",
+      "winner": "\"Angel B\" (Film)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip Σαρκαστικό",
+      "winner": "\"Θα Κάνω Φασαρία\" (Κωλόμαγκας)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip Rock",
+      "winner": "\"Επικίνδυνα Σε Θέλω\" (C：Real)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip Hip Hop",
+      "winner": "\"Σχολείο 2006 (Family 101 School)\" (Goin' Through, Πασχάλης, TNS, Ταραξίας, Θηρίο)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip Dance International",
+      "winner": "\"Tell Me Why\" (Supermode)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip από Άνδρα Καλλιτέχνη",
+      "winner": "\"Όλα Ή Τίποτα\" (Μιχάλης Χατζηγιάννης)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip από Γυναίκα Καλλιτέχνιδα",
+      "winner": "\"Gigolo\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip από Συγκρότημα",
+      "winner": "\"Επικίνδυνα Σε Θέλω\" (C：Real)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip από Ντουέτο",
+      "winner": "\"Αμανέ\" (Δέσποινα Βανδή & Γιώργος Μαζωνάκης)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip από Πρωτοεμφανιζόμενο",
+      "winner": "\"Ναι\" (Κώστας Μαρτάκης)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Video Clip της Χρονιάς",
+      "winner": "\"Όλα Ή Τίποτα\" (Μιχάλης Χατζηγιάννης)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερη Σκηνοθεσία σε Video Clip",
+      "winner": "\"Κάλαντα\" (Δέσποινα Βανδή / Κώστας Καπετανίδης)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλλιτέχνης της Χρονιάς με τις Περισσότερες Μεταδόσεις Video Clip",
+      "winner": "Μιχάλης Χατζηγιάννης"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερος Στίχος που Έγινε Ατάκα",
+      "winner": "\"Κύριε Υπουργέ γ...ώ τα υπουργεία σας\" (Καλημέρα Ελλάδα) (Goin' Through)"
+    },
+    {
+      "year": 2007,
+      "category": "Πιο Καλοντυμένος Καλλιτέχνης σε Video Clip",
+      "winner": "\"Αν Είχες Έρθει Πιο Νωρίς\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2007,
+      "category": "Πιο Sexy Εμφάνιση σε Video Clip",
+      "winner": "\"Η Μηχανή Του Χρόνου\" (Μάρω Λύτρα)"
+    },
+    {
+      "year": 2007,
+      "category": "Καλύτερο Βουλγαρικό Video Clip (Από το MAD Βουλγαρίας)",
+      "winner": "\"Water\" (Elitsa Todorova & Stoyan Yankulov)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip Σύγχρονο Λαϊκό",
+      "winner": "\"Στην Αυλή Του Παραδείσου\" (Δέσποινα Βανδή)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip Pop",
+      "winner": "\"Το Φως στην Ψυχή (The Light in our Soul)\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip Εναλλακτική Σκηνή",
+      "winner": "\"Σιγά Μην Κλάψω\" (Γιάννης Αγγελάκας)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip Σαρκαστικό",
+      "winner": "\"Κουράδες Με Κιμά\" (Τάκης Μογγόλης)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip Rock",
+      "winner": "\"Η Πίπα Της Ειρήνης\" (Μιχάλης Εμιρλής)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip Hip Hop",
+      "winner": "\"Έρωτα Ή Πόλεμο\" (Άννα Βίσση, Goin' Through)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip Dance International",
+      "winner": "\"Kylie\" (Akcent)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip από Άνδρα Καλλιτέχνη",
+      "winner": "\"Να Μ' Αγαπάς\" (Σάκης Ρουβάς)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip από Γυναίκα Καλλιτέχνιδα",
+      "winner": "\"My Number One\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip της Χρονιάς",
+      "winner": "\"Πάνω Στην Τρέλα Μου\" (Βανέσα Αδαμοπούλου, Ι7)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip από Ντουέτο",
+      "winner": "\"Πάνω Στην Τρέλα Μου\" (Βανέσα Αδαμοπούλου, Ι7)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερο Video Clip από Πρωτοεμφανιζόμενο",
+      "winner": "\"Φταις\" (Τάμτα)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερη Σκηνοθεσία σε Video Clip",
+      "winner": "\"Στην Αυλή Του Παραδείσου\" (Δέσποινα Βανδή)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλλιτέχνης της Χρονιάς με τις Περισσότερες Μεταδόσεις Video Clip",
+      "winner": "\"Mambo\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2006,
+      "category": "Καλύτερος Στίχος που Έγινε Ατάκα",
+      "winner": "\"Τι Της Έχεις Βρει\" (Έλλη Κοκκίνου)"
+    },
+    {
+      "year": 2006,
+      "category": "Πιο Καλοντυμένος Καλλιτέχνης σε Video Clip",
+      "winner": "\"Μίλα Της\" (Σάκης Ρουβάς)"
+    },
+    {
+      "year": 2006,
+      "category": "Πιο Sexy Εμφάνιση σε Video Clip",
+      "winner": "\"Έρωτα Μου\" (Νίνο)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip Σύγχρονο Λαϊκό",
+      "winner": "\"Happy End\" (Δέσποινα Βανδή)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip Pop",
+      "winner": "\"Φοβάμαι\" (Νίνο)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip Εναλλακτική Σκηνή",
+      "winner": "\"Dancing Queen\" (Raining Pleasure)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip Σαρκαστικό",
+      "winner": "\"Αφήστε Με Ήσυχο\" (Τρελός Μαλλάκας)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip Rock",
+      "winner": "\"Λίγη Ζωή Ακόμη\" (Domenica)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip Hip Hop",
+      "winner": "\"Γυναίκες\" (Goin' Through, TNS & Αλέξης Δ.)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip Dance International",
+      "winner": "\"The Weekend\" (Michael Gray)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip από Άνδρα Καλλιτέχνη",
+      "winner": "\"Χαμογέλασε\" (Αντώνης Ρέμος)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip από Γυναίκα Καλλιτέχνιδα",
+      "winner": "\"Κάτσε Καλά\" (Έλενα Παπαρίζου)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip από Συγκρότημα",
+      "winner": "\"Γυναίκες\" (Goin' Through, TNS & Αλέξης Δ.)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip από Ντουέτο",
+      "winner": "\"Bye Bye\" (Έλλη Κοκκίνου & Γιώργος Τσαλίκης)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip από Πρωτοεμφανιζόμενο",
+      "winner": "\"Σε Πήρα Σοβαρά\" (Σαρμπέλ)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερο Video Clip της Χρονιάς",
+      "winner": "\"Για Σένα\" (Μιχάλης Χατζηγιάννης)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερη Σκηνοθεσία σε video clip",
+      "winner": "\"Τρελή Καρδιά\" (Έλενα Παπαρίζου & Γιώργος Γκάβαλος)"
+    },
+    {
+      "year": 2005,
+      "category": "Καλλιτέχνης της Χρονιάς με τις Περισσότερες Μεταδόσεις Video Clip",
+      "winner": "Δέσποινα Βανδή"
+    },
+    {
+      "year": 2005,
+      "category": "Καλύτερος Στίχος που Έγινε Ατάκα",
+      "winner": "\"Σε 'χω Κάνει Θεό\" (Γιώργος Μαζωνάκης)"
+    },
+    {
+      "year": 2005,
+      "category": "Πιο Καλοντυμένος Καλλιτέχνης σε Video Clip",
+      "winner": "\"Come Along Now\" (Δέσποινα Βανδή)"
+    },
+    {
+      "year": 2005,
+      "category": "Πιο Sexy Εμφάνιση σε Video Clip",
+      "winner": "\"Μην Ψάχνεις Την Αγάπη\" (Άννα Βίσση)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip Σύγχρονο Λαϊκό",
+      "winner": "\"Τρένο\" (Άννα Βίσση)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip Pop",
+      "winner": "\"Μόνος Μου\" (Μιχάλης Χατζηγιάννης)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip Εναλλακτική Σκηνή",
+      "winner": "\"Η Σειρά Σου\" (Mikro)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip Σαρκαστικό",
+      "winner": "\"Σύμπαν Τρελό\" (4 Billy)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip Rock",
+      "winner": "\"Μια Φορά\" (Δημήτρης Κοργιαλάς & Κατερίνα Μουτσάτσου)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip Hip Hop",
+      "winner": "\"Πόσο Μ***ς Είσαι\" (Goin' Through & Ισορροπιστής)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip Dance International",
+      "winner": "\"But I Feel Good\" (Groove Armada)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip από Άνδρα Καλλιτέχνη",
+      "winner": "\"Μια Αναπνοή\" (Αντώνης Ρέμος)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip από Γυναίκα Καλλιτέχνιδα",
+      "winner": "\"Τρένο\" (Άννα Βίσση)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip από Συγκρότημα",
+      "winner": "\"Ξέρω Τι Ζητάω\" (Hi-5)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip από Ντουέτο",
+      "winner": "\"Μια Φορά\" (Δημήτρης Κοργιαλάς & Κατερίνα Μουτσάτσου)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip από Πρωτοεμφανιζόμενο",
+      "winner": "\"Ας Τελειώσουμε\" (Νίνο)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερο Video Clip της Χρονιάς",
+      "winner": "\"Μόνος Μου\" (Μιχάλης Χατζηγιάννης)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερη Σκηνοθεσία σε video clip",
+      "winner": "\"Πες Της\" (Σάκης Ρουβάς - Xavier Gens / Bullring)"
+    },
+    {
+      "year": 2004,
+      "category": "Καλλιτέχνης της Χρονιάς με τις Περισσότερες Μεταδόσεις Video Clip",
+      "winner": "Άννα Βίσση"
+    },
+    {
+      "year": 2004,
+      "category": "Καλύτερος Στίχος που Έγινε Ατάκα",
+      "winner": "\"Χαλαρά\" (Χρήστος Πάζης)"
+    },
+    {
+      "year": 2004,
+      "category": "Πιο Καλοντυμένος Καλλιτέχνης σε Video Clip",
+      "winner": "\"Τρένο\" (Άννα Βίσση)"
+    },
+    {
+      "year": 2004,
+      "category": "Πιο Sexy Εμφάνιση σε Video Clip",
+      "winner": "\"Πες Της\" (Σάκης Ρουβάς)"
+    }
+  ],
+  "meta": {
+    "title": "Mad Video Music Awards — νικητές ανά έτος και κατηγορία (2004–2026) - Free Download",
+    "description": "Οι νικητές των ελληνικών μουσικών βραβείων Mad Video Music Awards ανά έτος απονομής και κατηγορία, από το 2004 έως το 2026. Contains 405 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mad Video Music Awards — νικητές ανά έτος και κατηγορία (2004–2026) | ListBase",
+    "seo_description": "Download Mad Video Music Awards — νικητές ανά έτος και κατηγορία (2004–2026) — 405 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 405 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Mad_Video_Music_Awards"
+    ]
+  }
+}

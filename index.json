@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-11T02:18:04.421Z",
-  "total_datasets": 578,
-  "total_records": 207387,
+  "generated": "2026-12-14T02:22:52.861Z",
+  "total_datasets": 579,
+  "total_records": 207792,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -7018,6 +7018,30 @@
         "xlsx": {
           "name": "el-kypros-sti-eurovision_EL.xlsx",
           "size": 9733
+        }
+      }
+    },
+    {
+      "id": "el-mad-video-music-awards-nikites",
+      "name": "Mad Video Music Awards — νικητές ανά έτος και κατηγορία (2004–2026)",
+      "category": "music",
+      "record_count": 405,
+      "columns": [
+        "year",
+        "category",
+        "winner"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Mad_Video_Music_Awards",
+      "updated": "2026-12",
+      "size": 66078,
+      "files": {
+        "csv": {
+          "name": "el-mad-video-music-awards-nikites_EL.csv",
+          "size": 39456
+        },
+        "xlsx": {
+          "name": "el-mad-video-music-awards-nikites_EL.xlsx",
+          "size": 20114
         }
       }
     },
