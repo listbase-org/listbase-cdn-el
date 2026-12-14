@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-14T02:23:01.338Z",
-  "total_datasets": 580,
-  "total_records": 207818,
+  "generated": "2026-12-14T02:45:51.768Z",
+  "total_datasets": 581,
+  "total_records": 207838,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -6522,6 +6522,33 @@
         "xlsx": {
           "name": "el-glosses-kyprou-apografi-2011_EL.xlsx",
           "size": 6989
+        }
+      }
+    },
+    {
+      "id": "el-gnosi-xenon-glosson-enilikon",
+      "name": "Γνώση ξένων γλωσσών από ενήλικες στην Ελλάδα ανά ηλικία (2007–2022)",
+      "category": "language",
+      "record_count": 20,
+      "columns": [
+        "etos",
+        "ilikia",
+        "kamia_xeni_glossa_pct",
+        "mia_xeni_glossa_pct",
+        "dyo_xenes_glosses_pct",
+        "treis_i_perissoteres_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_aes_l22/default/table",
+      "updated": "2026-12",
+      "size": 6947,
+      "files": {
+        "csv": {
+          "name": "el-gnosi-xenon-glosson-enilikon_EL.csv",
+          "size": 963
+        },
+        "xlsx": {
+          "name": "el-gnosi-xenon-glosson-enilikon_EL.xlsx",
+          "size": 7435
         }
       }
     },

@@ -1,0 +1,216 @@
+{
+  "id": "el-gnosi-xenon-glosson-enilikon",
+  "name": "Γνώση ξένων γλωσσών από ενήλικες στην Ελλάδα ανά ηλικία (2007–2022)",
+  "title": "Γνώση ξένων γλωσσών από ενήλικες στην Ελλάδα ανά ηλικία (2007–2022)",
+  "description": "Ποσοστό (%) των ενηλίκων στην Ελλάδα που δηλώνουν ότι γνωρίζουν καμία, μία, δύο ή τρεις και περισσότερες ξένες γλώσσες, ανά ομάδα ηλικίας, στις έρευνες εκπαίδευσης ενηλίκων 2007, 2011, 2016 και 2022. Πηγή: Eurostat (edat_aes_l22).",
+  "category": "language",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_aes_l22/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/edat_aes_l22/default/table",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "ilikia",
+      "label": "Ilikia",
+      "type": "string"
+    },
+    {
+      "key": "kamia_xeni_glossa_pct",
+      "label": "Kamia Xeni Glossa Pct",
+      "type": "number"
+    },
+    {
+      "key": "mia_xeni_glossa_pct",
+      "label": "Mia Xeni Glossa Pct",
+      "type": "number"
+    },
+    {
+      "key": "dyo_xenes_glosses_pct",
+      "label": "Dyo Xenes Glosses Pct",
+      "type": "number"
+    },
+    {
+      "key": "treis_i_perissoteres_pct",
+      "label": "Treis I Perissoteres Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "etos": 2007,
+      "ilikia": "25–34",
+      "kamia_xeni_glossa_pct": 24.5,
+      "mia_xeni_glossa_pct": 58.3,
+      "dyo_xenes_glosses_pct": 14.6,
+      "treis_i_perissoteres_pct": 2.6
+    },
+    {
+      "etos": 2007,
+      "ilikia": "35–44",
+      "kamia_xeni_glossa_pct": 35,
+      "mia_xeni_glossa_pct": 52.8,
+      "dyo_xenes_glosses_pct": 10.5,
+      "treis_i_perissoteres_pct": 1.7
+    },
+    {
+      "etos": 2007,
+      "ilikia": "45–54",
+      "kamia_xeni_glossa_pct": 52.4,
+      "mia_xeni_glossa_pct": 37.9,
+      "dyo_xenes_glosses_pct": 8.2,
+      "treis_i_perissoteres_pct": ""
+    },
+    {
+      "etos": 2007,
+      "ilikia": "55–64",
+      "kamia_xeni_glossa_pct": 67.8,
+      "mia_xeni_glossa_pct": 25.3,
+      "dyo_xenes_glosses_pct": 4.9,
+      "treis_i_perissoteres_pct": ""
+    },
+    {
+      "etos": 2007,
+      "ilikia": "25–64",
+      "kamia_xeni_glossa_pct": 43.4,
+      "mia_xeni_glossa_pct": 44.8,
+      "dyo_xenes_glosses_pct": 9.9,
+      "treis_i_perissoteres_pct": 2
+    },
+    {
+      "etos": 2011,
+      "ilikia": "25–34",
+      "kamia_xeni_glossa_pct": 20.9,
+      "mia_xeni_glossa_pct": 59.3,
+      "dyo_xenes_glosses_pct": 15.2,
+      "treis_i_perissoteres_pct": 4.5
+    },
+    {
+      "etos": 2011,
+      "ilikia": "35–44",
+      "kamia_xeni_glossa_pct": 32.1,
+      "mia_xeni_glossa_pct": 49.3,
+      "dyo_xenes_glosses_pct": 15.3,
+      "treis_i_perissoteres_pct": 3.3
+    },
+    {
+      "etos": 2011,
+      "ilikia": "45–54",
+      "kamia_xeni_glossa_pct": 49.2,
+      "mia_xeni_glossa_pct": 38.6,
+      "dyo_xenes_glosses_pct": 10.3,
+      "treis_i_perissoteres_pct": 1.9
+    },
+    {
+      "etos": 2011,
+      "ilikia": "55–64",
+      "kamia_xeni_glossa_pct": 69.2,
+      "mia_xeni_glossa_pct": 21.9,
+      "dyo_xenes_glosses_pct": 6.8,
+      "treis_i_perissoteres_pct": ""
+    },
+    {
+      "etos": 2011,
+      "ilikia": "25–64",
+      "kamia_xeni_glossa_pct": 41.9,
+      "mia_xeni_glossa_pct": 43,
+      "dyo_xenes_glosses_pct": 12.2,
+      "treis_i_perissoteres_pct": 3
+    },
+    {
+      "etos": 2016,
+      "ilikia": "25–34",
+      "kamia_xeni_glossa_pct": 13.4,
+      "mia_xeni_glossa_pct": 58.6,
+      "dyo_xenes_glosses_pct": 24.9,
+      "treis_i_perissoteres_pct": 3.1
+    },
+    {
+      "etos": 2016,
+      "ilikia": "35–44",
+      "kamia_xeni_glossa_pct": 22.4,
+      "mia_xeni_glossa_pct": 55.7,
+      "dyo_xenes_glosses_pct": 17.9,
+      "treis_i_perissoteres_pct": 3.9
+    },
+    {
+      "etos": 2016,
+      "ilikia": "45–54",
+      "kamia_xeni_glossa_pct": 39,
+      "mia_xeni_glossa_pct": 47.7,
+      "dyo_xenes_glosses_pct": 11.5,
+      "treis_i_perissoteres_pct": 1.9
+    },
+    {
+      "etos": 2016,
+      "ilikia": "55–64",
+      "kamia_xeni_glossa_pct": 59.5,
+      "mia_xeni_glossa_pct": 31.1,
+      "dyo_xenes_glosses_pct": 7.6,
+      "treis_i_perissoteres_pct": 1.7
+    },
+    {
+      "etos": 2016,
+      "ilikia": "25–64",
+      "kamia_xeni_glossa_pct": 33.5,
+      "mia_xeni_glossa_pct": 48.5,
+      "dyo_xenes_glosses_pct": 15.3,
+      "treis_i_perissoteres_pct": 2.7
+    },
+    {
+      "etos": 2022,
+      "ilikia": "25–34",
+      "kamia_xeni_glossa_pct": 12.4,
+      "mia_xeni_glossa_pct": 64,
+      "dyo_xenes_glosses_pct": 20.4,
+      "treis_i_perissoteres_pct": ""
+    },
+    {
+      "etos": 2022,
+      "ilikia": "35–44",
+      "kamia_xeni_glossa_pct": 20.8,
+      "mia_xeni_glossa_pct": 61.2,
+      "dyo_xenes_glosses_pct": 13.6,
+      "treis_i_perissoteres_pct": 4.5
+    },
+    {
+      "etos": 2022,
+      "ilikia": "45–54",
+      "kamia_xeni_glossa_pct": 30.6,
+      "mia_xeni_glossa_pct": 56.4,
+      "dyo_xenes_glosses_pct": 10.7,
+      "treis_i_perissoteres_pct": 2.3
+    },
+    {
+      "etos": 2022,
+      "ilikia": "55–64",
+      "kamia_xeni_glossa_pct": 48.1,
+      "mia_xeni_glossa_pct": 40.1,
+      "dyo_xenes_glosses_pct": 9.3,
+      "treis_i_perissoteres_pct": 2.5
+    },
+    {
+      "etos": 2022,
+      "ilikia": "25–64",
+      "kamia_xeni_glossa_pct": 28.8,
+      "mia_xeni_glossa_pct": 55,
+      "dyo_xenes_glosses_pct": 13.1,
+      "treis_i_perissoteres_pct": 3.1
+    }
+  ],
+  "meta": {
+    "title": "Γνώση ξένων γλωσσών από ενήλικες στην Ελλάδα ανά ηλικία (2007–2022) - Free Download",
+    "description": "Ποσοστό (%) των ενηλίκων στην Ελλάδα που δηλώνουν ότι γνωρίζουν καμία, μία, δύο ή τρεις και περισσότερες ξένες γλώσσες, ανά ομάδα ηλικίας, στις έρευνες εκπαίδευσης ενηλίκων 2007, 2011, 2016 και 2022. Πηγή: Eurostat (edat_aes_l22). Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Γνώση ξένων γλωσσών από ενήλικες στην Ελλάδα ανά ηλικία (2007–2022) | ListBase",
+    "seo_description": "Download Γνώση ξένων γλωσσών από ενήλικες στην Ελλάδα ανά ηλικία (2007–2022) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/edat_aes_l22/default/table"
+    ]
+  }
+}
