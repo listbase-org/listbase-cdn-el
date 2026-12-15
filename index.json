@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-14T02:45:51.768Z",
-  "total_datasets": 581,
-  "total_records": 207838,
+  "generated": "2026-12-15T02:14:30.818Z",
+  "total_datasets": 582,
+  "total_records": 207854,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -14094,6 +14094,34 @@
         "xlsx": {
           "name": "el-iliakes-ekleipseis-ellada_EL.xlsx",
           "size": 7271
+        }
+      }
+    },
+    {
+      "id": "el-makrytera-spilaia-elladas",
+      "name": "Τα μακρύτερα σπήλαια της Ελλάδας",
+      "category": "science",
+      "record_count": 16,
+      "columns": [
+        "rank",
+        "name",
+        "length_m",
+        "depth_m",
+        "altitude_m",
+        "prefecture",
+        "mountain"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_μακρύτερων_σπηλαίων_στην_Ελλάδα",
+      "updated": "2026-12",
+      "size": 5760,
+      "files": {
+        "csv": {
+          "name": "el-makrytera-spilaia-elladas_EL.csv",
+          "size": 1438
+        },
+        "xlsx": {
+          "name": "el-makrytera-spilaia-elladas_EL.xlsx",
+          "size": 7821
         }
       }
     },

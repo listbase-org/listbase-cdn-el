@@ -1,0 +1,205 @@
+{
+  "id": "el-makrytera-spilaia-elladas",
+  "name": "Τα μακρύτερα σπήλαια της Ελλάδας",
+  "title": "Τα μακρύτερα σπήλαια της Ελλάδας",
+  "description": "Κατάταξη των μακρύτερων σπηλαίων της Ελλάδας με μήκος, βάθος και υψόμετρο εισόδου σε μέτρα, νομό και όρος.",
+  "category": "science",
+  "source": "https://el.wikipedia.org/wiki/Κατάλογος_μακρύτερων_σπηλαίων_στην_Ελλάδα",
+  "source_url": "https://el.wikipedia.org/wiki/Κατάλογος_μακρύτερων_σπηλαίων_στην_Ελλάδα",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "length_m",
+      "label": "Length M",
+      "type": "number"
+    },
+    {
+      "key": "depth_m",
+      "label": "Depth M",
+      "type": "number"
+    },
+    {
+      "key": "altitude_m",
+      "label": "Altitude M",
+      "type": "number"
+    },
+    {
+      "key": "prefecture",
+      "label": "Prefecture",
+      "type": "string"
+    },
+    {
+      "key": "mountain",
+      "label": "Mountain",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "name": "Σπήλαιο Γλυφάδα Διρού",
+      "length_m": 14700,
+      "depth_m": 60,
+      "altitude_m": 100,
+      "prefecture": "Λακωνίας",
+      "mountain": ""
+    },
+    {
+      "rank": 2,
+      "name": "Αγγίτη (Μααράς)",
+      "length_m": 11300,
+      "depth_m": 71,
+      "altitude_m": "",
+      "prefecture": "Δράμας",
+      "mountain": "Φαλακρό"
+    },
+    {
+      "rank": 3,
+      "name": "Στέρνες",
+      "length_m": 10741,
+      "depth_m": 729,
+      "altitude_m": 2085,
+      "prefecture": "Χανίων",
+      "mountain": "Λευκά όρη"
+    },
+    {
+      "rank": 4,
+      "name": "Άνω Περιστεράς",
+      "length_m": 8250,
+      "depth_m": 350,
+      "altitude_m": 617,
+      "prefecture": "Λασιθίου",
+      "mountain": ""
+    },
+    {
+      "rank": 5,
+      "name": "Ταφκούρα",
+      "length_m": 6570,
+      "depth_m": 860,
+      "altitude_m": 1485,
+      "prefecture": "Ρεθύμνου",
+      "mountain": "Ίδη"
+    },
+    {
+      "rank": 6,
+      "name": "Λιοντάρι",
+      "length_m": 4003,
+      "depth_m": 1110,
+      "altitude_m": 1650,
+      "prefecture": "Χανίων",
+      "mountain": "Λευκά Όρη"
+    },
+    {
+      "rank": 7,
+      "name": "Του Τζανή ο Σπήλιος ή Καταβόθρα ή Χωνος",
+      "length_m": 2500,
+      "depth_m": 280,
+      "altitude_m": 1047,
+      "prefecture": "Χανίων",
+      "mountain": "Ομαλός"
+    },
+    {
+      "rank": 8,
+      "name": "Μηλέα",
+      "length_m": 2500,
+      "depth_m": 270,
+      "altitude_m": 740,
+      "prefecture": "Ευβοίας",
+      "mountain": "Κοτυλαία"
+    },
+    {
+      "rank": 9,
+      "name": "Γουργούθακας",
+      "length_m": 2464,
+      "depth_m": 1129,
+      "altitude_m": 1550,
+      "prefecture": "Χανίων",
+      "mountain": "Λευκά Όρη"
+    },
+    {
+      "rank": 10,
+      "name": "Σπήλαιο Πετραλώνων",
+      "length_m": 2000,
+      "depth_m": "",
+      "altitude_m": "",
+      "prefecture": "Ευβοίας",
+      "mountain": "Πετράλωνα"
+    },
+    {
+      "rank": 11,
+      "name": "Τάφκος στα Πετραδολάκια",
+      "length_m": 2000,
+      "depth_m": "",
+      "altitude_m": "",
+      "prefecture": "Ρεθύμνου",
+      "mountain": "Ίδη"
+    },
+    {
+      "rank": 12,
+      "name": "Καταβόθρα Πελετών",
+      "length_m": 1195,
+      "depth_m": 620,
+      "altitude_m": 645,
+      "prefecture": "Νομός Αρκαδίας",
+      "mountain": "Πάρνωνας"
+    },
+    {
+      "rank": 13,
+      "name": "Μπέζντενες",
+      "length_m": 1150,
+      "depth_m": 268,
+      "altitude_m": 450,
+      "prefecture": "Ιωαννίνων",
+      "mountain": ""
+    },
+    {
+      "rank": 14,
+      "name": "Χώνος Σάρχου",
+      "length_m": 1134,
+      "depth_m": 228,
+      "altitude_m": 276,
+      "prefecture": "Ηρακλείου",
+      "mountain": "Ίδη"
+    },
+    {
+      "rank": 15,
+      "name": "Σπήλαιο Περάματος",
+      "length_m": 1100,
+      "depth_m": "",
+      "altitude_m": "",
+      "prefecture": "Ευβοίας",
+      "mountain": "Πέραμα"
+    },
+    {
+      "rank": 16,
+      "name": "Διπλοτάφκι",
+      "length_m": 1033,
+      "depth_m": 400,
+      "altitude_m": "",
+      "prefecture": "Ρεθύμνου",
+      "mountain": "Ίδη"
+    }
+  ],
+  "meta": {
+    "title": "Τα μακρύτερα σπήλαια της Ελλάδας - Free Download",
+    "description": "Κατάταξη των μακρύτερων σπηλαίων της Ελλάδας με μήκος, βάθος και υψόμετρο εισόδου σε μέτρα, νομό και όρος. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Τα μακρύτερα σπήλαια της Ελλάδας | ListBase",
+    "seo_description": "Download Τα μακρύτερα σπήλαια της Ελλάδας — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κατάλογος_μακρύτερων_σπηλαίων_στην_Ελλάδα"
+    ]
+  }
+}
