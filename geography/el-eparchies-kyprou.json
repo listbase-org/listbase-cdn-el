@@ -1,0 +1,126 @@
+{
+  "id": "el-eparchies-kyprou",
+  "name": "Επαρχίες της Κύπρου — πληθυσμός, έκταση, δήμοι και κοινότητες",
+  "title": "Επαρχίες της Κύπρου — πληθυσμός, έκταση, δήμοι και κοινότητες",
+  "description": "Οι έξι επαρχίες της Κύπρου με πρωτεύουσα, αριθμό δήμων και κοινοτήτων, πληθυσμό (2024), ποσοστό πληθυσμού, έκταση σε km² και προσωρινή πρωτεύουσα μετά το 1974.",
+  "category": "geography",
+  "source": "https://el.wikipedia.org/wiki/Επαρχίες_της_Κύπρου",
+  "source_url": "https://el.wikipedia.org/wiki/Επαρχίες_της_Κύπρου",
+  "updated": "2026-12",
+  "record_count": 6,
+  "columns": [
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    },
+    {
+      "key": "capital",
+      "label": "Capital",
+      "type": "string"
+    },
+    {
+      "key": "municipalities",
+      "label": "Municipalities",
+      "type": "number"
+    },
+    {
+      "key": "communities",
+      "label": "Communities",
+      "type": "number"
+    },
+    {
+      "key": "population_2024",
+      "label": "Population 2024",
+      "type": "number"
+    },
+    {
+      "key": "population_pct",
+      "label": "Population Pct",
+      "type": "number"
+    },
+    {
+      "key": "area_km2",
+      "label": "Area Km2",
+      "type": "number"
+    },
+    {
+      "key": "provisional_capital_since_1974",
+      "label": "Provisional Capital Since 1974",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "district": "Αμμοχώστου",
+      "capital": "Δήμος Αμμοχώστου",
+      "municipalities": 8,
+      "communities": 90,
+      "population_2024": 59800,
+      "population_pct": 4.72,
+      "area_km2": 1985.341,
+      "provisional_capital_since_1974": "Παραλίμνι Αμμοχώστου"
+    },
+    {
+      "district": "Κερύνειας",
+      "capital": "Δήμος Κερύνειας",
+      "municipalities": 3,
+      "communities": 44,
+      "population_2024": 102800,
+      "population_pct": 8.11,
+      "area_km2": 643.922,
+      "provisional_capital_since_1974": "Ελεύθερη Λευκωσία"
+    },
+    {
+      "district": "Λάρνακας",
+      "capital": "Δήμος Λάρνακας",
+      "municipalities": 6,
+      "communities": 53,
+      "population_2024": 182300,
+      "population_pct": 14.38,
+      "area_km2": 1120.052,
+      "provisional_capital_since_1974": "-"
+    },
+    {
+      "district": "Λεμεσού",
+      "capital": "Δήμος Λεμεσού",
+      "municipalities": 6,
+      "communities": 106,
+      "population_2024": 288600,
+      "population_pct": 22.76,
+      "area_km2": 1393.314,
+      "provisional_capital_since_1974": "-"
+    },
+    {
+      "district": "Λευκωσίας",
+      "capital": "Δήμος Λευκωσίας",
+      "municipalities": 12,
+      "communities": 162,
+      "population_2024": 531567,
+      "population_pct": 41.87,
+      "area_km2": 2710.002,
+      "provisional_capital_since_1974": "-"
+    },
+    {
+      "district": "Πάφου",
+      "capital": "Δήμος Πάφου",
+      "municipalities": 4,
+      "communities": 121,
+      "population_2024": 103400,
+      "population_pct": 8.16,
+      "area_km2": 1389.819,
+      "provisional_capital_since_1974": "-"
+    }
+  ],
+  "meta": {
+    "title": "Επαρχίες της Κύπρου — πληθυσμός, έκταση, δήμοι και κοινότητες - Free Download",
+    "description": "Οι έξι επαρχίες της Κύπρου με πρωτεύουσα, αριθμό δήμων και κοινοτήτων, πληθυσμό (2024), ποσοστό πληθυσμού, έκταση σε km² και προσωρινή πρωτεύουσα μετά το 1974. Contains 6 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Επαρχίες της Κύπρου — πληθυσμός, έκταση, δήμοι και κοινότητες | ListBase",
+    "seo_description": "Download Επαρχίες της Κύπρου — πληθυσμός, έκταση, δήμοι και κοινότητες — 6 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 6 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Επαρχίες_της_Κύπρου"
+    ]
+  }
+}

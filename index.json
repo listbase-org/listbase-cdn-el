@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-16T02:17:17.423Z",
-  "total_datasets": 583,
-  "total_records": 207862,
+  "generated": "2026-12-16T02:25:20.936Z",
+  "total_datasets": 584,
+  "total_records": 207868,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 23
+      "dataset_count": 24
     },
     {
       "id": "health",
@@ -5258,6 +5258,35 @@
         "xlsx": {
           "name": "el-chores_EL.xlsx",
           "size": 15568
+        }
+      }
+    },
+    {
+      "id": "el-eparchies-kyprou",
+      "name": "Επαρχίες της Κύπρου — πληθυσμός, έκταση, δήμοι και κοινότητες",
+      "category": "geography",
+      "record_count": 6,
+      "columns": [
+        "district",
+        "capital",
+        "municipalities",
+        "communities",
+        "population_2024",
+        "population_pct",
+        "area_km2",
+        "provisional_capital_since_1974"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Επαρχίες_της_Κύπρου",
+      "updated": "2026-12",
+      "size": 4541,
+      "files": {
+        "csv": {
+          "name": "el-eparchies-kyprou_EL.csv",
+          "size": 742
+        },
+        "xlsx": {
+          "name": "el-eparchies-kyprou_EL.xlsx",
+          "size": 7260
         }
       }
     },
