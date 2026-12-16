@@ -1,0 +1,133 @@
+{
+  "id": "el-proedroi-kypriakis-dimokratias",
+  "name": "Πρόεδροι της Κυπριακής Δημοκρατίας",
+  "title": "Πρόεδροι της Κυπριακής Δημοκρατίας",
+  "description": "Κατάλογος των Προέδρων της Κυπριακής Δημοκρατίας από το 1960, με ημερομηνίες έναρξης και λήξης θητείας, διάρκεια, πολιτικό κόμμα και εκλογές.",
+  "category": "politics",
+  "source": "https://el.wikipedia.org/wiki/Πρόεδρος_της_Κυπριακής_Δημοκρατίας",
+  "source_url": "https://el.wikipedia.org/wiki/Πρόεδρος_της_Κυπριακής_Δημοκρατίας",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "term_start",
+      "label": "Term Start",
+      "type": "string"
+    },
+    {
+      "key": "term_end",
+      "label": "Term End",
+      "type": "string"
+    },
+    {
+      "key": "duration",
+      "label": "Duration",
+      "type": "string"
+    },
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    },
+    {
+      "key": "elections",
+      "label": "Elections",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": 1,
+      "name": "Αρχιεπίσκοπος Μακάριος Γ΄ (1913–1977)",
+      "term_start": "16 Αυγούστου 1960",
+      "term_end": "3 Αυγούστου 1977",
+      "duration": "16 χρόνια, 352 μέρες",
+      "party": "Ανεξάρτητος",
+      "elections": "Εκλογές 1959 Εκλογές 1968 Εκλογές 1973"
+    },
+    {
+      "number": 2,
+      "name": "Σπύρος Κυπριανού (1932–2002)",
+      "term_start": "3 Σεπτεμβρίου 1977",
+      "term_end": "28 Φεβρουαρίου 1988",
+      "duration": "11 χρόνια",
+      "party": "Δημοκρατικό Κόμμα",
+      "elections": "Εκλογές 1978 Εκλογές 1983"
+    },
+    {
+      "number": 3,
+      "name": "Γιώργος Βασιλείου (1931–2026)",
+      "term_start": "28 Φεβρουαρίου 1988",
+      "term_end": "28 Φεβρουαρίου 1993",
+      "duration": "5 χρόνια",
+      "party": "Ανεξάρτητος (Στήριξη από ΑΚΕΛ)",
+      "elections": "Εκλογές 1988"
+    },
+    {
+      "number": 4,
+      "name": "Γλαύκος Κληρίδης (1919–2013)",
+      "term_start": "28 Φεβρουαρίου 1993",
+      "term_end": "28 Φεβρουαρίου 2003",
+      "duration": "10 χρόνια",
+      "party": "Δημοκρατικός Συναγερμός",
+      "elections": "Εκλογές 1993 Εκλογές 1998"
+    },
+    {
+      "number": 5,
+      "name": "Τάσσος Παπαδόπουλος (1934–2008)",
+      "term_start": "28 Φεβρουαρίου 2003",
+      "term_end": "28 Φεβρουαρίου 2008",
+      "duration": "5 χρόνια",
+      "party": "Δημοκρατικό Κόμμα (Στήριξη από ΑΚΕΛ)",
+      "elections": "Εκλογές 2003"
+    },
+    {
+      "number": 6,
+      "name": "Δημήτρης Χριστόφιας (1946–2019)",
+      "term_start": "28 Φεβρουαρίου 2008",
+      "term_end": "28 Φεβρουαρίου 2013",
+      "duration": "5 χρόνια",
+      "party": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "elections": "Εκλογές 2008"
+    },
+    {
+      "number": 7,
+      "name": "Νίκος Αναστασιάδης (1946–)",
+      "term_start": "28 Φεβρουαρίου 2013",
+      "term_end": "28 Φεβρουαρίου 2023",
+      "duration": "10 χρόνια",
+      "party": "Δημοκρατικός Συναγερμός",
+      "elections": "Εκλογές 2013 Εκλογές 2018"
+    },
+    {
+      "number": 8,
+      "name": "Νίκος Χριστοδουλίδης (1973–)",
+      "term_start": "28 Φεβρουαρίου 2023",
+      "term_end": "Εν ενεργεία",
+      "duration": "Εν ενεργεία",
+      "party": "Ανεξάρτητος (Στήριξη από ΔΗΚΟ, ΕΔΕΚ, ΔΗΠΑ, Αλληλεγγύη)",
+      "elections": "Εκλογές 2023"
+    }
+  ],
+  "meta": {
+    "title": "Πρόεδροι της Κυπριακής Δημοκρατίας - Free Download",
+    "description": "Κατάλογος των Προέδρων της Κυπριακής Δημοκρατίας από το 1960, με ημερομηνίες έναρξης και λήξης θητείας, διάρκεια, πολιτικό κόμμα και εκλογές. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Πρόεδροι της Κυπριακής Δημοκρατίας | ListBase",
+    "seo_description": "Download Πρόεδροι της Κυπριακής Δημοκρατίας — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Πρόεδρος_της_Κυπριακής_Δημοκρατίας"
+    ]
+  }
+}

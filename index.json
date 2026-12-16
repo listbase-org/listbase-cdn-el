@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-15T02:14:30.818Z",
-  "total_datasets": 582,
-  "total_records": 207854,
+  "generated": "2026-12-16T02:17:17.423Z",
+  "total_datasets": 583,
+  "total_records": 207862,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -7353,6 +7353,34 @@
         "xlsx": {
           "name": "el-politika-kommata_EL.xlsx",
           "size": 17835
+        }
+      }
+    },
+    {
+      "id": "el-proedroi-kypriakis-dimokratias",
+      "name": "Πρόεδροι της Κυπριακής Δημοκρατίας",
+      "category": "politics",
+      "record_count": 8,
+      "columns": [
+        "number",
+        "name",
+        "term_start",
+        "term_end",
+        "duration",
+        "party",
+        "elections"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Πρόεδρος_της_Κυπριακής_Δημοκρατίας",
+      "updated": "2026-12",
+      "size": 5323,
+      "files": {
+        "csv": {
+          "name": "el-proedroi-kypriakis-dimokratias_EL.csv",
+          "size": 1922
+        },
+        "xlsx": {
+          "name": "el-proedroi-kypriakis-dimokratias_EL.xlsx",
+          "size": 7615
         }
       }
     },
