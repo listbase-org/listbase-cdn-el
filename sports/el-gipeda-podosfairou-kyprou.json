@@ -1,0 +1,160 @@
+{
+  "id": "el-gipeda-podosfairou-kyprou",
+  "name": "Γήπεδα ποδοσφαίρου της Κύπρου",
+  "title": "Γήπεδα ποδοσφαίρου της Κύπρου",
+  "description": "Κατάλογος των μεγαλύτερων ποδοσφαιρικών σταδίων της Κύπρου με χωρητικότητα, τοποθεσία, επαρχία, ομάδες που τα χρησιμοποιούν και έτος κατασκευής.",
+  "category": "sports",
+  "source": "https://el.wikipedia.org/wiki/Κατάλογος_σταδίων_ποδοσφαίρου_στην_Κύπρο",
+  "source_url": "https://el.wikipedia.org/wiki/Κατάλογος_σταδίων_ποδοσφαίρου_στην_Κύπρο",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "capacity",
+      "label": "Capacity",
+      "type": "number"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    },
+    {
+      "key": "teams",
+      "label": "Teams",
+      "type": "string"
+    },
+    {
+      "key": "built",
+      "label": "Built",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Νέο Γ.Σ.Π.",
+      "capacity": 23059,
+      "location": "Στρόβολος",
+      "district": "Λευκωσίας",
+      "teams": "ΑΠΟΕΛ & Ομόνοια",
+      "built": 1999
+    },
+    {
+      "name": "Μακάρειο Στάδιο",
+      "capacity": 16590,
+      "location": "Έγκωμη",
+      "district": "Λευκωσίας",
+      "teams": "Διγενής Ακρίτας Μόρφου, Εθνικός Άσσιας, Ηρακλής Γερολάκκου & Ολυμπιακός Λευκωσίας",
+      "built": 1978
+    },
+    {
+      "name": "Τσίρειο Στάδιο",
+      "capacity": 13331,
+      "location": "Λεμεσός",
+      "district": "Λεμεσού",
+      "teams": "Καρμιώτισσα Πάνω Πολεμιδιών",
+      "built": 1975
+    },
+    {
+      "name": "Νέο ΓΣΖ",
+      "capacity": 13032,
+      "location": "Λάρνακα",
+      "district": "Λάρνακας",
+      "teams": "ΑΣΙΛ",
+      "built": 1983
+    },
+    {
+      "name": "Limassol Arena",
+      "capacity": 13700,
+      "location": "Κολόσσι",
+      "district": "Λεμεσού",
+      "teams": "Α.Ε. Λεμεσού, Απόλλων Λεμεσού & Άρης Λεμεσού",
+      "built": 2022
+    },
+    {
+      "name": "Στάδιο Στέλιος Κυριακίδης",
+      "capacity": 9394,
+      "location": "Πάφος",
+      "district": "Πάφου",
+      "teams": "Ακρίτας Χλώρακας & Πάφος FC",
+      "built": 1985
+    },
+    {
+      "name": "Στάδιο Αντώνης Παπαδόπουλος",
+      "capacity": 10230,
+      "location": "Λάρνακα",
+      "district": "Λάρνακας",
+      "teams": "Ανόρθωση",
+      "built": 1986
+    },
+    {
+      "name": "ΑΕΚ Αρένα – Γεώργιος Καραπατάκης",
+      "capacity": 8058,
+      "location": "Λάρνακα",
+      "district": "Λάρνακας",
+      "teams": "ΑΕΚ Λάρνακας",
+      "built": 2016
+    },
+    {
+      "name": "Στάδιο Τάσος Μάρκου",
+      "capacity": 5800,
+      "location": "Παραλίμνι",
+      "district": "Αμμοχώστου",
+      "teams": "Ένωσις Νέων Παραλιμνίου",
+      "built": 1996
+    },
+    {
+      "name": "Στάδιο Αμμόχωστος Επιστροφή",
+      "capacity": 5500,
+      "location": "Λάρνακα",
+      "district": "Λάρνακας",
+      "teams": "Νέα Σαλαμίνα Αμμοχώστου",
+      "built": 1992
+    },
+    {
+      "name": "Στάδιο Εθνικού Άχνας",
+      "capacity": 5422,
+      "location": "Άχνα",
+      "district": "Αμμοχώστου",
+      "teams": "Εθνικός Άχνας & Π.Ο. Ξυλοτύμβου 2006",
+      "built": 1976
+    },
+    {
+      "name": "Δημοτικό Στάδιο Πέγειας",
+      "capacity": 3828,
+      "location": "Πέγεια",
+      "district": "Πάφου",
+      "teams": "Πέγεια 2014",
+      "built": 2002
+    },
+    {
+      "name": "Στάδιο Κατωκοπιά-Επιστροφή-Γλαύκος Κληρίδης",
+      "capacity": 3500,
+      "location": "Περιστερώνα",
+      "district": "Λευκωσίας",
+      "teams": "Δόξα Κατωκοπιάς",
+      "built": 1978
+    }
+  ],
+  "meta": {
+    "title": "Γήπεδα ποδοσφαίρου της Κύπρου - Free Download",
+    "description": "Κατάλογος των μεγαλύτερων ποδοσφαιρικών σταδίων της Κύπρου με χωρητικότητα, τοποθεσία, επαρχία, ομάδες που τα χρησιμοποιούν και έτος κατασκευής. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Γήπεδα ποδοσφαίρου της Κύπρου | ListBase",
+    "seo_description": "Download Γήπεδα ποδοσφαίρου της Κύπρου — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κατάλογος_σταδίων_ποδοσφαίρου_στην_Κύπρο"
+    ]
+  }
+}

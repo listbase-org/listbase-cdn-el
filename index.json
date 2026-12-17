@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-16T02:25:20.936Z",
-  "total_datasets": 584,
-  "total_records": 207868,
+  "generated": "2026-12-17T02:15:31.913Z",
+  "total_datasets": 585,
+  "total_records": 207881,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -14650,6 +14650,33 @@
         "xlsx": {
           "name": "el-gipeda_EL.xlsx",
           "size": 49571
+        }
+      }
+    },
+    {
+      "id": "el-gipeda-podosfairou-kyprou",
+      "name": "Γήπεδα ποδοσφαίρου της Κύπρου",
+      "category": "sports",
+      "record_count": 13,
+      "columns": [
+        "name",
+        "capacity",
+        "location",
+        "district",
+        "teams",
+        "built"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_σταδίων_ποδοσφαίρου_στην_Κύπρο",
+      "updated": "2026-12",
+      "size": 5583,
+      "files": {
+        "csv": {
+          "name": "el-gipeda-podosfairou-kyprou_EL.csv",
+          "size": 1899
+        },
+        "xlsx": {
+          "name": "el-gipeda-podosfairou-kyprou_EL.xlsx",
+          "size": 7855
         }
       }
     },
