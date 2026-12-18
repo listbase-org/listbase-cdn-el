@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-17T02:15:31.913Z",
-  "total_datasets": 585,
-  "total_records": 207881,
+  "generated": "2026-12-18T02:16:54.460Z",
+  "total_datasets": 586,
+  "total_records": 207985,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -14334,6 +14334,36 @@
         "xlsx": {
           "name": "el-attikis-astynomika-tmimata_EL.xlsx",
           "size": 11626
+        }
+      }
+    },
+    {
+      "id": "el-dimografia-elladas-istoriki-seira",
+      "name": "Δημογραφικά στοιχεία Ελλάδας ανά έτος (από το 1921)",
+      "category": "society",
+      "record_count": 104,
+      "columns": [
+        "year",
+        "population_estimate",
+        "live_births",
+        "deaths",
+        "natural_change",
+        "crude_birth_rate",
+        "crude_death_rate",
+        "natural_change_rate",
+        "fertility_rate"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 31645,
+      "files": {
+        "csv": {
+          "name": "el-dimografia-elladas-istoriki-seira_EL.csv",
+          "size": 7261
+        },
+        "xlsx": {
+          "name": "el-dimografia-elladas-istoriki-seira_EL.xlsx",
+          "size": 12303
         }
       }
     },
