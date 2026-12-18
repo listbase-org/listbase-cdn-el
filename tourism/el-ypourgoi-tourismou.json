@@ -1,0 +1,163 @@
+{
+  "id": "el-ypourgoi-tourismou",
+  "name": "Υπουργοί Τουρισμού της Ελλάδας (1989–σήμερα)",
+  "title": "Υπουργοί Τουρισμού της Ελλάδας (1989–σήμερα)",
+  "description": "Κατάλογος των Υπουργών Τουρισμού της Ελλάδας από την ίδρυση του υπουργείου το 1989, με ημερομηνίες θητείας και κυβέρνηση.",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "minister",
+      "label": "Minister",
+      "type": "string"
+    },
+    {
+      "key": "term_start",
+      "label": "Term Start",
+      "type": "string"
+    },
+    {
+      "key": "term_end",
+      "label": "Term End",
+      "type": "string"
+    },
+    {
+      "key": "government",
+      "label": "Government",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "minister": "Νικόλαος Σκουλάς",
+      "term_start": "17 Μαρτίου 1989",
+      "term_end": "2 Ιουλίου 1989",
+      "government": "Κυβέρνηση Ανδρέα Παπανδρέου 1985",
+      "notes": "Σύσταση του Υπουργείου Τουρισμού (14.3.1989)"
+    },
+    {
+      "minister": "Τζαννής Τζαννετάκης",
+      "term_start": "3 Ιουλίου 1989",
+      "term_end": "12 Οκτωβρίου 1989",
+      "government": "Κυβέρνηση Τζαννή Τζαννετάκη 1989",
+      "notes": ""
+    },
+    {
+      "minister": "Γεώργιος Κοντογεώργης",
+      "term_start": "12 Οκτωβρίου 1989",
+      "term_end": "23 Νοεμβρίου 1989",
+      "government": "Υπηρεσιακή κυβέρνηση Ιωάννη Γρίβα 1989",
+      "notes": ""
+    },
+    {
+      "minister": "Τζαννής Τζαννετάκης",
+      "term_start": "23 Νοεμβρίου 1989",
+      "term_end": "13 Φεβρουαρίου 1990",
+      "government": "Οικουμενική κυβέρνηση Ξενοφώντα Ζολώτα 1989",
+      "notes": ""
+    },
+    {
+      "minister": "Γεώργιος Κοντογεώργης",
+      "term_start": "13 Φεβρουαρίου 1990",
+      "term_end": "11 Απριλίου 1990",
+      "government": "",
+      "notes": ""
+    },
+    {
+      "minister": "Γιώργος Σουφλιάς",
+      "term_start": "11 Απριλίου 1990",
+      "term_end": "24 Μαΐου 1990",
+      "government": "Κυβέρνηση Κωνσταντίνου Μητσοτάκη 1990",
+      "notes": ""
+    },
+    {
+      "minister": "Ιωάννης Κεφαλογιάννης",
+      "term_start": "24 Μαΐου 1990",
+      "term_end": "4 Σεπτεμβρίου 1991",
+      "government": "Κατάργηση του Υπουργείου Τουρισμού (11.10.1991)",
+      "notes": ""
+    },
+    {
+      "minister": "Διονύσιος Λιβανός",
+      "term_start": "22 Νοεμβρίου 1993",
+      "term_end": "23 Ιουνίου 1995",
+      "government": "Κυβέρνηση Ανδρέα Παπανδρέου 1993",
+      "notes": "Ανασύσταση του Υπουργείου Τουρισμού (15.11.1993)"
+    },
+    {
+      "minister": "Νίκος Σηφουνάκης",
+      "term_start": "23 Ιουνίου 1995",
+      "term_end": "22 Ιανουαρίου 1996",
+      "government": "",
+      "notes": ""
+    },
+    {
+      "minister": "Βάσω Παπανδρέου",
+      "term_start": "22 Ιανουαρίου 1996",
+      "term_end": "1 Φεβρουαρίου 1996",
+      "government": "Κυβέρνηση Κώστα Σημίτη Ιανουαρίου 1996",
+      "notes": "Κατάργηση του Υπουργείου Τουρισμού (1.2.1996)"
+    },
+    {
+      "minister": "Έλενα Κουντουρά",
+      "term_start": "5 Νοεμβρίου 2016",
+      "term_end": "3 Μαΐου 2019",
+      "government": "Κυβέρνηση Αλέξη Τσίπρα Σεπτεμβρίου 2015",
+      "notes": "Ανασύσταση του Υπουργείου Τουρισμού"
+    },
+    {
+      "minister": "Θανάσης Θεοχαρόπουλος",
+      "term_start": "4 Μαΐου 2019",
+      "term_end": "8 Ιουλίου 2019",
+      "government": "",
+      "notes": ""
+    },
+    {
+      "minister": "Χάρης Θεοχάρης",
+      "term_start": "8 Ιουλίου 2019",
+      "term_end": "31 Αυγούστου 2021",
+      "government": "Κυβέρνηση Κυριάκου Μητσοτάκη 2019",
+      "notes": ""
+    },
+    {
+      "minister": "Βασίλης Κικίλιας",
+      "term_start": "31 Αυγούστου 2021",
+      "term_end": "25 Μαΐου 2023",
+      "government": "",
+      "notes": ""
+    },
+    {
+      "minister": "Ιωάννα Δρέττα",
+      "term_start": "25 Μαΐου 2023",
+      "term_end": "27 Ιουνίου 2023",
+      "government": "Υπηρεσιακή κυβέρνηση Ιωάννη Σαρμά 2023",
+      "notes": ""
+    },
+    {
+      "minister": "Όλγα Κεφαλογιάννη",
+      "term_start": "27 Ιουνίου 2023",
+      "term_end": "Σήμερα",
+      "government": "Κυβέρνηση Κυριάκου Μητσοτάκη 2023",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Υπουργοί Τουρισμού της Ελλάδας (1989–σήμερα) - Free Download",
+    "description": "Κατάλογος των Υπουργών Τουρισμού της Ελλάδας από την ίδρυση του υπουργείου το 1989, με ημερομηνίες θητείας και κυβέρνηση. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Υπουργοί Τουρισμού της Ελλάδας (1989–σήμερα) | ListBase",
+    "seo_description": "Download Υπουργοί Τουρισμού της Ελλάδας (1989–σήμερα) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-18T02:16:54.460Z",
-  "total_datasets": 586,
-  "total_records": 207985,
+  "generated": "2026-12-18T02:17:05.445Z",
+  "total_datasets": 587,
+  "total_records": 208001,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -15964,6 +15964,32 @@
         "xlsx": {
           "name": "el-xenones_EL.xlsx",
           "size": 51082
+        }
+      }
+    },
+    {
+      "id": "el-ypourgoi-tourismou",
+      "name": "Υπουργοί Τουρισμού της Ελλάδας (1989–σήμερα)",
+      "category": "tourism",
+      "record_count": 16,
+      "columns": [
+        "minister",
+        "term_start",
+        "term_end",
+        "government",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6258,
+      "files": {
+        "csv": {
+          "name": "el-ypourgoi-tourismou_EL.csv",
+          "size": 2659
+        },
+        "xlsx": {
+          "name": "el-ypourgoi-tourismou_EL.xlsx",
+          "size": 7892
         }
       }
     },
