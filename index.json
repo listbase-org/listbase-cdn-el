@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-18T02:17:05.445Z",
-  "total_datasets": 587,
-  "total_records": 208001,
+  "generated": "2026-12-18T02:17:16.039Z",
+  "total_datasets": 588,
+  "total_records": 208016,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -14284,6 +14284,32 @@
         "xlsx": {
           "name": "el-vathytera-spilaia-elladas_EL.xlsx",
           "size": 9217
+        }
+      }
+    },
+    {
+      "id": "el-apografes-plithysmou-kyprou",
+      "name": "Απογραφές Πληθυσμού της Κύπρου (1881–2021)",
+      "category": "society",
+      "record_count": 15,
+      "columns": [
+        "order",
+        "census",
+        "year",
+        "date",
+        "population"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4830,
+      "files": {
+        "csv": {
+          "name": "el-apografes-plithysmou-kyprou_EL.csv",
+          "size": 1638
+        },
+        "xlsx": {
+          "name": "el-apografes-plithysmou-kyprou_EL.xlsx",
+          "size": 7439
         }
       }
     },

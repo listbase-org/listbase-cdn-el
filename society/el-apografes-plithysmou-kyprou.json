@@ -1,0 +1,156 @@
+{
+  "id": "el-apografes-plithysmou-kyprou",
+  "name": "Απογραφές Πληθυσμού της Κύπρου (1881–2021)",
+  "title": "Απογραφές Πληθυσμού της Κύπρου (1881–2021)",
+  "description": "Ιστορικός κατάλογος των επίσημων απογραφών πληθυσμού της Κύπρου από το 1881, με ημερομηνία διεξαγωγής και συνολικό πληθυσμό.",
+  "category": "society",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "number"
+    },
+    {
+      "key": "census",
+      "label": "Census",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "population",
+      "label": "Population",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "order": 1,
+      "census": "Απογραφή Πληθυσμού 1881 (Κύπρος)",
+      "year": 1881,
+      "date": "4 Απριλίου 1881",
+      "population": 186173
+    },
+    {
+      "order": 2,
+      "census": "Απογραφή Πληθυσμού 1891 (Κύπρος)",
+      "year": 1891,
+      "date": "6 Απριλίου 1891",
+      "population": 209286
+    },
+    {
+      "order": 3,
+      "census": "Απογραφή Πληθυσμού 1901 (Κύπρος)",
+      "year": 1901,
+      "date": "31 Μαρτίου 1901",
+      "population": 237022
+    },
+    {
+      "order": 4,
+      "census": "Απογραφή Πληθυσμού 1911 (Κύπρος)",
+      "year": 1911,
+      "date": "2 Απριλίου 1911",
+      "population": 274108
+    },
+    {
+      "order": 5,
+      "census": "Απογραφή Πληθυσμού 1921 (Κύπρος)",
+      "year": 1921,
+      "date": "24 Απριλίου 1921",
+      "population": 310715
+    },
+    {
+      "order": 6,
+      "census": "Απογραφή Πληθυσμού 1931 (Κύπρος)",
+      "year": 1931,
+      "date": "27 Απριλίου 1931",
+      "population": 347959
+    },
+    {
+      "order": 7,
+      "census": "Απογραφή Πληθυσμού 1946 (Κύπρος)",
+      "year": 1946,
+      "date": "10 Νοεμβρίου 1946",
+      "population": 450114
+    },
+    {
+      "order": 8,
+      "census": "Απογραφή Πληθυσμού 1960 (Κύπρος)",
+      "year": 1960,
+      "date": "11 Δεκεμβρίου 1960",
+      "population": 573566
+    },
+    {
+      "order": 9,
+      "census": "Απογραφή Πληθυσμού 1973 (Κύπρος)",
+      "year": 1973,
+      "date": "1 Απριλίου 1973",
+      "population": 631778
+    },
+    {
+      "order": 10,
+      "census": "Απογραφή Πληθυσμού 1976 (Κύπρος)",
+      "year": 1976,
+      "date": "30 Σεπτεμβρίου 1976",
+      "population": 482316
+    },
+    {
+      "order": 11,
+      "census": "Απογραφή Πληθυσμού 1982 (Κύπρος)",
+      "year": 1982,
+      "date": "1 Οκτωβρίου 1982",
+      "population": 512098
+    },
+    {
+      "order": 12,
+      "census": "Απογραφή Πληθυσμού 1992 (Κύπρος)",
+      "year": 1992,
+      "date": "1 Οκτωβρίου 1992",
+      "population": 615013
+    },
+    {
+      "order": 13,
+      "census": "Απογραφή Πληθυσμού 2001 (Κύπρος)",
+      "year": 2001,
+      "date": "1 Οκτωβρίου 2001",
+      "population": 703529
+    },
+    {
+      "order": 14,
+      "census": "Απογραφή Πληθυσμού 2011 (Κύπρος)",
+      "year": 2011,
+      "date": "1 Οκτωβρίου 2011",
+      "population": 840407
+    },
+    {
+      "order": 15,
+      "census": "Απογραφή Πληθυσμού 2021 (Κύπρος)",
+      "year": 2021,
+      "date": "1 Οκτωβρίου 2021",
+      "population": 918100
+    }
+  ],
+  "meta": {
+    "title": "Απογραφές Πληθυσμού της Κύπρου (1881–2021) - Free Download",
+    "description": "Ιστορικός κατάλογος των επίσημων απογραφών πληθυσμού της Κύπρου από το 1881, με ημερομηνία διεξαγωγής και συνολικό πληθυσμό. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Απογραφές Πληθυσμού της Κύπρου (1881–2021) | ListBase",
+    "seo_description": "Download Απογραφές Πληθυσμού της Κύπρου (1881–2021) — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
