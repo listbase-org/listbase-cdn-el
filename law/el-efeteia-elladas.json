@@ -1,0 +1,112 @@
+{
+  "id": "el-efeteia-elladas",
+  "name": "Εφετεία της Ελλάδας και Εισαγγελίες Εφετών",
+  "title": "Εφετεία της Ελλάδας και Εισαγγελίες Εφετών",
+  "description": "Τα 19 Εφετεία (πολιτικά και ποινικά δικαστήρια δεύτερου βαθμού) της Ελλάδας και οι αντίστοιχες Εισαγγελίες Εφετών.",
+  "category": "law",
+  "source": "https://el.wikipedia.org/wiki/%CE%95%CF%86%CE%B5%CF%84%CE%B5%CE%AF%CE%BF_%28%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1%29",
+  "source_url": "https://el.wikipedia.org/wiki/%CE%95%CF%86%CE%B5%CF%84%CE%B5%CE%AF%CE%BF_%28%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1%29",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "court_of_appeal",
+      "label": "Court Of Appeal",
+      "type": "string"
+    },
+    {
+      "key": "prosecutors_office",
+      "label": "Prosecutors Office",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "court_of_appeal": "Εφετείο Θράκης",
+      "prosecutors_office": "Εισαγγελία Εφετών Θράκης"
+    },
+    {
+      "court_of_appeal": "Εφετείο Θεσσαλονίκης",
+      "prosecutors_office": "Εισαγγελία Εφετών Θεσσαλονίκης"
+    },
+    {
+      "court_of_appeal": "Εφετείο Δυτικής Μακεδονίας",
+      "prosecutors_office": "Εισαγγελία Εφετών Δυτικής Μακεδονίας"
+    },
+    {
+      "court_of_appeal": "Εφετείο Ιωαννίνων",
+      "prosecutors_office": "Εισαγγελία Εφετών Ιωαννίνων"
+    },
+    {
+      "court_of_appeal": "Εφετείο Κέρκυρας",
+      "prosecutors_office": "Εισαγγελία Εφετών Κέρκυρας"
+    },
+    {
+      "court_of_appeal": "Εφετείο Δυτικής Στερεάς",
+      "prosecutors_office": "Εισαγγελία Εφετών Δυτικής Στερεάς"
+    },
+    {
+      "court_of_appeal": "Εφετείο Πατρών",
+      "prosecutors_office": "Εισαγγελία Εφετών Πατρών"
+    },
+    {
+      "court_of_appeal": "Εφετείο Λάρισας",
+      "prosecutors_office": "Εισαγγελία Εφετών Λάρισας"
+    },
+    {
+      "court_of_appeal": "Εφετείο Λαμίας",
+      "prosecutors_office": "Εισαγγελία Εφετών Λαμίας"
+    },
+    {
+      "court_of_appeal": "Εφετείο Εύβοιας",
+      "prosecutors_office": "Εισαγγελία Εφετών Εύβοιας"
+    },
+    {
+      "court_of_appeal": "Εφετείο Αθηνών",
+      "prosecutors_office": "Εισαγγελία Εφετών Αθηνών"
+    },
+    {
+      "court_of_appeal": "Εφετείο Πειραιώς",
+      "prosecutors_office": "Εισαγγελία Εφετών Πειραιώς"
+    },
+    {
+      "court_of_appeal": "Εφετείο Ναυπλίου",
+      "prosecutors_office": "Εισαγγελία Εφετών Ναυπλίου"
+    },
+    {
+      "court_of_appeal": "Εφετείο Καλαμάτας",
+      "prosecutors_office": "Εισαγγελία Εφετών Καλαμάτας"
+    },
+    {
+      "court_of_appeal": "Εφετείο Βορείου Αιγαίου",
+      "prosecutors_office": "Εισαγγελία Εφετών Βορείου Αιγαίου"
+    },
+    {
+      "court_of_appeal": "Εφετείο Αιγαίου",
+      "prosecutors_office": "Εισαγγελία Εφετών Αιγαίου"
+    },
+    {
+      "court_of_appeal": "Εφετείο Δωδεκανήσων",
+      "prosecutors_office": "Εισαγγελία Εφετών Δωδεκανήσων"
+    },
+    {
+      "court_of_appeal": "Εφετείο Κρήτης",
+      "prosecutors_office": "Εισαγγελία Εφετών Κρήτης"
+    },
+    {
+      "court_of_appeal": "Εφετείο Ανατολικής Κρήτης",
+      "prosecutors_office": "Εισαγγελία Εφετών Ανατολικής Κρήτης"
+    }
+  ],
+  "meta": {
+    "title": "Εφετεία της Ελλάδας και Εισαγγελίες Εφετών - Free Download",
+    "description": "Τα 19 Εφετεία (πολιτικά και ποινικά δικαστήρια δεύτερου βαθμού) της Ελλάδας και οι αντίστοιχες Εισαγγελίες Εφετών. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Εφετεία της Ελλάδας και Εισαγγελίες Εφετών | ListBase",
+    "seo_description": "Download Εφετεία της Ελλάδας και Εισαγγελίες Εφετών — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/%CE%95%CF%86%CE%B5%CF%84%CE%B5%CE%AF%CE%BF_%28%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1%29"
+    ]
+  }
+}

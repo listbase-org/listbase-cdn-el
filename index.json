@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-18T02:17:16.039Z",
-  "total_datasets": 588,
-  "total_records": 208016,
+  "generated": "2026-12-19T02:12:07.198Z",
+  "total_datasets": 589,
+  "total_records": 208035,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -6679,6 +6679,29 @@
         "xlsx": {
           "name": "el-dioikitika-protodikeia_EL.xlsx",
           "size": 7765
+        }
+      }
+    },
+    {
+      "id": "el-efeteia-elladas",
+      "name": "Εφετεία της Ελλάδας και Εισαγγελίες Εφετών",
+      "category": "law",
+      "record_count": 19,
+      "columns": [
+        "court_of_appeal",
+        "prosecutors_office"
+      ],
+      "source": "https://el.wikipedia.org/wiki/%CE%95%CF%86%CE%B5%CF%84%CE%B5%CE%AF%CE%BF_%28%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1%29",
+      "updated": "2026-12",
+      "size": 5038,
+      "files": {
+        "csv": {
+          "name": "el-efeteia-elladas_EL.csv",
+          "size": 1802
+        },
+        "xlsx": {
+          "name": "el-efeteia-elladas_EL.xlsx",
+          "size": 7279
         }
       }
     },
