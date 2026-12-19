@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-19T02:12:07.198Z",
-  "total_datasets": 589,
-  "total_records": 208035,
+  "generated": "2026-12-19T02:12:17.989Z",
+  "total_datasets": 590,
+  "total_records": 208058,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -6528,6 +6528,30 @@
         "xlsx": {
           "name": "el-glosses_EL.xlsx",
           "size": 25800
+        }
+      }
+    },
+    {
+      "id": "el-glosses-kai-dialektoi-elladas",
+      "name": "Γλώσσες και διάλεκτοι της Ελλάδας",
+      "category": "language",
+      "record_count": 23,
+      "columns": [
+        "language_or_dialect",
+        "group",
+        "description"
+      ],
+      "source": "https://el.wikipedia.org/wiki/%CE%93%CE%BB%CF%8E%CF%83%CF%83%CE%B5%CF%82_%CF%84%CE%B7%CF%82_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1%CF%82",
+      "updated": "2026-12",
+      "size": 28981,
+      "files": {
+        "csv": {
+          "name": "el-glosses-kai-dialektoi-elladas_EL.csv",
+          "size": 24908
+        },
+        "xlsx": {
+          "name": "el-glosses-kai-dialektoi-elladas_EL.xlsx",
+          "size": 12933
         }
       }
     },
