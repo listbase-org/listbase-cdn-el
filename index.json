@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-20T02:17:39.383Z",
-  "total_datasets": 591,
-  "total_records": 208071,
+  "generated": "2026-12-20T02:18:30.811Z",
+  "total_datasets": 592,
+  "total_records": 208083,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -14198,6 +14198,30 @@
         "xlsx": {
           "name": "el-iliakes-ekleipseis-ellada_EL.xlsx",
           "size": 7271
+        }
+      }
+    },
+    {
+      "id": "el-klimaka-richter",
+      "name": "Κλίμακα Ρίχτερ — μεγέθη σεισμών και αποτελέσματα",
+      "category": "science",
+      "record_count": 12,
+      "columns": [
+        "magnitude",
+        "classification",
+        "description"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9583,
+      "files": {
+        "csv": {
+          "name": "el-klimaka-richter_EL.csv",
+          "size": 6814
+        },
+        "xlsx": {
+          "name": "el-klimaka-richter_EL.xlsx",
+          "size": 8714
         }
       }
     },
