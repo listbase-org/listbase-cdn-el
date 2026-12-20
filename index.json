@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-19T02:12:17.989Z",
-  "total_datasets": 590,
-  "total_records": 208058,
+  "generated": "2026-12-20T02:17:39.383Z",
+  "total_datasets": 591,
+  "total_records": 208071,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 7
+      "dataset_count": 8
     }
   ],
   "datasets": [
@@ -17363,6 +17363,38 @@
         "xlsx": {
           "name": "el-arxaies-ellinikes-monades_EL.xlsx",
           "size": 10779
+        }
+      }
+    },
+    {
+      "id": "el-klimaka-mpofor",
+      "name": "Κλίμακα Μποφόρ — ένταση ανέμου, χαρακτηρισμοί και ταχύτητες",
+      "category": "units",
+      "record_count": 13,
+      "columns": [
+        "beaufort",
+        "wind_description",
+        "sea_description",
+        "effects_land",
+        "effects_sea",
+        "speed_ms",
+        "speed_kmh",
+        "speed_mph",
+        "speed_kn",
+        "wave_height_open_sea_m",
+        "wave_height_shallow_m"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 14249,
+      "files": {
+        "csv": {
+          "name": "el-klimaka-mpofor_EL.csv",
+          "size": 8025
+        },
+        "xlsx": {
+          "name": "el-klimaka-mpofor_EL.xlsx",
+          "size": 10187
         }
       }
     },
