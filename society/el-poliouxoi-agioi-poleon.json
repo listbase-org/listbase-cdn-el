@@ -1,0 +1,151 @@
+{
+  "id": "el-poliouxoi-agioi-poleon",
+  "name": "Πολιούχοι άγιοι των ελληνικών πόλεων",
+  "title": "Πολιούχοι άγιοι των ελληνικών πόλεων",
+  "description": "Πολιούχοι άγιοι και εορτές τους, με τις ελληνικές πόλεις και περιοχές που τους τιμούν ως πολιούχους.",
+  "category": "society",
+  "source": "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD",
+  "source_url": "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "patron_saint",
+      "label": "Patron Saint",
+      "type": "string"
+    },
+    {
+      "key": "feast_day",
+      "label": "Feast Day",
+      "type": "string"
+    },
+    {
+      "key": "cities",
+      "label": "Cities",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "patron_saint": "Άγιος Αθανάσιος",
+      "feast_day": "18 Ιανουαρίου",
+      "cities": "Αμφιλοχία, Διδυμότειχο, Ιστιαία, Κουφάλια, Χρυσό Σερρών"
+    },
+    {
+      "patron_saint": "Αγία Αικατερίνη",
+      "feast_day": "25 Νοεμβρίου",
+      "cities": "Κατερίνη, Σητεία"
+    },
+    {
+      "patron_saint": "Άγιος Αναστάσιος Ναυπλίου",
+      "feast_day": "1 Φεβρουαρίου",
+      "cities": "Ναύπλιο"
+    },
+    {
+      "patron_saint": "Άγιος Ανδρέας",
+      "feast_day": "30 Νοεμβρίου",
+      "cities": "Πάτρα"
+    },
+    {
+      "patron_saint": "Άγιος Αντώνιος",
+      "feast_day": "17 Ιανουαρίου",
+      "cities": "Αγιά Λάρισας, Βέροια, Περιστέρι"
+    },
+    {
+      "patron_saint": "Άγιοι Απόστολοι Πέτρος και Παύλος",
+      "feast_day": "29 Ιουνίου",
+      "cities": "Γιαννιτσά"
+    },
+    {
+      "patron_saint": "Άγιος Αχίλλιος",
+      "feast_day": "15 Μαΐου",
+      "cities": "Γρεβενά, Λάρισα"
+    },
+    {
+      "patron_saint": "Αγία Βαρβάρα",
+      "feast_day": "4 Δεκεμβρίου",
+      "cities": "Αργυρούπολη, Δράμα, Ρέθυμνο (πόλη)"
+    },
+    {
+      "patron_saint": "Άγιος Βησσαρίωνας",
+      "feast_day": "15 Σεπτεμβρίου",
+      "cities": "Καλαμπάκα, Τρίκαλα (Κυριακή της Σαμαρείτιδος), Φιλιππιάδα"
+    },
+    {
+      "patron_saint": "Άγιος Γεράσιμος",
+      "feast_day": "20 Οκτωβρίου",
+      "cities": "Κεφαλονιά"
+    },
+    {
+      "patron_saint": "Άγιος Δημήτριος",
+      "feast_day": "26 Οκτωβρίου",
+      "cities": "Άγιος Δημήτριος Αττικής, Αλμυρός, Αυλώνας Αττικής, Ελασσόνα, Θεσσαλονίκη, Κερατέα, Κολινδρός, Κορώνη, Λαγκαδάς, Μικρός Βάλτος Κορινθίας, Ναύπακτος, Πετρούπολη Αττικής, Σιάτιστα, Χρυσούπολη Καβάλας"
+    },
+    {
+      "patron_saint": "Άγιος Διονύσιος ο Αρεοπαγίτης",
+      "feast_day": "3 Οκτωβρίου",
+      "cities": "Αθήνα"
+    },
+    {
+      "patron_saint": "Άγιος Διονύσιος Ζακύνθου",
+      "feast_day": "17 Δεκεμβρίου",
+      "cities": "Ζάκυνθος"
+    },
+    {
+      "patron_saint": "Άγιος Δονάτος",
+      "feast_day": "30 Απριλίου",
+      "cities": "Παραμυθιά"
+    },
+    {
+      "patron_saint": "Άγιος Μηνάς",
+      "feast_day": "11 Νοεμβρίου",
+      "cities": "Ελευθερούπολη, Ηράκλειο Κρήτης, Καστοριά, Κρύα Βρύση Πέλλας, Σαλαμίνα"
+    },
+    {
+      "patron_saint": "Άγιος Νικόλαος",
+      "feast_day": "6 Δεκεμβρίου",
+      "cities": "Ακρολίμνη Πέλλας, Αλεξανδρούπολη, Αλποχώρι Ηλείας, Αστακός, Βόλος, Γαλαξίδι, Γαστούνη, Δελφοί, Ερμούπολη, Κάλυμνος, Κοζάνη, Κως, Μεγαλόπολη, Μεγάλος Βάλτος Κορινθίας, Νέα Αλικαρνασσός Ηρακλείου, Οινούσσες, Πάργα, Πολύγυρος"
+    },
+    {
+      "patron_saint": "Άγιος Νικόλαος ο Καρπενησιώτης",
+      "feast_day": "23 Σεπτεμβρίου",
+      "cities": "Καρπενήσι"
+    },
+    {
+      "patron_saint": "Παναγία Ελεήστρια Κορώνης",
+      "feast_day": "Ζωοδόχου Πηγής - Παρασκευή της Διακαινησίμου",
+      "cities": "Κορώνη"
+    },
+    {
+      "patron_saint": "Παναγία Μυρτιδιώτισσα",
+      "feast_day": "24 Σεπτεμβρίου",
+      "cities": "Πύλος"
+    },
+    {
+      "patron_saint": "Άγιος Πέτρος Άργους",
+      "feast_day": "3 Μαΐου",
+      "cities": "Άργος"
+    },
+    {
+      "patron_saint": "Άγιος Σπυρίδωνας",
+      "feast_day": "12 Δεκεμβρίου",
+      "cities": "Βόνιτσα, Ελαφόνησος, Κέρκυρα, Κίσσαμος Χανίων, Μεσολόγγι, Πειραιάς"
+    },
+    {
+      "patron_saint": "Υπαπαντή του Χριστού",
+      "feast_day": "2 Φεβρουαρίου",
+      "cities": "Καλαμάτα"
+    }
+  ],
+  "meta": {
+    "title": "Πολιούχοι άγιοι των ελληνικών πόλεων - Free Download",
+    "description": "Πολιούχοι άγιοι και εορτές τους, με τις ελληνικές πόλεις και περιοχές που τους τιμούν ως πολιούχους. Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Πολιούχοι άγιοι των ελληνικών πόλεων | ListBase",
+    "seo_description": "Download Πολιούχοι άγιοι των ελληνικών πόλεων — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+    ]
+  }
+}
