@@ -1,0 +1,128 @@
+{
+  "id": "el-ellinikes-viomichanies",
+  "name": "Ελληνικές βιομηχανίες και ο κλάδος τους",
+  "title": "Ελληνικές βιομηχανίες και ο κλάδος τους",
+  "description": "Κατάλογος σημαντικών ελληνικών βιομηχανικών επιχειρήσεων με τον κλάδο δραστηριότητάς τους.",
+  "category": "economy",
+  "source": "https://el.wikipedia.org/wiki/%CE%92%CE%B9%CE%BF%CE%BC%CE%B7%CF%87%CE%B1%CE%BD%CE%AF%CE%B1_%CF%83%CF%84%CE%B7%CE%BD_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1",
+  "source_url": "https://el.wikipedia.org/wiki/%CE%92%CE%B9%CE%BF%CE%BC%CE%B7%CF%87%CE%B1%CE%BD%CE%AF%CE%B1_%CF%83%CF%84%CE%B7%CE%BD_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "company": "Α.Γ. Πετζετάκις Α.Ε.",
+      "sector": "πλαστικά"
+    },
+    {
+      "company": "Αλλατίνη Α.Ε .",
+      "sector": "τρόφιμα"
+    },
+    {
+      "company": "Αλουμίνιον της Ελλάδος",
+      "sector": "αλουμίνιο"
+    },
+    {
+      "company": "ΑΛΟΥΜΙΛ Α.Ε.",
+      "sector": "αλουμίνιο"
+    },
+    {
+      "company": "ΒΙΑΝΕΞ Α.Ε.",
+      "sector": "φάρμακα"
+    },
+    {
+      "company": "Βιοχάλκο Α.Ε.",
+      "sector": "μέταλλα"
+    },
+    {
+      "company": "Ελληνικά Καλώδια Α.Ε.",
+      "sector": "καλώδια"
+    },
+    {
+      "company": "Ελληνικά Πετρέλαια Α.Ε.",
+      "sector": "καύσιμα"
+    },
+    {
+      "company": "Ηρακλής Α.Γ.Ε.Τ.",
+      "sector": "τσιμέντα"
+    },
+    {
+      "company": "Καούσης Α.Ε.",
+      "sector": "υπερκατασκευές"
+    },
+    {
+      "company": "Κεράνης Α.Ε.",
+      "sector": "καπνικά"
+    },
+    {
+      "company": "ΚΥΚΝΟΣ Α.Ε.",
+      "sector": "τρόφιμα"
+    },
+    {
+      "company": "Κωστούλας Κ. Α.Ε.Β.Ε.",
+      "sector": "ανακύκλωση"
+    },
+    {
+      "company": "Λάβδας Α.Ε.",
+      "sector": "τρόφιμα"
+    },
+    {
+      "company": "Μ. Ι. Μαΐλλης Α.Ε.Β.Ε.",
+      "sector": "μέταλλα"
+    },
+    {
+      "company": "Μεβάκο Α.Ε.",
+      "sector": "μέταλλα"
+    },
+    {
+      "company": "Μέλισσα Κίκιζας Α.Ε.",
+      "sector": "τρόφιμα"
+    },
+    {
+      "company": "Μπήτρος Συμμετοχική Α.Ε.",
+      "sector": "μέταλλα"
+    },
+    {
+      "company": "Μυτιληναίος Α.Ε.",
+      "sector": "μέταλλα"
+    },
+    {
+      "company": "Νικ. Κιολεϊδης Α.Ε.Β.Ε.",
+      "sector": "αμαξώματα, τρένα"
+    },
+    {
+      "company": "Πίτσος Α.Ε.",
+      "sector": "λευκές συσκευές"
+    },
+    {
+      "company": "ΤΙΤΑΝ Α.Ε.",
+      "sector": "τσιμέντα"
+    },
+    {
+      "company": "Χαλυβουργία Ελλάδος Α.Ε.",
+      "sector": "μέταλλα"
+    }
+  ],
+  "meta": {
+    "title": "Ελληνικές βιομηχανίες και ο κλάδος τους - Free Download",
+    "description": "Κατάλογος σημαντικών ελληνικών βιομηχανικών επιχειρήσεων με τον κλάδο δραστηριότητάς τους. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ελληνικές βιομηχανίες και ο κλάδος τους | ListBase",
+    "seo_description": "Download Ελληνικές βιομηχανίες και ο κλάδος τους — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/%CE%92%CE%B9%CE%BF%CE%BC%CE%B7%CF%87%CE%B1%CE%BD%CE%AF%CE%B1_%CF%83%CF%84%CE%B7%CE%BD_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1"
+    ]
+  }
+}
