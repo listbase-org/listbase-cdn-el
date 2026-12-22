@@ -1,0 +1,1126 @@
+{
+  "id": "el-istorika-aeroskafi-polemikis-aeroporias",
+  "name": "Ιστορικά αεροσκάφη της Ελληνικής Πολεμικής Αεροπορίας",
+  "title": "Ιστορικά αεροσκάφη της Ελληνικής Πολεμικής Αεροπορίας",
+  "description": "Αεροπλάνα και ελικόπτερα που υπηρέτησαν στην Ελληνική Πολεμική Αεροπορία, με χώρα προέλευσης, αποστολή, έκδοση, αριθμό μονάδων, έτος εισόδου σε υπηρεσία και απόσυρσης.",
+  "category": "tech",
+  "source": "https://el.wikipedia.org/wiki/Κατάλογος_ιστορικών_αεροσκαφών_Ελληνικής_Πολεμικής_Αεροπορίας",
+  "source_url": "https://el.wikipedia.org/wiki/Κατάλογος_ιστορικών_αεροσκαφών_Ελληνικής_Πολεμικής_Αεροπορίας",
+  "updated": "2026-12",
+  "record_count": 106,
+  "columns": [
+    {
+      "key": "aircraft",
+      "label": "Aircraft",
+      "type": "string"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    },
+    {
+      "key": "role",
+      "label": "Role",
+      "type": "string"
+    },
+    {
+      "key": "version",
+      "label": "Version",
+      "type": "string"
+    },
+    {
+      "key": "units_in_service",
+      "label": "Units In Service",
+      "type": "number"
+    },
+    {
+      "key": "entered_service",
+      "label": "Entered Service",
+      "type": "number"
+    },
+    {
+      "key": "retired",
+      "label": "Retired",
+      "type": "number"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "aircraft": "Astra Hydroplane",
+      "country": "Γαλλία",
+      "role": "Αναγνωριστικό Ναυτικής συνεργασίας",
+      "version": "",
+      "units_in_service": "1",
+      "entered_service": "1912",
+      "retired": "1914",
+      "notes": "Είχε το παρωνύμιο Ναυτίλος"
+    },
+    {
+      "aircraft": "Blériot XI",
+      "country": "Γαλλία",
+      "role": "Αναγνωριστικό Στρατιωτικής συνεργασίας",
+      "version": "XI-2",
+      "units_in_service": "1",
+      "entered_service": "1912",
+      "retired": "1913",
+      "notes": ""
+    },
+    {
+      "aircraft": "Nieuport 4",
+      "country": "Γαλλία",
+      "role": "Αναγνωριστικό Στρατιωτικής συνεργασίας",
+      "version": "4G",
+      "units_in_service": "1",
+      "entered_service": "1912",
+      "retired": "",
+      "notes": "Είχε το παρωνύμιο Αλκυών"
+    },
+    {
+      "aircraft": "Pelterie R.E.P. Ν",
+      "country": "Γαλλία",
+      "role": "Αναγνωριστικό Στρατιωτικής συνεργασίας",
+      "version": "",
+      "units_in_service": "1",
+      "entered_service": "1912",
+      "retired": "1913",
+      "notes": ""
+    },
+    {
+      "aircraft": "Farman HF.III",
+      "country": "Γαλλία",
+      "role": "Αναγνωριστικό Στρατιωτικής συνεργασίας",
+      "version": "",
+      "units_in_service": "4",
+      "entered_service": "1912",
+      "retired": "1917",
+      "notes": "Είχε τα παρωνύμια Γύπας , Ιέραξ , Αετός και Δαίδαλος"
+    },
+    {
+      "aircraft": "Farman HF.XX",
+      "country": "Γαλλία",
+      "role": "Αναγνωριστικό Στρατιωτικής συνεργασίας",
+      "version": "",
+      "units_in_service": "2",
+      "entered_service": "1912",
+      "retired": "1916",
+      "notes": ""
+    },
+    {
+      "aircraft": "Farman MF.VII",
+      "country": "Γαλλία",
+      "role": "Αναγνωριστικό Στρατιωτικής συνεργασίας",
+      "version": "",
+      "units_in_service": "4",
+      "entered_service": "1912",
+      "retired": "1916",
+      "notes": ""
+    },
+    {
+      "aircraft": "Farman MF.VII bis hydravion",
+      "country": "Γαλλία",
+      "role": "Αναγνωριστικό Ναυτικής συνεργασίας",
+      "version": "",
+      "units_in_service": "1",
+      "entered_service": "1913",
+      "retired": "",
+      "notes": ""
+    },
+    {
+      "aircraft": "Sopwith Pusher hydroplane",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Εκπαιδευτικό",
+      "version": "",
+      "units_in_service": "1",
+      "entered_service": "1914",
+      "retired": "",
+      "notes": ""
+    },
+    {
+      "aircraft": "Sopwith Bat flying boat",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Ναυτικής συνεργασίας",
+      "version": "",
+      "units_in_service": "1",
+      "entered_service": "1914",
+      "retired": "1917",
+      "notes": ""
+    },
+    {
+      "aircraft": "Farman HF.XXII",
+      "country": "Γαλλία",
+      "role": "Εκπαιδευτικό Ναυτικής συνεργασίας",
+      "version": "",
+      "units_in_service": "4",
+      "entered_service": "1914",
+      "retired": "1918",
+      "notes": ""
+    },
+    {
+      "aircraft": "Royal Aircraft Factory B.E.2",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Εκπαιδευτικό Στρατιωτικής συνεργασίας",
+      "version": "B.E.2C/B.E.2E",
+      "units_in_service": "4",
+      "entered_service": "1917",
+      "retired": "1920",
+      "notes": ""
+    },
+    {
+      "aircraft": "Bristol 2 Scout",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Αναγνωριστικό Μαχητικό",
+      "version": "C",
+      "units_in_service": "1",
+      "entered_service": "1917",
+      "retired": "1918",
+      "notes": ""
+    },
+    {
+      "aircraft": "Sopwith 1.5 Strutter",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Μαχητικό - βομβαρδιστικό",
+      "version": "",
+      "units_in_service": "8",
+      "entered_service": "1917",
+      "retired": "1921",
+      "notes": ""
+    },
+    {
+      "aircraft": "Sopwith Pup",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Καταδιωκτικό Μαχητικό",
+      "version": "",
+      "units_in_service": "4",
+      "entered_service": "1917",
+      "retired": "1919",
+      "notes": ""
+    },
+    {
+      "aircraft": "Sopwith Camel",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Μαχητικό",
+      "version": "",
+      "units_in_service": "20",
+      "entered_service": "1917",
+      "retired": "1921",
+      "notes": ""
+    },
+    {
+      "aircraft": "Fairey Hamble Hydroplane",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Εκπαιδευτικό Ναυτικής συνεργασίας Μαχητικό",
+      "version": "",
+      "units_in_service": "9",
+      "entered_service": "1917",
+      "retired": "1922",
+      "notes": ""
+    },
+    {
+      "aircraft": "Breguet 14",
+      "country": "Γαλλία",
+      "role": "Στρατιωτικής συνεργασίας Βομβαρδιστικό",
+      "version": "A2 B2",
+      "units_in_service": "52",
+      "entered_service": "1917",
+      "retired": "1931",
+      "notes": "Από το 1931 χρησιμοποιήθηκαν για εκπαιδευτικούς ρόλους"
+    },
+    {
+      "aircraft": "Caudron G.3",
+      "country": "Γαλλία",
+      "role": "Εκπαιδευτικό Στρατιωτικής συνεργασίας",
+      "version": "",
+      "units_in_service": "3",
+      "entered_service": "1917",
+      "retired": "1921",
+      "notes": ""
+    },
+    {
+      "aircraft": "Dorand AR",
+      "country": "Γαλλία",
+      "role": "Εκπαιδευτικό Στρατιωτικής συνεργασίας",
+      "version": "AR.1/AR.2",
+      "units_in_service": "22",
+      "entered_service": "1917",
+      "retired": "1923",
+      "notes": ""
+    },
+    {
+      "aircraft": "Farman HF.XXVII",
+      "country": "Γαλλία",
+      "role": "Βομβαρδιστικό",
+      "version": "",
+      "units_in_service": "4",
+      "entered_service": "1917",
+      "retired": "1918",
+      "notes": ""
+    },
+    {
+      "aircraft": "Short 184 hydroplane",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Ναυτικής συνεργασίας",
+      "version": "",
+      "units_in_service": "9",
+      "entered_service": "1918",
+      "retired": "",
+      "notes": ""
+    },
+    {
+      "aircraft": "Airco De Havilland D.H.4",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Βομβαρδιστικό",
+      "version": "",
+      "units_in_service": "5",
+      "entered_service": "1918",
+      "retired": "1922",
+      "notes": ""
+    },
+    {
+      "aircraft": "Airco De Havilland D.H.6",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Εκπαιδευτικό",
+      "version": "",
+      "units_in_service": "1",
+      "entered_service": "1918",
+      "retired": "",
+      "notes": ""
+    },
+    {
+      "aircraft": "Airco De Havilland D.H.9",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Βομβαρδιστικό",
+      "version": "",
+      "units_in_service": "42",
+      "entered_service": "1918",
+      "retired": "1932",
+      "notes": "Το 1926 μετατράπηκαν 6 αεροσκάφη σε υδροπλάνα"
+    },
+    {
+      "aircraft": "Avro 504",
+      "country": "Ηνωμένο Βασίλειο Ελλάδα",
+      "role": "Εκπαιδευτικό",
+      "version": "504K 504N/504O",
+      "units_in_service": "12 40",
+      "entered_service": "1918 1926",
+      "retired": "1925 1941",
+      "notes": "Το 1934-35 κατασκευάστηκε στο Εργοστάσιο Αεροσκαφών Φαλήρου (ΕΑΦ - μετέπειτα Κρατικό Εργοστάσιο Αεροσκαφών ) άγνωστος μικρός αριθμός αεροσκαφών"
+    },
+    {
+      "aircraft": "SPAD S.VII",
+      "country": "Γαλλία",
+      "role": "Μαχητικό",
+      "version": "",
+      "units_in_service": "16",
+      "entered_service": "1918",
+      "retired": "1922",
+      "notes": ""
+    },
+    {
+      "aircraft": "SPAD S.XIII",
+      "country": "Γαλλία",
+      "role": "Μαχητικό",
+      "version": "",
+      "units_in_service": "8",
+      "entered_service": "1918",
+      "retired": "1922",
+      "notes": ""
+    },
+    {
+      "aircraft": "Nieuport 24/24bis",
+      "country": "Γαλλία",
+      "role": "Μαχητικό",
+      "version": "",
+      "units_in_service": "7",
+      "entered_service": "1918",
+      "retired": "1922",
+      "notes": ""
+    },
+    {
+      "aircraft": "Nieuport 27",
+      "country": "Γαλλία",
+      "role": "Μαχητικό",
+      "version": "",
+      "units_in_service": "7",
+      "entered_service": "1918",
+      "retired": "1922",
+      "notes": ""
+    },
+    {
+      "aircraft": "Ansaldo A.1",
+      "country": "Ιταλία",
+      "role": "Μαχητικό",
+      "version": "",
+      "units_in_service": "8",
+      "entered_service": "1921",
+      "retired": "1923",
+      "notes": ""
+    },
+    {
+      "aircraft": "Gloster Mars",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Μαχητικό",
+      "version": "Mk VI",
+      "units_in_service": "13",
+      "entered_service": "1923",
+      "retired": "1941",
+      "notes": "Επίσης γνωστό ως Nieuport Nighthawk, από το 1935 χρησιμοποιήθηκαν για εκπαιδευτικούς ρόλους"
+    },
+    {
+      "aircraft": "Morane-Saulnier MS.35",
+      "country": "Γαλλία",
+      "role": "Εκπαιδευτικό",
+      "version": "EP2",
+      "units_in_service": "1",
+      "entered_service": "1923",
+      "retired": "1926",
+      "notes": "Επίσης γνωστό ως Morane-Saulnier AR"
+    },
+    {
+      "aircraft": "Bristol 81 Tourer",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Εκπαιδευτικό",
+      "version": "81A 86",
+      "units_in_service": "6",
+      "entered_service": "1925",
+      "retired": "1935",
+      "notes": ""
+    },
+    {
+      "aircraft": "Hanriot HD.14",
+      "country": "Γαλλία",
+      "role": "Εκπαιδευτικό",
+      "version": "EP2",
+      "units_in_service": "2",
+      "entered_service": "1925",
+      "retired": "1929",
+      "notes": ""
+    },
+    {
+      "aircraft": "Hanriot HD.17",
+      "country": "Γαλλία",
+      "role": "Εκπαιδευτικό",
+      "version": "EP2",
+      "units_in_service": "2",
+      "entered_service": "1925",
+      "retired": "1929",
+      "notes": ""
+    },
+    {
+      "aircraft": "Hanriot H.41",
+      "country": "Γαλλία",
+      "role": "Εκπαιδευτικό",
+      "version": "",
+      "units_in_service": "2",
+      "entered_service": "1925",
+      "retired": "1929",
+      "notes": ""
+    },
+    {
+      "aircraft": "Blackburn T.3 Velos",
+      "country": "Ηνωμένο Βασίλειο Ελλάδα",
+      "role": "Ναυτικής συνεργασίας",
+      "version": "T.3A",
+      "units_in_service": "16",
+      "entered_service": "1926",
+      "retired": "1939",
+      "notes": "Υπήρξε το πρώτο πολεμικό αεροσκάφος που κατασκευάστηκε κατόπιν αδείας στην Ελλάδα στο ΕΑΦ"
+    },
+    {
+      "aircraft": "Breguet 19",
+      "country": "Γαλλία",
+      "role": "Στρατιωτικής συνεργασίας Βομβαρδιστικό",
+      "version": "A2 B2",
+      "units_in_service": "72",
+      "entered_service": "1926",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Morane-Saulnier MS.137",
+      "country": "Γαλλία",
+      "role": "Εκπαιδευτικό",
+      "version": "EP2",
+      "units_in_service": "25",
+      "entered_service": "1926",
+      "retired": "1935",
+      "notes": ""
+    },
+    {
+      "aircraft": "De Havilland D.H.60 Gipsy Moth",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Εκπαιδευτικό",
+      "version": "",
+      "units_in_service": "1",
+      "entered_service": "1927",
+      "retired": "1936",
+      "notes": ""
+    },
+    {
+      "aircraft": "ΚΕΑ Χελιδών",
+      "country": "Ελλάδα",
+      "role": "Εκπαιδευτικό Αναγνωριστικό",
+      "version": "",
+      "units_in_service": "1",
+      "entered_service": "1927",
+      "retired": "1938",
+      "notes": "Κατασκευασμένο στο ΕΑΦ"
+    },
+    {
+      "aircraft": "Armstrong Whitworth Atlas",
+      "country": "Ηνωμένο Βασίλειο Ελλάδα",
+      "role": "Εκπαιδευτικό",
+      "version": "Mk I",
+      "units_in_service": "12",
+      "entered_service": "1929",
+      "retired": "1938",
+      "notes": "Τα 10 κατασκευάστηκαν στο Εργοστάσιο Αεροσκαφών Φαλήρου (ΕΑΦ)"
+    },
+    {
+      "aircraft": "Hawker Horsley",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Ναυτικής συνεργασίας Βομβαρδιστικό",
+      "version": "Mk II",
+      "units_in_service": "6",
+      "entered_service": "1929",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Morane-Saulnier MS.147",
+      "country": "Γαλλία",
+      "role": "Εκπαιδευτικό",
+      "version": "EP2",
+      "units_in_service": "20",
+      "entered_service": "1930",
+      "retired": "1936",
+      "notes": ""
+    },
+    {
+      "aircraft": "Fairey III",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Ναυτικής συνεργασίας",
+      "version": "IΙIΒ IIIF Mk I IIIM",
+      "units_in_service": "14",
+      "entered_service": "1931",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Potez 25",
+      "country": "Γαλλία",
+      "role": "Στρατιωτικής συνεργασίας",
+      "version": "A2 Avion Grecque",
+      "units_in_service": "24",
+      "entered_service": "1931",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Morane-Saulnier MS.230",
+      "country": "Γαλλία",
+      "role": "Εκπαιδευτικό",
+      "version": "ET2",
+      "units_in_service": "18",
+      "entered_service": "1931",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Avro 621 Tutor",
+      "country": "Ηνωμένο Βασίλειο Ελλάδα",
+      "role": "Εκπαιδευτικό",
+      "version": "",
+      "units_in_service": "93",
+      "entered_service": "1936",
+      "retired": "1941",
+      "notes": "Τουλάχιστον 4 διέφυγαν στην Αίγυπτο μετά τη Γερμανική εισβολή"
+    },
+    {
+      "aircraft": "Avia BH-33",
+      "country": "Τσεχοσλοβακία",
+      "role": "Μαχητικό",
+      "version": "BH-33SHS",
+      "units_in_service": "5",
+      "entered_service": "1935",
+      "retired": "1940",
+      "notes": ""
+    },
+    {
+      "aircraft": "Raab-AEKKEA R-1C Schwalbe II",
+      "country": "Γερμανία Ελλάδα",
+      "role": "Μαχητικό",
+      "version": "",
+      "units_in_service": "",
+      "entered_service": "1935",
+      "retired": "",
+      "notes": ""
+    },
+    {
+      "aircraft": "Raab-AEKKEA R-27",
+      "country": "Γερμανία Ελλάδα",
+      "role": "Μαχητικό",
+      "version": "",
+      "units_in_service": "",
+      "entered_service": "1935",
+      "retired": "",
+      "notes": ""
+    },
+    {
+      "aircraft": "Avia B-534",
+      "country": "Τσεχοσλοβακία",
+      "role": "Μαχητικό",
+      "version": "verze II",
+      "units_in_service": "2",
+      "entered_service": "1936",
+      "retired": "1941",
+      "notes": "Δωρεά του εξ Αιγύπτου ομογενή Γ. Κουταρέλλη"
+    },
+    {
+      "aircraft": "Raab-AEKKEA R-26V, R-33 Tigerschwalbe",
+      "country": "Ελλάδα",
+      "role": "Μαχητικό",
+      "version": "",
+      "units_in_service": "",
+      "entered_service": "1936",
+      "retired": "",
+      "notes": ""
+    },
+    {
+      "aircraft": "Raab-AEKKEA R-29",
+      "country": "Ελλάδα",
+      "role": "Μαχητικό",
+      "version": "",
+      "units_in_service": "",
+      "entered_service": "1936",
+      "retired": "",
+      "notes": ""
+    },
+    {
+      "aircraft": "Gloster Gladiator",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Μαχητικό",
+      "version": "Mk I Mk II",
+      "units_in_service": "21",
+      "entered_service": "1937",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Avro 626 Prefect",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Εκπαιδευτικό",
+      "version": "",
+      "units_in_service": "21",
+      "entered_service": "1937",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "PZL P.24",
+      "country": "Πολωνία",
+      "role": "Μαχητικό",
+      "version": "P.24F P.24G",
+      "units_in_service": "36",
+      "entered_service": "1937",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Dornier Do 22",
+      "country": "Γερμανία",
+      "role": "Ναυτικής συνεργασίας Στρατιωτικής συνεργασίας",
+      "version": "Do 22KG",
+      "units_in_service": "12",
+      "entered_service": "1938",
+      "retired": "1941",
+      "notes": "Τουλάχιστον 1 διέφυγε στην Αίγυπτο μετά τη Γερμανική εισβολή"
+    },
+    {
+      "aircraft": "Avro 652 Anson",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Εκπαιδευτικό Μεταγωγικό Ναυτικής συνεργασίας",
+      "version": "Mk I Mk II",
+      "units_in_service": "12 24",
+      "entered_service": "1939 1947",
+      "retired": "1942 1950",
+      "notes": "Τουλάχιστον 5 διέφυγαν στην Αίγυπτο μετά τη Γερμανική εισβολή"
+    },
+    {
+      "aircraft": "Potez 633",
+      "country": "Γαλλία",
+      "role": "Βομβαρδιστικό",
+      "version": "B2 Grec",
+      "units_in_service": "12",
+      "entered_service": "1939",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Henschel Hs 126",
+      "country": "Γερμανία",
+      "role": "Στρατιωτικής συνεργασίας",
+      "version": "Hs 126K-6",
+      "units_in_service": "16",
+      "entered_service": "1939",
+      "retired": "1941",
+      "notes": "Τουλάχιστον 1 επέζησε της Γερμανικής εισβολής και ενσωματώθηκε στη Luftwaffe"
+    },
+    {
+      "aircraft": "Fairey Battle",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Βομβαρδιστικό",
+      "version": "Mk I",
+      "units_in_service": "11",
+      "entered_service": "1940",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Savoia-Marchetti SM.79-I",
+      "country": "Ιταλία",
+      "role": "Μεταγωγικό Βομβαρδιστικό",
+      "version": "",
+      "units_in_service": "2",
+      "entered_service": "1940",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Bloch MB.151",
+      "country": "Γαλλία",
+      "role": "Μαχητικό",
+      "version": "C1",
+      "units_in_service": "9",
+      "entered_service": "1940",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Junkers G 24",
+      "country": "Γερμανία",
+      "role": "Μεταγωγικό",
+      "version": "",
+      "units_in_service": "4",
+      "entered_service": "1940",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Junkers Ju 52-3M",
+      "country": "Γερμανία",
+      "role": "Μεταγωγικό",
+      "version": "",
+      "units_in_service": "3",
+      "entered_service": "1940",
+      "retired": "1941",
+      "notes": ""
+    },
+    {
+      "aircraft": "Bristol Blenheim",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Βομβαρδιστικό",
+      "version": "Mk I Mk IV (RAF) Mk IV (Ελληνική παρτίδα) Mk V",
+      "units_in_service": "7 12 19 31",
+      "entered_service": "1941 1940 1940 1942",
+      "retired": "1941 1943 1943",
+      "notes": ""
+    },
+    {
+      "aircraft": "Hawker Hurricane",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Μαχητικό",
+      "version": "Mk I Mk IIB Mk IIC",
+      "units_in_service": "50",
+      "entered_service": "1941",
+      "retired": "1944",
+      "notes": ""
+    },
+    {
+      "aircraft": "Fieseler Fi 156",
+      "country": "Γερμανία",
+      "role": "Στρατιωτικής συνεργασίας",
+      "version": "C-1",
+      "units_in_service": "3",
+      "entered_service": "1941",
+      "retired": "1947",
+      "notes": ""
+    },
+    {
+      "aircraft": "Arado Ar 196",
+      "country": "Γερμανία",
+      "role": "Αναγνωριστικό Βομβαρδιστικό",
+      "version": "A-3 A-5",
+      "units_in_service": "2",
+      "entered_service": "1941 1944",
+      "retired": "1949",
+      "notes": ""
+    },
+    {
+      "aircraft": "Martin Baltimore",
+      "country": "ΗΠΑ",
+      "role": "Βομβαρδιστικό",
+      "version": "A-30A Mk III/Mk IIIA/Mk IV/Mk V",
+      "units_in_service": "79",
+      "entered_service": "1943",
+      "retired": "1945",
+      "notes": ""
+    },
+    {
+      "aircraft": "Supermarine Spitfire",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Μαχητικό",
+      "version": "Mk VB/VC Mk IX LF/HF Mk XVI",
+      "units_in_service": "107 121 65",
+      "entered_service": "1943 1947 1949",
+      "retired": "1953 1953 1954",
+      "notes": ""
+    },
+    {
+      "aircraft": "Stearman-Boeing-Kaydet 75",
+      "country": "ΗΠΑ",
+      "role": "Αεροψεκαστικό",
+      "version": "PT-13 PT-17",
+      "units_in_service": "32",
+      "entered_service": "1945",
+      "retired": "1969",
+      "notes": ""
+    },
+    {
+      "aircraft": "Taylorcraft Auster",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Στρατιωτικής συνεργασίας",
+      "version": "Mk III",
+      "units_in_service": "23",
+      "entered_service": "1945",
+      "retired": "1953",
+      "notes": ""
+    },
+    {
+      "aircraft": "Messerschmitt Bf 109",
+      "country": "Γερμανία",
+      "role": "Μαχητικό",
+      "version": "G-6",
+      "units_in_service": "4",
+      "entered_service": "1945",
+      "retired": "1947",
+      "notes": ""
+    },
+    {
+      "aircraft": "Junkers Ju 290",
+      "country": "Γερμανία",
+      "role": "Ναυτικής περιπολίας",
+      "version": "A-5",
+      "units_in_service": "1",
+      "entered_service": "1945",
+      "retired": "1949",
+      "notes": ""
+    },
+    {
+      "aircraft": "North American T-6 Texan",
+      "country": "ΗΠΑ",
+      "role": "Εκπαιδευτικό",
+      "version": "AT-6A T-6D T-6G",
+      "units_in_service": "108",
+      "entered_service": "1946",
+      "retired": "1970",
+      "notes": ""
+    },
+    {
+      "aircraft": "Stinson L-5 Sentinel",
+      "country": "ΗΠΑ",
+      "role": "Στρατιωτικής συνεργασίας",
+      "version": "L-5 L-5B L-5C",
+      "units_in_service": "7",
+      "entered_service": "1946",
+      "retired": "1950",
+      "notes": ""
+    },
+    {
+      "aircraft": "Vickers 406 Wellington",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Μεταγωγικό Ναυτικής συνεργασίας Βομβαρδιστικό",
+      "version": "Mk XIIΙ Mk XIV",
+      "units_in_service": "19",
+      "entered_service": "1946",
+      "retired": "1947",
+      "notes": ""
+    },
+    {
+      "aircraft": "Douglas C-47 Skytrain",
+      "country": "ΗΠΑ",
+      "role": "Μεταγωγικό",
+      "version": "C-47A C-47B C-47D",
+      "units_in_service": "89",
+      "entered_service": "1947",
+      "retired": "2008",
+      "notes": "Οι Βρετανοί το ονόμασαν με το παρωνύμιο Dakota από μια ονομασία κάποιων Ινδιάνικων φυλών όπως η Lakota και η Nakota"
+    },
+    {
+      "aircraft": "Airspeed AS.10 Oxford",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Εκπαιδευτικό Μεταγωγικό",
+      "version": "Mk I/Mk II",
+      "units_in_service": "36",
+      "entered_service": "1947",
+      "retired": "1949",
+      "notes": ""
+    },
+    {
+      "aircraft": "De Havilland D.H.82 Tiger Moth",
+      "country": "Ηνωμένο Βασίλειο",
+      "role": "Εκπαιδευτικό",
+      "version": "D.H.82A Tiger Moth II",
+      "units_in_service": "17",
+      "entered_service": "1947",
+      "retired": "1955",
+      "notes": ""
+    },
+    {
+      "aircraft": "North American-Ryan L-17 Navion",
+      "country": "ΗΠΑ",
+      "role": "Στρατιωτικής συνεργασίας",
+      "version": "L-17B",
+      "units_in_service": "5",
+      "entered_service": "1948",
+      "retired": "1959",
+      "notes": ""
+    },
+    {
+      "aircraft": "Curtiss SB2C Helldiver",
+      "country": "ΗΠΑ",
+      "role": "Βομβαρδιστικό",
+      "version": "SB2C-5",
+      "units_in_service": "42",
+      "entered_service": "1949",
+      "retired": "1954",
+      "notes": ""
+    },
+    {
+      "aircraft": "Piper PA-18 Super Cub",
+      "country": "ΗΠΑ",
+      "role": "Στρατιωτικής συνεργασίας",
+      "version": "L-18B L-18C L-21B",
+      "units_in_service": "66",
+      "entered_service": "1950",
+      "retired": "1983",
+      "notes": ""
+    },
+    {
+      "aircraft": "Lockheed T-33 Silver Star",
+      "country": "ΗΠΑ",
+      "role": "Εκπαιδευτικό",
+      "version": "T-33A",
+      "units_in_service": "150",
+      "entered_service": "1951",
+      "retired": "2000",
+      "notes": ""
+    },
+    {
+      "aircraft": "Beechcraft C-45 Expeditor",
+      "country": "ΗΠΑ",
+      "role": "Ελέγχου ραδιοβοηθημάτων Γενικής χρήσης",
+      "version": "C-45F",
+      "units_in_service": "1",
+      "entered_service": "1951",
+      "retired": "1965",
+      "notes": ""
+    },
+    {
+      "aircraft": "Republic F-84 Thunderjet",
+      "country": "ΗΠΑ",
+      "role": "Μαχητικό Βομβαρδιστικό",
+      "version": "F-84G",
+      "units_in_service": "200",
+      "entered_service": "1952",
+      "retired": "1959",
+      "notes": ""
+    },
+    {
+      "aircraft": "North American F-86 Sabre",
+      "country": "ΗΠΑ",
+      "role": "Μαχητικό",
+      "version": "F-86D Sabre Dog F-86E",
+      "units_in_service": "100",
+      "entered_service": "1960 1954",
+      "retired": "1969 1965",
+      "notes": ""
+    },
+    {
+      "aircraft": "Republic RF-84F Thunderflash",
+      "country": "ΗΠΑ",
+      "role": "Φωτοαναγνωριστικό",
+      "version": "",
+      "units_in_service": "43",
+      "entered_service": "1956",
+      "retired": "1991",
+      "notes": ""
+    },
+    {
+      "aircraft": "Republic F-84F Thunderstreak",
+      "country": "ΗΠΑ",
+      "role": "Μαχητικό Βομβαρδιστικό",
+      "version": "",
+      "units_in_service": "150",
+      "entered_service": "1957",
+      "retired": "1983",
+      "notes": ""
+    },
+    {
+      "aircraft": "De Havilland Canada DHC-2 Beaver",
+      "country": "Καναδάς",
+      "role": "Εκπαιδευτικό Γενικής χρήσης",
+      "version": "",
+      "units_in_service": "2",
+      "entered_service": "1957",
+      "retired": "1974",
+      "notes": ""
+    },
+    {
+      "aircraft": "Sikorsky H-19 Chickasaw",
+      "country": "ΗΠΑ",
+      "role": "Ελικόπτερο έρευνας και διάσωσης",
+      "version": "UH-19B UH-19D",
+      "units_in_service": "17",
+      "entered_service": "1958",
+      "retired": "1971",
+      "notes": ""
+    },
+    {
+      "aircraft": "Bell 47",
+      "country": "ΗΠΑ",
+      "role": "Ελικόπτερο εκπαίδευσης και αναγνώρισης",
+      "version": "G-3 G-5 J-2 OH-13H OH-13S Sioux",
+      "units_in_service": "79",
+      "entered_service": "1961",
+      "retired": "2005",
+      "notes": ""
+    },
+    {
+      "aircraft": "Cessna T-37 Tweet",
+      "country": "ΗΠΑ",
+      "role": "Εκπαιδευτικό",
+      "version": "T-37B T-37C",
+      "units_in_service": "43",
+      "entered_service": "1963",
+      "retired": "2002",
+      "notes": ""
+    },
+    {
+      "aircraft": "Grumman G-159 Gulfstream I",
+      "country": "ΗΠΑ",
+      "role": "Μεταφοράς επιτελών",
+      "version": "",
+      "units_in_service": "1",
+      "entered_service": "1963",
+      "retired": "1995",
+      "notes": ""
+    },
+    {
+      "aircraft": "Lockheed F-104 Starfighter",
+      "country": "ΗΠΑ",
+      "role": "Μαχητικό Βομβαρδιστικό",
+      "version": "F-104G RF-104G TF-104G",
+      "units_in_service": "146",
+      "entered_service": "1964",
+      "retired": "1993",
+      "notes": ""
+    },
+    {
+      "aircraft": "Northrop F-5 Freedom Fighter",
+      "country": "ΗΠΑ",
+      "role": "Μαχητικό Βομβαρδιστικό",
+      "version": "F-5Α/Β NF-5A/B RF-5Α",
+      "units_in_service": "149",
+      "entered_service": "1965",
+      "retired": "2001",
+      "notes": ""
+    },
+    {
+      "aircraft": "Aero Commander 680",
+      "country": "ΗΠΑ",
+      "role": "Αεροφωτογράφισης",
+      "version": "680F 680FL",
+      "units_in_service": "3",
+      "entered_service": "1966",
+      "retired": "1998",
+      "notes": ""
+    },
+    {
+      "aircraft": "Nord Noratlas",
+      "country": "Γαλλία",
+      "role": "Μεταγωγικό",
+      "version": "N.2501D",
+      "units_in_service": "50",
+      "entered_service": "1967",
+      "retired": "1982",
+      "notes": ""
+    },
+    {
+      "aircraft": "Convair F-102 Delta Dagger",
+      "country": "ΗΠΑ",
+      "role": "Αναχαιτιστικό",
+      "version": "F-102Α ΤF-102Α",
+      "units_in_service": "20 2",
+      "entered_service": "1969",
+      "retired": "1977",
+      "notes": ""
+    },
+    {
+      "aircraft": "Cessna T-41 Mescalero",
+      "country": "ΗΠΑ",
+      "role": "Εκπαιδευτικό",
+      "version": "T-41D",
+      "units_in_service": "21",
+      "entered_service": "1969",
+      "retired": "2022",
+      "notes": ""
+    },
+    {
+      "aircraft": "Grumman HU-16 Albatross",
+      "country": "ΗΠΑ",
+      "role": "Αμφίβιο αεροσκάφος ναυτικής συνεργασίας",
+      "version": "",
+      "units_in_service": "12",
+      "entered_service": "1969",
+      "retired": "1997",
+      "notes": ""
+    },
+    {
+      "aircraft": "LTV A-7 Corsair II",
+      "country": "ΗΠΑ",
+      "role": "Βομβαρδιστικό",
+      "version": "A-7E A-7H TA-7C TA-7H",
+      "units_in_service": "127",
+      "entered_service": "1975",
+      "retired": "2014",
+      "notes": ""
+    },
+    {
+      "aircraft": "Dassault Mirage F1",
+      "country": "Γαλλία",
+      "role": "Μαχητικό",
+      "version": "F.1CG",
+      "units_in_service": "40",
+      "entered_service": "1975",
+      "retired": "2003",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Ιστορικά αεροσκάφη της Ελληνικής Πολεμικής Αεροπορίας - Free Download",
+    "description": "Αεροπλάνα και ελικόπτερα που υπηρέτησαν στην Ελληνική Πολεμική Αεροπορία, με χώρα προέλευσης, αποστολή, έκδοση, αριθμό μονάδων, έτος εισόδου σε υπηρεσία και απόσυρσης. Contains 106 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ιστορικά αεροσκάφη της Ελληνικής Πολεμικής Αεροπορίας | ListBase",
+    "seo_description": "Download Ιστορικά αεροσκάφη της Ελληνικής Πολεμικής Αεροπορίας — 106 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 106 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κατάλογος_ιστορικών_αεροσκαφών_Ελληνικής_Πολεμικής_Αεροπορίας"
+    ]
+  }
+}

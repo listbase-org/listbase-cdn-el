@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-21T02:18:17.806Z",
-  "total_datasets": 594,
-  "total_records": 208128,
+  "generated": "2026-12-22T02:12:05.768Z",
+  "total_datasets": 595,
+  "total_records": 208234,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "time",
@@ -15134,6 +15134,35 @@
         "xlsx": {
           "name": "el-ellinikoi-technologikoi-foreis_EL.xlsx",
           "size": 7467
+        }
+      }
+    },
+    {
+      "id": "el-istorika-aeroskafi-polemikis-aeroporias",
+      "name": "Ιστορικά αεροσκάφη της Ελληνικής Πολεμικής Αεροπορίας",
+      "category": "tech",
+      "record_count": 106,
+      "columns": [
+        "aircraft",
+        "country",
+        "role",
+        "version",
+        "units_in_service",
+        "entered_service",
+        "retired",
+        "notes"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_ιστορικών_αεροσκαφών_Ελληνικής_Πολεμικής_Αεροπορίας",
+      "updated": "2026-12",
+      "size": 34906,
+      "files": {
+        "csv": {
+          "name": "el-istorika-aeroskafi-polemikis-aeroporias_EL.csv",
+          "size": 14146
+        },
+        "xlsx": {
+          "name": "el-istorika-aeroskafi-polemikis-aeroporias_EL.xlsx",
+          "size": 13766
         }
       }
     },
