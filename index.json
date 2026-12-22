@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-22T02:12:08.878Z",
-  "total_datasets": 596,
-  "total_records": 208257,
+  "generated": "2026-12-22T02:12:11.599Z",
+  "total_datasets": 597,
+  "total_records": 208312,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -2276,6 +2276,30 @@
         "xlsx": {
           "name": "el-nipiagogeia_EL.xlsx",
           "size": 38851
+        }
+      }
+    },
+    {
+      "id": "el-panellhnies-ypopsifioi-ana-pedio",
+      "name": "Πανελλήνιες εξετάσεις — αριθμός υποψηφίων ανά επιστημονικό πεδίο (2016–2026)",
+      "category": "education",
+      "record_count": 55,
+      "columns": [
+        "field",
+        "year",
+        "candidates"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Πανελλήνιες_εξετάσεις",
+      "updated": "2026-12",
+      "size": 10535,
+      "files": {
+        "csv": {
+          "name": "el-panellhnies-ypopsifioi-ana-pedio_EL.csv",
+          "size": 5085
+        },
+        "xlsx": {
+          "name": "el-panellhnies-ypopsifioi-ana-pedio_EL.xlsx",
+          "size": 7850
         }
       }
     },
