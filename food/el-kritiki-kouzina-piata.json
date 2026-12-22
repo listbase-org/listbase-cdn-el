@@ -1,0 +1,128 @@
+{
+  "id": "el-kritiki-kouzina-piata",
+  "name": "Κρητική κουζίνα — παραδοσιακά πιάτα",
+  "title": "Κρητική κουζίνα — παραδοσιακά πιάτα",
+  "description": "Παραδοσιακά πιάτα, ορεκτικά και ποτά της κρητικής διατροφής ανά κατηγορία.",
+  "category": "food",
+  "source": "https://el.wikipedia.org/wiki/Κρητική_διατροφή",
+  "source_url": "https://el.wikipedia.org/wiki/Κρητική_διατροφή",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "dish",
+      "label": "Dish",
+      "type": "string"
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "dish": "Ντάκος",
+      "category": "Ορεκτικά"
+    },
+    {
+      "dish": "Καλιτσούνια",
+      "category": "Ορεκτικά"
+    },
+    {
+      "dish": "Κολοκυθοανθοί",
+      "category": "Ορεκτικά"
+    },
+    {
+      "dish": "Κολοκυθόπιτα",
+      "category": "Ορεκτικά"
+    },
+    {
+      "dish": "Μαραθόπιτα",
+      "category": "Ορεκτικά"
+    },
+    {
+      "dish": "Μελιτζανοσαλάτα",
+      "category": "Ορεκτικά"
+    },
+    {
+      "dish": "Μυζηθρόπιτα",
+      "category": "Ορεκτικά"
+    },
+    {
+      "dish": "Παξιμάδια",
+      "category": "Ορεκτικά"
+    },
+    {
+      "dish": "Χωριάτικη Σαλάτα",
+      "category": "Ορεκτικά"
+    },
+    {
+      "dish": "Απάκι",
+      "category": "Σπεσιαλιτέ"
+    },
+    {
+      "dish": "Σίγλινο",
+      "category": "Σπεσιαλιτέ"
+    },
+    {
+      "dish": "Χοιρινό με σέλινο",
+      "category": "Σπεσιαλιτέ"
+    },
+    {
+      "dish": "Γαμοπίλαφο",
+      "category": "Σπεσιαλιτέ"
+    },
+    {
+      "dish": "Χλωροκούκια με ραδίκια",
+      "category": "Σπεσιαλιτέ"
+    },
+    {
+      "dish": "Σφουγγάτο",
+      "category": "Σπεσιαλιτέ"
+    },
+    {
+      "dish": "Χοχλοί μπουμπουριστοί",
+      "category": "Σπεσιαλιτέ"
+    },
+    {
+      "dish": "Φακόρυζο",
+      "category": "Σπεσιαλιτέ"
+    },
+    {
+      "dish": "Καγιανά",
+      "category": "Σπεσιαλιτέ"
+    },
+    {
+      "dish": "Λαγός στιφάδο",
+      "category": "Σπεσιαλιτέ"
+    },
+    {
+      "dish": "Γεμιστα",
+      "category": "Σπεσιαλιτέ"
+    },
+    {
+      "dish": "Τσικουδιά",
+      "category": "Ποτά"
+    },
+    {
+      "dish": "Ρακόμελο",
+      "category": "Ποτά"
+    },
+    {
+      "dish": "Κρητικό κρασί",
+      "category": "Ποτά"
+    }
+  ],
+  "meta": {
+    "title": "Κρητική κουζίνα — παραδοσιακά πιάτα - Free Download",
+    "description": "Παραδοσιακά πιάτα, ορεκτικά και ποτά της κρητικής διατροφής ανά κατηγορία. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Κρητική κουζίνα — παραδοσιακά πιάτα | ListBase",
+    "seo_description": "Download Κρητική κουζίνα — παραδοσιακά πιάτα — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κρητική_διατροφή"
+    ]
+  }
+}
