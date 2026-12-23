@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-23T02:31:53.522Z",
-  "total_datasets": 599,
-  "total_records": 208496,
+  "generated": "2026-12-23T02:32:02.904Z",
+  "total_datasets": 600,
+  "total_records": 208515,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -4903,6 +4903,29 @@
         "xlsx": {
           "name": "el-artopoieia_EL.xlsx",
           "size": 77826
+        }
+      }
+    },
+    {
+      "id": "el-ellinika-glyka",
+      "name": "Ελληνικά γλυκά και επιδόρπια",
+      "category": "food",
+      "record_count": 19,
+      "columns": [
+        "γλύκισμα",
+        "περιγραφή"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10199,
+      "files": {
+        "csv": {
+          "name": "el-ellinika-glyka_EL.csv",
+          "size": 7485
+        },
+        "xlsx": {
+          "name": "el-ellinika-glyka_EL.xlsx",
+          "size": 9372
         }
       }
     },
