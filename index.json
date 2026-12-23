@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-23T02:31:43.863Z",
-  "total_datasets": 598,
-  "total_records": 208361,
+  "generated": "2026-12-23T02:31:53.522Z",
+  "total_datasets": 599,
+  "total_records": 208496,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -6395,6 +6395,29 @@
         "xlsx": {
           "name": "el-maches-ellinikis-epanastasis-1821_EL.xlsx",
           "size": 12400
+        }
+      }
+    },
+    {
+      "id": "el-martyrikes-poleis-kai-choria",
+      "name": "Μαρτυρικές πόλεις και χωριά της Ελλάδας",
+      "category": "history",
+      "record_count": 135,
+      "columns": [
+        "οικισμός",
+        "γεωγραφικό_διαμέρισμα"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 22443,
+      "files": {
+        "csv": {
+          "name": "el-martyrikes-poleis-kai-choria_EL.csv",
+          "size": 8462
+        },
+        "xlsx": {
+          "name": "el-martyrikes-poleis-kai-choria_EL.xlsx",
+          "size": 9895
         }
       }
     },
