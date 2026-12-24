@@ -1,0 +1,219 @@
+{
+  "id": "el-pontiaki-dialektos-alfavito",
+  "name": "Αλφάβητο της ποντιακής διαλέκτου",
+  "title": "Αλφάβητο της ποντιακής διαλέκτου",
+  "description": "Αντιστοιχία του φωνητικού (ελληνικού) αλφαβήτου της ποντιακής διαλέκτου με το τουρκικό και το ρωσικό αλφάβητο, με το ΔΦΑ (IPA) και παραδείγματα.",
+  "category": "language",
+  "source": "https://el.wikipedia.org/wiki/%CE%A0%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE_%CE%B4%CE%B9%CE%AC%CE%BB%CE%B5%CE%BA%CF%84%CE%BF%CF%82",
+  "source_url": "https://el.wikipedia.org/wiki/%CE%A0%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE_%CE%B4%CE%B9%CE%AC%CE%BB%CE%B5%CE%BA%CF%84%CE%BF%CF%82",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "greek_alphabet",
+      "label": "Greek Alphabet",
+      "type": "string"
+    },
+    {
+      "key": "turkish_alphabet",
+      "label": "Turkish Alphabet",
+      "type": "string"
+    },
+    {
+      "key": "russian_alphabet",
+      "label": "Russian Alphabet",
+      "type": "string"
+    },
+    {
+      "key": "ipa",
+      "label": "Ipa",
+      "type": "string"
+    },
+    {
+      "key": "example",
+      "label": "Example",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "greek_alphabet": "Α α",
+      "turkish_alphabet": "A a",
+      "russian_alphabet": "А а",
+      "ipa": "[ a ]",
+      "example": "ρομεικ α , romeyik a , ромейик а"
+    },
+    {
+      "greek_alphabet": "Β β",
+      "turkish_alphabet": "V v",
+      "russian_alphabet": "В в",
+      "ipa": "[ v ]",
+      "example": "κατι β ενο, kati v eno, кати в ено"
+    },
+    {
+      "greek_alphabet": "Γ γ",
+      "turkish_alphabet": "Ğ ğ",
+      "russian_alphabet": "Г г",
+      "ipa": "[ ɣ ] [ ʝ ]",
+      "example": "γ ανεβο, ğ anevo, г анево"
+    },
+    {
+      "greek_alphabet": "Δ δ",
+      "turkish_alphabet": "DH dh",
+      "russian_alphabet": "Д д",
+      "ipa": "[ ð ]",
+      "example": "δ οντι, dh onti, д онти"
+    },
+    {
+      "greek_alphabet": "Ε ε",
+      "turkish_alphabet": "E e",
+      "russian_alphabet": "Е е",
+      "ipa": "[ e ]",
+      "example": "ε γαπεςα, e ğapesa, е гапеса"
+    },
+    {
+      "greek_alphabet": "Ζ ζ",
+      "turkish_alphabet": "Z z",
+      "russian_alphabet": "З з",
+      "ipa": "[ z ]",
+      "example": "ζ αντος, z antos, з антос"
+    },
+    {
+      "greek_alphabet": "ΖΖ ζζ",
+      "turkish_alphabet": "J j",
+      "russian_alphabet": "Ж ж",
+      "ipa": "[ ʒ ]",
+      "example": "πυρ ζζ υας, bur j uvas, бур ж уас"
+    },
+    {
+      "greek_alphabet": "Θ θ",
+      "turkish_alphabet": "TH th",
+      "russian_alphabet": "С с, Ф ф, Т т",
+      "ipa": "[ θ ]",
+      "example": "θ εκο, th eko, т еко"
+    },
+    {
+      "greek_alphabet": "Ι ι",
+      "turkish_alphabet": "İ i",
+      "russian_alphabet": "И и",
+      "ipa": "[ i ]",
+      "example": "τοςπ ι τοπον, tosp i topon, тосп и топон"
+    },
+    {
+      "greek_alphabet": "Κ κ",
+      "turkish_alphabet": "K k",
+      "russian_alphabet": "К к",
+      "ipa": "[ k ]",
+      "example": "κ αλατζεμαν, k alaceman, к алачеман"
+    },
+    {
+      "greek_alphabet": "Λ λ",
+      "turkish_alphabet": "L l",
+      "russian_alphabet": "Л л",
+      "ipa": "[ l ]",
+      "example": "λ αλια, l aliya, л алиа"
+    },
+    {
+      "greek_alphabet": "Μ μ",
+      "turkish_alphabet": "M m",
+      "russian_alphabet": "М м",
+      "ipa": "[ m ]",
+      "example": "μ ανα, m ana, м ана"
+    },
+    {
+      "greek_alphabet": "Ν ν",
+      "turkish_alphabet": "N n",
+      "russian_alphabet": "Н н",
+      "ipa": "[ n ]",
+      "example": "ολιγο ν , oliğo n , олиго н"
+    },
+    {
+      "greek_alphabet": "Ο ο",
+      "turkish_alphabet": "Ο ο",
+      "russian_alphabet": "О о",
+      "ipa": "[ o ]",
+      "example": "τεμετερ ο ν, temeter o n, теметер о н"
+    },
+    {
+      "greek_alphabet": "Π π",
+      "turkish_alphabet": "P p",
+      "russian_alphabet": "П п",
+      "ipa": "[ p ]",
+      "example": "εγα π εςα, eğa p esa, ега п еса"
+    },
+    {
+      "greek_alphabet": "Ρ ρ",
+      "turkish_alphabet": "R r",
+      "russian_alphabet": "Р р",
+      "ipa": "[ ɾ ]",
+      "example": "ρ ομεικα, r omeyika, р омейка"
+    },
+    {
+      "greek_alphabet": "Σ ς",
+      "turkish_alphabet": "S s",
+      "russian_alphabet": "С с",
+      "ipa": "[ s ]",
+      "example": "καλατζεπ ς ον, kalacep s on, калачеп с он"
+    },
+    {
+      "greek_alphabet": "ΣΣ ςς",
+      "turkish_alphabet": "Ş ş",
+      "russian_alphabet": "Ш ш",
+      "ipa": "[ ʃ ]",
+      "example": "ςς ερι, ş eri, ш ери"
+    },
+    {
+      "greek_alphabet": "Τ τ",
+      "turkish_alphabet": "T t",
+      "russian_alphabet": "Т т",
+      "ipa": "[ t ]",
+      "example": "νος τ ιμεςα, nos t imesa, нос т имеса"
+    },
+    {
+      "greek_alphabet": "ΤΖ τζ",
+      "turkish_alphabet": "C c",
+      "russian_alphabet": "Ч ч",
+      "ipa": "[ dʒ ]",
+      "example": "καλα τζ εμαν, kala c eman, кала ч еман"
+    },
+    {
+      "greek_alphabet": "ΤΣ τς",
+      "turkish_alphabet": "Ç ç",
+      "russian_alphabet": "Ц ц",
+      "ipa": "[ tʃ ]",
+      "example": "μανι τς α, mani ç a, мани ц а"
+    },
+    {
+      "greek_alphabet": "Υ υ",
+      "turkish_alphabet": "U u",
+      "russian_alphabet": "У у",
+      "ipa": "[ u ]",
+      "example": "ν υ ς, n u s, н у с"
+    },
+    {
+      "greek_alphabet": "Φ φ",
+      "turkish_alphabet": "F f",
+      "russian_alphabet": "Ф ф",
+      "ipa": "[ f ]",
+      "example": "εμορ φ α, emor f a, эмор ф а"
+    },
+    {
+      "greek_alphabet": "Χ χ",
+      "turkish_alphabet": "H, KH (sert H)",
+      "russian_alphabet": "Х х",
+      "ipa": "[ x ]",
+      "example": "χ αςον, h ason, х асон"
+    }
+  ],
+  "meta": {
+    "title": "Αλφάβητο της ποντιακής διαλέκτου - Free Download",
+    "description": "Αντιστοιχία του φωνητικού (ελληνικού) αλφαβήτου της ποντιακής διαλέκτου με το τουρκικό και το ρωσικό αλφάβητο, με το ΔΦΑ (IPA) και παραδείγματα. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Αλφάβητο της ποντιακής διαλέκτου | ListBase",
+    "seo_description": "Download Αλφάβητο της ποντιακής διαλέκτου — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/%CE%A0%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE_%CE%B4%CE%B9%CE%AC%CE%BB%CE%B5%CE%BA%CF%84%CE%BF%CF%82"
+    ]
+  }
+}

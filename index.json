@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-24T02:26:36.324Z",
-  "total_datasets": 602,
-  "total_records": 208604,
+  "generated": "2026-12-24T02:26:44.576Z",
+  "total_datasets": 603,
+  "total_records": 208628,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -6868,6 +6868,32 @@
         "xlsx": {
           "name": "el-mathites-xenes-glosses-ana-vathmida_EL.xlsx",
           "size": 9076
+        }
+      }
+    },
+    {
+      "id": "el-pontiaki-dialektos-alfavito",
+      "name": "Αλφάβητο της ποντιακής διαλέκτου",
+      "category": "language",
+      "record_count": 24,
+      "columns": [
+        "greek_alphabet",
+        "turkish_alphabet",
+        "russian_alphabet",
+        "ipa",
+        "example"
+      ],
+      "source": "https://el.wikipedia.org/wiki/%CE%A0%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE_%CE%B4%CE%B9%CE%AC%CE%BB%CE%B5%CE%BA%CF%84%CE%BF%CF%82",
+      "updated": "2026-12",
+      "size": 7190,
+      "files": {
+        "csv": {
+          "name": "el-pontiaki-dialektos-alfavito_EL.csv",
+          "size": 1962
+        },
+        "xlsx": {
+          "name": "el-pontiaki-dialektos-alfavito_EL.xlsx",
+          "size": 8381
         }
       }
     },
