@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-23T02:32:02.904Z",
-  "total_datasets": 600,
-  "total_records": 208515,
+  "generated": "2026-12-24T02:26:26.745Z",
+  "total_datasets": 601,
+  "total_records": 208578,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -6041,6 +6041,30 @@
         "xlsx": {
           "name": "el-farmakeia_EL.xlsx",
           "size": 93714
+        }
+      }
+    },
+    {
+      "id": "el-iamatikes-piges",
+      "name": "Ιαματικές πηγές της Ελλάδας",
+      "category": "health",
+      "record_count": 63,
+      "columns": [
+        "name",
+        "prefecture",
+        "region"
+      ],
+      "source": "https://el.wikipedia.org/wiki/%CE%99%CE%B1%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AD%CF%82_%CF%80%CE%B7%CE%B3%CE%AD%CF%82_%CF%84%CE%B7%CF%82_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1%CF%82",
+      "updated": "2026-12",
+      "size": 12928,
+      "files": {
+        "csv": {
+          "name": "el-iamatikes-piges_EL.csv",
+          "size": 6865
+        },
+        "xlsx": {
+          "name": "el-iamatikes-piges_EL.xlsx",
+          "size": 9076
         }
       }
     },
