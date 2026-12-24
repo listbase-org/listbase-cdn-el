@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-24T02:26:26.745Z",
-  "total_datasets": 601,
-  "total_records": 208578,
+  "generated": "2026-12-24T02:26:36.324Z",
+  "total_datasets": 602,
+  "total_records": 208604,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -2852,6 +2852,29 @@
         "xlsx": {
           "name": "el-ekpompes-aerion-thermokipiou-ana-tomea_EL.xlsx",
           "size": 9261
+        }
+      }
+    },
+    {
+      "id": "el-episkepsima-spilaia",
+      "name": "Επισκέψιμα σπήλαια στην Ελλάδα",
+      "category": "environment",
+      "record_count": 26,
+      "columns": [
+        "name",
+        "location"
+      ],
+      "source": "https://el.wikipedia.org/wiki/%CE%95%CF%80%CE%B9%CF%83%CE%BA%CE%AD%CF%88%CE%B9%CE%BC%CE%B1_%CF%83%CF%80%CE%AE%CE%BB%CE%B1%CE%B9%CE%B1_%CF%83%CF%84%CE%B7%CE%BD_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1",
+      "updated": "2026-12",
+      "size": 4929,
+      "files": {
+        "csv": {
+          "name": "el-episkepsima-spilaia_EL.csv",
+          "size": 1689
+        },
+        "xlsx": {
+          "name": "el-episkepsima-spilaia_EL.xlsx",
+          "size": 7647
         }
       }
     },

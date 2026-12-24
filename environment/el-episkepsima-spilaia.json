@@ -1,0 +1,140 @@
+{
+  "id": "el-episkepsima-spilaia",
+  "name": "Επισκέψιμα σπήλαια στην Ελλάδα",
+  "title": "Επισκέψιμα σπήλαια στην Ελλάδα",
+  "description": "Κατάλογος επισκέψιμων (τουριστικών) σπηλαίων και τεχνητών εγκοίλων στην Ελλάδα, με την τοποθεσία τους.",
+  "category": "environment",
+  "source": "https://el.wikipedia.org/wiki/%CE%95%CF%80%CE%B9%CF%83%CE%BA%CE%AD%CF%88%CE%B9%CE%BC%CE%B1_%CF%83%CF%80%CE%AE%CE%BB%CE%B1%CE%B9%CE%B1_%CF%83%CF%84%CE%B7%CE%BD_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1",
+  "source_url": "https://el.wikipedia.org/wiki/%CE%95%CF%80%CE%B9%CF%83%CE%BA%CE%AD%CF%88%CE%B9%CE%BC%CE%B1_%CF%83%CF%80%CE%AE%CE%BB%CE%B1%CE%B9%CE%B1_%CF%83%CF%84%CE%B7%CE%BD_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Γεροντόσπηλιος",
+      "location": "Μελιδόνι Ρεθύμνου"
+    },
+    {
+      "name": "Δικταίο Άντρο",
+      "location": "Λασίθι"
+    },
+    {
+      "name": "Ιδαίον Άντρον",
+      "location": "Οροπέδιο Νίδας, Ρέθυμνο"
+    },
+    {
+      "name": "Κατακόμβες Μήλου",
+      "location": "Μήλος"
+    },
+    {
+      "name": "Λιμνοσπήλαιο Μελισσάνης",
+      "location": "Σάμη Κεφαλονιάς"
+    },
+    {
+      "name": "Σπήλαιο Αγίας Σοφίας Μυλοπόταμος",
+      "location": "Κύθηρα"
+    },
+    {
+      "name": "Σπήλαιο Αγίου Ανδρέα Καστανιάς",
+      "location": "Λακωνία"
+    },
+    {
+      "name": "Σπήλαιο Αγίου Γάλακτος",
+      "location": "Χίος"
+    },
+    {
+      "name": "Σπήλαιο Αγίου Γεωργίου",
+      "location": "Κιλκίς"
+    },
+    {
+      "name": "Σπήλαιο Αγγίτη",
+      "location": "Προσοτσάνη Δράμας"
+    },
+    {
+      "name": "Σπήλαιο Αλιστράτης",
+      "location": "Σέρρες"
+    },
+    {
+      "name": "Σπηλαιοπάρκο Αλμωπίας",
+      "location": "Αριδαία"
+    },
+    {
+      "name": "Σπήλαιο Ανεμότρυπα",
+      "location": "Πραμάντα Ιωαννίνων"
+    },
+    {
+      "name": "Σπήλαιο της Αντιπάρου",
+      "location": "Αντίπαρος"
+    },
+    {
+      "name": "Σπήλαιο Γλυφάδα Διρού",
+      "location": "Λακωνία"
+    },
+    {
+      "name": "Σπηλιά του Δράκου",
+      "location": "Καστοριά"
+    },
+    {
+      "name": "Σπήλαιο Δρογκαράτη",
+      "location": "Σάμη Κεφαλονιάς"
+    },
+    {
+      "name": "Σπήλαιο Καστανιάς",
+      "location": "Άγιος Ανδρέας, Καστανιά"
+    },
+    {
+      "name": "Σπήλαιο Καταρρακτών Έδεσσας",
+      "location": "Έδεσσα"
+    },
+    {
+      "name": "Σπήλαιο των Λιμνών",
+      "location": "Καστριά Αχαΐας"
+    },
+    {
+      "name": "Σπήλαιο Μιλάτου",
+      "location": "Μελιδόνι, Λασίθι"
+    },
+    {
+      "name": "Σπήλαιο των Ολύμπων",
+      "location": "Χίος"
+    },
+    {
+      "name": "Σπήλαιο Κουτούκι",
+      "location": "Αττική"
+    },
+    {
+      "name": "Σπήλαιο Περάματος",
+      "location": "Ιωάννινα"
+    },
+    {
+      "name": "Σπήλαιο Πετραλώνων",
+      "location": "Χαλκιδική"
+    },
+    {
+      "name": "Σπήλαιο Σφενδόνη Ζωνιανών",
+      "location": "Ζωνιανά Ρεθύμνου"
+    }
+  ],
+  "meta": {
+    "title": "Επισκέψιμα σπήλαια στην Ελλάδα - Free Download",
+    "description": "Κατάλογος επισκέψιμων (τουριστικών) σπηλαίων και τεχνητών εγκοίλων στην Ελλάδα, με την τοποθεσία τους. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Επισκέψιμα σπήλαια στην Ελλάδα | ListBase",
+    "seo_description": "Download Επισκέψιμα σπήλαια στην Ελλάδα — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/%CE%95%CF%80%CE%B9%CF%83%CE%BA%CE%AD%CF%88%CE%B9%CE%BC%CE%B1_%CF%83%CF%80%CE%AE%CE%BB%CE%B1%CE%B9%CE%B1_%CF%83%CF%84%CE%B7%CE%BD_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1"
+    ]
+  }
+}
