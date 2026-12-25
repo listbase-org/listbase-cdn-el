@@ -1,0 +1,338 @@
+{
+  "id": "el-mones-kyprou",
+  "name": "Ιερές Μονές της Κύπρου",
+  "title": "Ιερές Μονές της Κύπρου",
+  "description": "Κατάλογος των ιερών μονών της Εκκλησίας της Κύπρου ανά μητρόπολη, με τον αριθμό μοναχών ή μοναζουσών όπου αναφέρεται.",
+  "category": "tourism",
+  "source": "https://el.wikipedia.org/wiki/Κατάλογος_μονών_της_Κύπρου",
+  "source_url": "https://el.wikipedia.org/wiki/Κατάλογος_μονών_της_Κύπρου",
+  "updated": "2026-12",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "monastery",
+      "label": "Monastery",
+      "type": "string"
+    },
+    {
+      "key": "monastics_count",
+      "label": "Monastics Count",
+      "type": "number"
+    },
+    {
+      "key": "monastics_type",
+      "label": "Monastics Type",
+      "type": "string"
+    },
+    {
+      "key": "jurisdiction",
+      "label": "Jurisdiction",
+      "type": "string"
+    },
+    {
+      "key": "sub_jurisdiction",
+      "label": "Sub Jurisdiction",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "monastery": "ΙΕΡΑ ΜΟΝΗ ΣΤΑΥΡΟΒΟΥΝΙΟΥ",
+      "monastics_count": "28",
+      "monastics_type": "μοναχοί",
+      "jurisdiction": "Ιερά Μητρόπολη Κιτίου",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "ΙΕΡΑ ΜΟΝΗ ΑΓΙΟΥ ΓΕΩΡΓΙΟΥ ΜΑΥΡΟΒΟΥΝΙΩΤΗ",
+      "monastics_count": "6",
+      "monastics_type": "μοναχοί",
+      "jurisdiction": "Ιερά Μητρόπολη Κιτίου",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "ΙΕΡΑ ΜΟΝΗ ΑΓΙΑΣ ΜΑΡΙΝΗΣ ΚΑΙ ΑΓΙΟΥ ΡΑΦΑΗΛ ΞΥΛΟΤΥΜΠΟΥ",
+      "monastics_count": "7",
+      "monastics_type": "μοναχές",
+      "jurisdiction": "Ιερά Μητρόπολη Κιτίου",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "ΙΕΡΑ ΜΟΝΗ ΠΑΝΑΓΙΑΣ ΡΟΔΟΝ ΤΟ ΑΜΑΡΑΝΤΟΝ ΤΡΟΥΛΛΟΙ",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ιερά Μητρόπολη Κιτίου",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "Ιερά Μονή Χρυσορροϊατίσσης",
+      "monastics_count": "5",
+      "monastics_type": "μοναχοί",
+      "jurisdiction": "Ιερά Μητρόπολη Πάφου",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "Ιερά Μονή Τροοδιτίσσης",
+      "monastics_count": "11",
+      "monastics_type": "μοναχοί",
+      "jurisdiction": "Ιερά Μητρόπολη Πάφου",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "Ιερά Μονή Τιμίου Σταυρού Μίνθης",
+      "monastics_count": "1",
+      "monastics_type": "μοναχοί",
+      "jurisdiction": "Ιερά Μητρόπολη Πάφου",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας Σαλαμιωτίσσης",
+      "monastics_count": "3",
+      "monastics_type": "μοναχές",
+      "jurisdiction": "Ιερά Μητρόπολη Πάφου",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας του Κύκκου",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Σταυροπηγιακές Μονές",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας του Μαχαιρά",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Σταυροπηγιακές Μονές",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίου Νεοφύτου",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Σταυροπηγιακές Μονές",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "Ιερά Μονή Αποστόλου Βαρνάβα (κατεχόμενη)",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Σταυροπηγιακές Μονές",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας Καθάρων (κατεχόμενη)",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Σταυροπηγιακές Μονές",
+      "sub_jurisdiction": ""
+    },
+    {
+      "monastery": "Ιερά Μονή Αποστόλου Ανδρέα",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Αρχιεπισκοπής Κύπρου"
+    },
+    {
+      "monastery": "Ιερά Μονή Αρχαγγέλου Μιχαήλ",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Αρχιεπισκοπής Κύπρου"
+    },
+    {
+      "monastery": "Ιερά Μονή της Θεοτόκου",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Αρχιεπισκοπής Κύπρου"
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας Τρικουκκιώτισσας",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Αρχιεπισκοπής Κύπρου"
+    },
+    {
+      "monastery": "Ιερά Μονή Τιμίου Προδρόμου Μέσα Ποταμού",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Λεμεσού"
+    },
+    {
+      "monastery": "Ιερά Μονή Συμβούλου Χριστού",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Λεμεσού"
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίου Γεωργίου Αλαμάνου",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Λεμεσού"
+    },
+    {
+      "monastery": "Ιερά Μονή Ζωοδόχου Πηγής - Παναγίας Γλωσσά",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Λεμεσού"
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας Σφαλαγγιωτίσσης",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Λεμεσού"
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίου Νικολάου Γάτων",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Λεμεσού"
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας Αμασγούς",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Λεμεσού"
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας Αμιρούς",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Λεμεσού"
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίου Νικολάου Ορούντας",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Μόρφου"
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίου Ιωάννη Λαμπαδιστή",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Μόρφου"
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας του Άρακα",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Μόρφου"
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας Ασίνου",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Μόρφου"
+    },
+    {
+      "monastery": "Ιερά Μονή Σταυρού Αγιασμάτη",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Μόρφου"
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας Ποδίθου",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Μόρφου"
+    },
+    {
+      "monastery": "Ιερό Ησυχαστήριο Οσίου Σεραφείμ του Σάρωφ",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Μόρφου"
+    },
+    {
+      "monastery": "Ιερά Μονή Παναγίας Χρυσοκουργαλιωτίσσης",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Μόρφου"
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίου Κενδέου",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Κωνσταντίας"
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίας Νάπας",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Κωνσταντίας"
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίου Ηρακλειδίου",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Ταμασού"
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίου Παντελεήμονος Αχεράς",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Ταμασού"
+    },
+    {
+      "monastery": "Ιερό Ησυχαστήριο Αγίου Ιωάννου Θεολόγου",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Ταμασού"
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίου Σπυρίδωνος",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Τριμυθούντος"
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίας Θέκλης",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Τριμυθούντος"
+    },
+    {
+      "monastery": "Ιερά Μονή Αγίου Μηνά",
+      "monastics_count": "",
+      "monastics_type": "",
+      "jurisdiction": "Ενοριακές Μονές",
+      "sub_jurisdiction": "Ιεράς Μητροπόλεως Τριμυθούντος"
+    }
+  ],
+  "meta": {
+    "title": "Ιερές Μονές της Κύπρου - Free Download",
+    "description": "Κατάλογος των ιερών μονών της Εκκλησίας της Κύπρου ανά μητρόπολη, με τον αριθμό μοναχών ή μοναζουσών όπου αναφέρεται. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ιερές Μονές της Κύπρου | ListBase",
+    "seo_description": "Download Ιερές Μονές της Κύπρου — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κατάλογος_μονών_της_Κύπρου"
+    ]
+  }
+}

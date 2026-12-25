@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-25T02:23:00.633Z",
-  "total_datasets": 605,
-  "total_records": 208871,
+  "generated": "2026-12-25T02:23:10.306Z",
+  "total_datasets": 606,
+  "total_records": 208912,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -16258,6 +16258,32 @@
         "xlsx": {
           "name": "el-dynamikotita-touristikon-katalymaton-ana-perifereia_EL.xlsx",
           "size": 14448
+        }
+      }
+    },
+    {
+      "id": "el-mones-kyprou",
+      "name": "Ιερές Μονές της Κύπρου",
+      "category": "tourism",
+      "record_count": 41,
+      "columns": [
+        "monastery",
+        "monastics_count",
+        "monastics_type",
+        "jurisdiction",
+        "sub_jurisdiction"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_μονών_της_Κύπρου",
+      "updated": "2026-12",
+      "size": 13257,
+      "files": {
+        "csv": {
+          "name": "el-mones-kyprou_EL.csv",
+          "size": 5884
+        },
+        "xlsx": {
+          "name": "el-mones-kyprou_EL.xlsx",
+          "size": 8584
         }
       }
     },
