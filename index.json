@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-25T02:22:51.241Z",
-  "total_datasets": 604,
-  "total_records": 208840,
+  "generated": "2026-12-25T02:23:00.633Z",
+  "total_datasets": 605,
+  "total_records": 208871,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -7126,6 +7126,30 @@
         "xlsx": {
           "name": "el-syntagmata-kai-anatheoriseis_EL.xlsx",
           "size": 8098
+        }
+      }
+    },
+    {
+      "id": "el-topoi-exorias",
+      "name": "Τόποι εξορίας στην Ελλάδα",
+      "category": "law",
+      "record_count": 31,
+      "columns": [
+        "place",
+        "details",
+        "group"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Τόποι_εξορίας_στην_Ελλάδα",
+      "updated": "2026-12",
+      "size": 8964,
+      "files": {
+        "csv": {
+          "name": "el-topoi-exorias_EL.csv",
+          "size": 5248
+        },
+        "xlsx": {
+          "name": "el-topoi-exorias_EL.xlsx",
+          "size": 8421
         }
       }
     },
