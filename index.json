@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-24T02:26:44.576Z",
-  "total_datasets": 603,
-  "total_records": 208628,
+  "generated": "2026-12-25T02:22:51.241Z",
+  "total_datasets": 604,
+  "total_records": 208840,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -14465,6 +14465,30 @@
         "xlsx": {
           "name": "el-makrytera-spilaia-elladas_EL.xlsx",
           "size": 7821
+        }
+      }
+    },
+    {
+      "id": "el-orykta-metalleion-lavriou",
+      "name": "Ορυκτά των μεταλλείων Λαυρίου",
+      "category": "science",
+      "record_count": 212,
+      "columns": [
+        "mineral",
+        "initial_letter",
+        "type_locality_lavrion"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_ορυκτών_των_μεταλλείων_Λαυρίου",
+      "updated": "2026-12",
+      "size": 27743,
+      "files": {
+        "csv": {
+          "name": "el-orykta-metalleion-lavriou_EL.csv",
+          "size": 7333
+        },
+        "xlsx": {
+          "name": "el-orykta-metalleion-lavriou_EL.xlsx",
+          "size": 11554
         }
       }
     },

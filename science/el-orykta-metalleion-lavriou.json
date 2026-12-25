@@ -1,0 +1,1101 @@
+{
+  "id": "el-orykta-metalleion-lavriou",
+  "name": "Ορυκτά των μεταλλείων Λαυρίου",
+  "title": "Ορυκτά των μεταλλείων Λαυρίου",
+  "description": "Κατάλογος των ορυκτών που ανευρίσκονται στα μεταλλεία του Λαυρίου, με επισήμανση όσων έχουν το Λαύριο ως θέση πρώτης εύρεσης (TL).",
+  "category": "science",
+  "source": "https://el.wikipedia.org/wiki/Κατάλογος_ορυκτών_των_μεταλλείων_Λαυρίου",
+  "source_url": "https://el.wikipedia.org/wiki/Κατάλογος_ορυκτών_των_μεταλλείων_Λαυρίου",
+  "updated": "2026-12",
+  "record_count": 212,
+  "columns": [
+    {
+      "key": "mineral",
+      "label": "Mineral",
+      "type": "string"
+    },
+    {
+      "key": "initial_letter",
+      "label": "Initial Letter",
+      "type": "string"
+    },
+    {
+      "key": "type_locality_lavrion",
+      "label": "Type Locality Lavrion",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "mineral": "Αγαρδίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αγγλεσίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αδαμίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αζουρίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αϊκινίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αιματίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ακαγκανεΐτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ακανθίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αλίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αλλοφανής",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αλοτριχίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αλουνογενής",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αμεσίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ανκερίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ανναβεργίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αντιμονίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αντλερίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αντορίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αουριχαλκίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αραγονίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αργιλιοκοπιαπίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Άργυρος (αυτοφυής)",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αργυροτετραεδρίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αρθουρίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αρσενικαντιμονίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αρσενικό (αυτοφυές)",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αρσενιοσιδηρίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αρσενολίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αρσενοπυρίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αρτινίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ασβεστίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ατακαμίτης",
+      "initial_letter": "Α",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Αττικαΐτης (TL)",
+      "initial_letter": "Α",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Βαλεντινίτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βαναδινίτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βαρύτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βιλλεμίτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βισμούθιο",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βολμπορθίτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βολταΐτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βοταλακίτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βουλανζερίτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βουλφενίτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βουρτσίτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βροσαντίτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Βρουκίτης",
+      "initial_letter": "Β",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Γαληνίτης",
+      "initial_letter": "Γ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Γερσδορφίτης",
+      "initial_letter": "Γ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Γεωργιαδεσίτης (TL)",
+      "initial_letter": "Γ",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Γιαροσίτης",
+      "initial_letter": "Γ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Γιββσίτης",
+      "initial_letter": "Γ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Γκετίτης",
+      "initial_letter": "Γ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Γκασπεΐτης",
+      "initial_letter": "Γ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Γκορνταΐτης",
+      "initial_letter": "Γ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Γλαυκοκερινίτης (TL)",
+      "initial_letter": "Γ",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Γουντγουαρντίτης",
+      "initial_letter": "Γ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Γρηνοκίτης (Γρηνουκίτης)",
+      "initial_letter": "Γ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Δεβιλλίνης",
+      "initial_letter": "Δ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Δεσκλοϊζίτης",
+      "initial_letter": "Δ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Διαμπολεΐτης",
+      "initial_letter": "Δ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Διαφορίτης",
+      "initial_letter": "Δ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Διγενίτης",
+      "initial_letter": "Δ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Διμορφίτης",
+      "initial_letter": "Δ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Διοψίδιος",
+      "initial_letter": "Δ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Δολομίτης",
+      "initial_letter": "Δ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Δυσκρασίτης",
+      "initial_letter": "Δ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Εξαϋδρίτης",
+      "initial_letter": "Ε",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Εναργίτης",
+      "initial_letter": "Ε",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ενδελλίτης",
+      "initial_letter": "Ε",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Επσομίτης",
+      "initial_letter": "Ε",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ερυθρίτης",
+      "initial_letter": "Ε",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Εταιρόλιθος",
+      "initial_letter": "Ε",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Εττρινγκίτης",
+      "initial_letter": "Ε",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ευχρωίτης",
+      "initial_letter": "Ε",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ζαλεσιίτης",
+      "initial_letter": "Ζ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ζεϊμπελυΐτης",
+      "initial_letter": "Ζ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ημιμορφίτης",
+      "initial_letter": "Η",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ηλιοφυλλίτης",
+      "initial_letter": "Η",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Θείο (αυτοφυές)",
+      "initial_letter": "Θ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Θορικοσίτης (TL)",
+      "initial_letter": "Θ",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Ινσνταλίτης",
+      "initial_letter": "Ι",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ινταλγκοΐτης",
+      "initial_letter": "Ι",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Καμαριζαΐτης (TL)",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Κανκίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Καπελλασίτης (TL)",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Καρμινίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κατσαροσίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κερουσίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κεττνερίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κιζερίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κινναβαρίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κιρκιίτης (TL)",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Κλαρινγκμπουλίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κοβελλίνης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κονιχαλκίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κοπιαπίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κοστοβίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κοτουννίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κοριτνιγκίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κορνουαλίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κουβανίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κουμενγκεΐτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κρονκίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κρυπτομέλας",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κτενασίτης (TL)",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Κυανοτριχίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κυανοχρωίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Κυπρίτης",
+      "initial_letter": "Κ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Λαβενδουλάνης",
+      "initial_letter": "Λ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Λανγκίτης",
+      "initial_letter": "Λ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Λαντλοκίτης",
+      "initial_letter": "Λ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Λαυριονίτης (TL)",
+      "initial_letter": "Λ",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Λεγκραντίτης",
+      "initial_letter": "Λ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Λεπιδοκροκίτης",
+      "initial_letter": "Λ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Λιθάργυρος",
+      "initial_letter": "Λ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Λιναρίτης",
+      "initial_letter": "Λ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Λωρελίτης",
+      "initial_letter": "Λ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μαγνησίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μαγνητίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μαλαχίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μαρκασίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ματλοκίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μελαντερίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μεραϊτερίτης (ΤL)",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μιλλερίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μιμητίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μιξίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μολυβδολίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μόλυβδος",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μοντεπονίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μουιχοεκίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μπρουκίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Μπωνταντίτης",
+      "initial_letter": "Μ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ναμουβίτης",
+      "initial_letter": "Ν",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Νατρογλαυκοκερινίτης (TL)",
+      "initial_letter": "Ν",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Νεάλιθος (TL)",
+      "initial_letter": "Ν",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Νικελίνης",
+      "initial_letter": "Ν",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Νταντασίτης",
+      "initial_letter": "Ν",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Νταντσονίτης",
+      "initial_letter": "Ν",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ντρομπεσίτης (TL)",
+      "initial_letter": "Ν",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Ντελαφοσίτης",
+      "initial_letter": "Ν",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ολιβενίτης",
+      "initial_letter": "Ο",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ολλανδίτης",
+      "initial_letter": "Ο",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ορθοσερπιερίτης",
+      "initial_letter": "Ο",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Παραλαυριονίτης (TL)",
+      "initial_letter": "Π",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Πενφιλντίτης (TL)",
+      "initial_letter": "Π",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Περίτης",
+      "initial_letter": "Π",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Περκιλίτης",
+      "initial_letter": "Π",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Πλαττνερίτης",
+      "initial_letter": "Π",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Πρεϊσινγκερίτης ?",
+      "initial_letter": "Π",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Πυρολουσίτης",
+      "initial_letter": "Π",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Πυρομορφίτης",
+      "initial_letter": "Π",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Πυρροτίτης",
+      "initial_letter": "Π",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ραλστονίτης",
+      "initial_letter": "Ρ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ρεμερίτης",
+      "initial_letter": "Ρ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ροδοχρωσίτης",
+      "initial_letter": "Ρ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ρομανεσίτης",
+      "initial_letter": "Ρ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ροζασίτης",
+      "initial_letter": "Ρ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ρουζβελτίτης",
+      "initial_letter": "Ρ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ρουτίλιο",
+      "initial_letter": "Ρ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σαφφλορίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σανδαράχη (κίτρινη)",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σαπωνίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σεελίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σελιγκμαννίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σερπιερίτης (TL)",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Σενεβεξίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σιδεροτίλης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σιδηρίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σιδηροπυρίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σκοροδίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σκουλτενίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σμιθσονίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σουλενμπεργκίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σουμπνικοβίτης ?",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σπανγκολίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σιγκνετίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Στεργιουίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Συμπλησίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σφαιροκοβαλτίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Σφαλερίτης",
+      "initial_letter": "Σ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ταμαρουγκίτης",
+      "initial_letter": "Τ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Τενναντίτης",
+      "initial_letter": "Τ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Τενορίτης",
+      "initial_letter": "Τ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Τετραεδρίτης",
+      "initial_letter": "Τ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Τζεφερισίτης",
+      "initial_letter": "Τ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Υδροζινκίτης",
+      "initial_letter": "Υ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Υδροταλκίτης",
+      "initial_letter": "Υ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Φαρμακοσιδηρίτης",
+      "initial_letter": "Φ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Φιντλερίτης (TL)",
+      "initial_letter": "Φ",
+      "type_locality_lavrion": "TL"
+    },
+    {
+      "mineral": "Φθορίτης",
+      "initial_letter": "Φ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Φορνασίτης",
+      "initial_letter": "Φ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Φραϊμπεργκίτης",
+      "initial_letter": "Φ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Φραϊποντίτης",
+      "initial_letter": "Φ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Φωσγενίτης",
+      "initial_letter": "Φ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Χαλαζίας",
+      "initial_letter": "Χ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Χαλκανθίτης",
+      "initial_letter": "Χ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Χαλκοπυρίτης",
+      "initial_letter": "Χ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Χαλκός (αυτοφυής)",
+      "initial_letter": "Χ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Χαλκοφανίτης",
+      "initial_letter": "Χ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Χαουλεΐτης",
+      "initial_letter": "Χ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Χενεβιξίτης",
+      "initial_letter": "Χ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Χλωραργυρίτης",
+      "initial_letter": "Χ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Χονεσσίτης",
+      "initial_letter": "Χ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Χρυσόκολλα",
+      "initial_letter": "Χ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ψευδαργυρίτης",
+      "initial_letter": "Ψ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ψευδαργυραλουμινίτης",
+      "initial_letter": "Ψ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ψευδαργυρογουντγουαρντίτης",
+      "initial_letter": "Ψ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ψευδαργυρολιβινίτης",
+      "initial_letter": "Ψ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ψευδοβολεΐτης",
+      "initial_letter": "Ψ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ψιλομέλας",
+      "initial_letter": "Ψ",
+      "type_locality_lavrion": ""
+    },
+    {
+      "mineral": "Ωστενίτης (ορυκτό) (Αουστινίτης)",
+      "initial_letter": "Ω",
+      "type_locality_lavrion": ""
+    }
+  ],
+  "meta": {
+    "title": "Ορυκτά των μεταλλείων Λαυρίου - Free Download",
+    "description": "Κατάλογος των ορυκτών που ανευρίσκονται στα μεταλλεία του Λαυρίου, με επισήμανση όσων έχουν το Λαύριο ως θέση πρώτης εύρεσης (TL). Contains 212 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ορυκτά των μεταλλείων Λαυρίου | ListBase",
+    "seo_description": "Download Ορυκτά των μεταλλείων Λαυρίου — 212 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 212 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κατάλογος_ορυκτών_των_μεταλλείων_Λαυρίου"
+    ]
+  }
+}
