@@ -1,0 +1,100 @@
+{
+  "id": "el-ote-syndromites-ana-etos",
+  "name": "Συνδρομητές ΟΤΕ (σταθερή, κινητή, τηλεόραση) ανά έτος",
+  "title": "Συνδρομητές ΟΤΕ (σταθερή, κινητή, τηλεόραση) ανά έτος",
+  "description": "Αριθμός συνδρομητών του Ομίλου ΟΤΕ στη σταθερή τηλεφωνία, την κινητή τηλεφωνία και την τηλεόραση ανά έτος (2015–2023), σύμφωνα με τα οικονομικά στοιχεία της ελληνικής Βικιπαίδειας.",
+  "category": "tech",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "syndromites_statheris",
+      "label": "Syndromites Statheris",
+      "type": "number"
+    },
+    {
+      "key": "syndromites_kinitis",
+      "label": "Syndromites Kinitis",
+      "type": "number"
+    },
+    {
+      "key": "syndromites_tileorasis",
+      "label": "Syndromites Tileorasis",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "etos": "2015",
+      "syndromites_statheris": 2698912,
+      "syndromites_kinitis": 7398986,
+      "syndromites_tileorasis": 446499
+    },
+    {
+      "etos": "2016",
+      "syndromites_statheris": 2667886,
+      "syndromites_kinitis": 7709564,
+      "syndromites_tileorasis": 502696
+    },
+    {
+      "etos": "2017",
+      "syndromites_statheris": 2639132,
+      "syndromites_kinitis": 7981236,
+      "syndromites_tileorasis": 524770
+    },
+    {
+      "etos": "2018",
+      "syndromites_statheris": 2650995,
+      "syndromites_kinitis": 7905021,
+      "syndromites_tileorasis": 541907
+    },
+    {
+      "etos": "2019",
+      "syndromites_statheris": 2646139,
+      "syndromites_kinitis": 7395378,
+      "syndromites_tileorasis": 554986
+    },
+    {
+      "etos": "2020",
+      "syndromites_statheris": 2683750,
+      "syndromites_kinitis": 6958767,
+      "syndromites_tileorasis": 575282
+    },
+    {
+      "etos": "2021",
+      "syndromites_statheris": 2715939,
+      "syndromites_kinitis": 7098290,
+      "syndromites_tileorasis": 624195
+    },
+    {
+      "etos": "2022",
+      "syndromites_statheris": 2701453,
+      "syndromites_kinitis": 7370105,
+      "syndromites_tileorasis": 642687
+    },
+    {
+      "etos": "2023",
+      "syndromites_statheris": 2692630,
+      "syndromites_kinitis": 7168214,
+      "syndromites_tileorasis": 678301
+    }
+  ],
+  "meta": {
+    "title": "Συνδρομητές ΟΤΕ (σταθερή, κινητή, τηλεόραση) ανά έτος - Free Download",
+    "description": "Αριθμός συνδρομητών του Ομίλου ΟΤΕ στη σταθερή τηλεφωνία, την κινητή τηλεφωνία και την τηλεόραση ανά έτος (2015–2023), σύμφωνα με τα οικονομικά στοιχεία της ελληνικής Βικιπαίδειας. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Συνδρομητές ΟΤΕ (σταθερή, κινητή, τηλεόραση) ανά έτος | ListBase",
+    "seo_description": "Download Συνδρομητές ΟΤΕ (σταθερή, κινητή, τηλεόραση) ανά έτος — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

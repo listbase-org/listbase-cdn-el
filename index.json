@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-26T02:53:38.296Z",
-  "total_datasets": 608,
-  "total_records": 209090,
+  "generated": "2026-12-26T02:53:47.222Z",
+  "total_datasets": 609,
+  "total_records": 209099,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -15481,6 +15481,31 @@
         "xlsx": {
           "name": "el-kinitti-tilefonia-kai-diadiktyo-ana-etos_EL.xlsx",
           "size": 7856
+        }
+      }
+    },
+    {
+      "id": "el-ote-syndromites-ana-etos",
+      "name": "Συνδρομητές ΟΤΕ (σταθερή, κινητή, τηλεόραση) ανά έτος",
+      "category": "tech",
+      "record_count": 9,
+      "columns": [
+        "etos",
+        "syndromites_statheris",
+        "syndromites_kinitis",
+        "syndromites_tileorasis"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3569,
+      "files": {
+        "csv": {
+          "name": "el-ote-syndromites-ana-etos_EL.csv",
+          "size": 404
+        },
+        "xlsx": {
+          "name": "el-ote-syndromites-ana-etos_EL.xlsx",
+          "size": 7049
         }
       }
     },
