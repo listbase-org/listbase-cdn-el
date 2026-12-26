@@ -1,0 +1,681 @@
+{
+  "id": "el-giorgos-ntalaras-prosopikoi-diskoi",
+  "name": "Δισκογραφία Γιώργου Νταλάρα: προσωπικοί δίσκοι",
+  "title": "Δισκογραφία Γιώργου Νταλάρα: προσωπικοί δίσκοι",
+  "description": "Οι προσωπικοί δίσκοι του Γιώργου Νταλάρα από το 1969 έως το 2025, με έτος κυκλοφορίας, τίτλο, είδος, δισκογραφική εταιρεία και αριθμό καταλόγου.",
+  "category": "music",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 90,
+  "columns": [
+    {
+      "key": "etos",
+      "label": "Etos",
+      "type": "number"
+    },
+    {
+      "key": "titlos",
+      "label": "Titlos",
+      "type": "string"
+    },
+    {
+      "key": "eidos",
+      "label": "Eidos",
+      "type": "string"
+    },
+    {
+      "key": "etaireia",
+      "label": "Etaireia",
+      "type": "string"
+    },
+    {
+      "key": "arithmos_katalogou",
+      "label": "Arithmos Katalogou",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "etos": "1969",
+      "titlos": "Γιώργος Νταλάρας",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 106"
+    },
+    {
+      "etos": "1970",
+      "titlos": "Να 'τανε το 21",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 118"
+    },
+    {
+      "etos": "1971",
+      "titlos": "Ο Γ. Νταλάρας τραγουδά Απόστολο Καλδάρα",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 133"
+    },
+    {
+      "etos": "1971",
+      "titlos": "Όταν ανθίζουν πασχαλιές",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 137"
+    },
+    {
+      "etos": "1971",
+      "titlos": "Ο μέτοικος",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 143"
+    },
+    {
+      "etos": "1972",
+      "titlos": "Μικρά Ασία",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 154"
+    },
+    {
+      "etos": "1973",
+      "titlos": "Ηλιοσκόπιο",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 169"
+    },
+    {
+      "etos": "1973",
+      "titlos": "Βυζαντινός Εσπερινός",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 178"
+    },
+    {
+      "etos": "1974",
+      "titlos": "18 λιανοτράγουδα της πικρής πατρίδας",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 192"
+    },
+    {
+      "etos": "1974",
+      "titlos": "Μικρές πολιτείες",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 210"
+    },
+    {
+      "etos": "1975",
+      "titlos": "Στα ψηλά τα παραθύρια",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 239"
+    },
+    {
+      "etos": "1975",
+      "titlos": "50 χρόνια ρεμπέτικο τραγούδι",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 248/249"
+    },
+    {
+      "etos": "1976",
+      "titlos": "Τα τραγούδια μας",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 279"
+    },
+    {
+      "etos": "1978",
+      "titlos": "Οι Μάηδες οι ήλιοι μου",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 328/329"
+    },
+    {
+      "etos": "1979",
+      "titlos": "Σεργιάνι στον κόσμο",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 350"
+    },
+    {
+      "etos": "1980",
+      "titlos": "Τα ρεμπέτικα της Κατοχής",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 391"
+    },
+    {
+      "etos": "1981",
+      "titlos": "Ραντάρ",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 409"
+    },
+    {
+      "etos": "1982",
+      "titlos": "Θέλω να τα πω",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 433"
+    },
+    {
+      "etos": "1983",
+      "titlos": "Τα τραγούδια μου",
+      "eidos": "Live",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 461/462"
+    },
+    {
+      "etos": "1983",
+      "titlos": "Ο τραγουδιστής",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 482"
+    },
+    {
+      "etos": "1984",
+      "titlos": "Καλημέρα κυρία Λύδια",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 556"
+    },
+    {
+      "etos": "1985",
+      "titlos": "Άπονα μάτια",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 581"
+    },
+    {
+      "etos": "1986",
+      "titlos": "Ζωντανή ηχογράφηση από το Περοκέ",
+      "eidos": "Live",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "Maxi Single 3501"
+    },
+    {
+      "etos": "1986",
+      "titlos": "Τρελοί και άγγελοι",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 624"
+    },
+    {
+      "etos": "1987",
+      "titlos": "Ζωντανές ηχογραφήσεις",
+      "eidos": "Live",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 651"
+    },
+    {
+      "etos": "1987",
+      "titlos": "Live recordings",
+      "eidos": "Live",
+      "etaireia": "RCA/BMG",
+      "arithmos_katalogou": "70096"
+    },
+    {
+      "etos": "1987",
+      "titlos": "Latin",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 671/672"
+    },
+    {
+      "etos": "1988",
+      "titlos": "Σταύρος Ξαρχάκος - Συναυλία",
+      "eidos": "Live",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 712/713"
+    },
+    {
+      "etos": "1988",
+      "titlos": "Το ελληνικό πρόσωπο του Γιώργου Νταλάρα",
+      "eidos": "Live",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "007 - ΣΕΙΡΙΟΣ, 88001"
+    },
+    {
+      "etos": "1988",
+      "titlos": "Το Άξιον Εστί",
+      "eidos": "Live",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 735/736"
+    },
+    {
+      "etos": "1989",
+      "titlos": "Misa Criolla",
+      "eidos": "Live",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 779"
+    },
+    {
+      "etos": "1989",
+      "titlos": "Μη μιλάς κινδυνεύει η Ελλάς",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 832"
+    },
+    {
+      "etos": "1991",
+      "titlos": "Ζωντανή ηχογράφηση στο Αττικόν",
+      "eidos": "Live",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 923/924"
+    },
+    {
+      "etos": "1991",
+      "titlos": "Ες Γην εναλίαν Κύπρον",
+      "eidos": "Studio",
+      "etaireia": "MINOS",
+      "arithmos_katalogou": "MSM 960"
+    },
+    {
+      "etos": "1991",
+      "titlos": "Τα κατά Μάρκον",
+      "eidos": "Studio",
+      "etaireia": "ΜΙΝΟΣ",
+      "arithmos_katalogou": "MSM 965"
+    },
+    {
+      "etos": "1992",
+      "titlos": "Υπάρχει λόγος",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "MSM 1011"
+    },
+    {
+      "etos": "1992",
+      "titlos": "Συγγνώμη για την άμυνα",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 4 78806 1 2"
+    },
+    {
+      "etos": "1993",
+      "titlos": "Βαμμένα κόκκινα μαλλιά",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 4 78809 2 6"
+    },
+    {
+      "etos": "1993",
+      "titlos": "Για τα τραγούδια κι εγώ φταίω",
+      "eidos": "Συλλογή / Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 4 80082 2 0"
+    },
+    {
+      "etos": "1994",
+      "titlos": "Των αθανάτων",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 4 80429 2 7"
+    },
+    {
+      "etos": "1994",
+      "titlos": "Καλώς τους!",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 4 80439 2 4"
+    },
+    {
+      "etos": "1995",
+      "titlos": "Αφιέρωμα στο Μίκη Θεοδωράκη",
+      "eidos": "Live",
+      "etaireia": "EMI Classics",
+      "arithmos_katalogou": "7243 5 56130 2 8"
+    },
+    {
+      "etos": "1996",
+      "titlos": "Μεθυσμένα τραγούδια",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 8 38232 1 5"
+    },
+    {
+      "etos": "1996",
+      "titlos": "Νυχτερινός περίπατος στην Ιερά Οδό",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 8 69013 2 3"
+    },
+    {
+      "etos": "1997",
+      "titlos": "Ζωντανή ηχογράφηση στην Ιερά Οδό",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 8 57581 2 6"
+    },
+    {
+      "etos": "1997",
+      "titlos": "Θεσσαλονίκη-Γιάννενα με δυο παπούτσια πάνινα",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 4 93587 2 0"
+    },
+    {
+      "etos": "1998",
+      "titlos": "Ύμνοι αγγέλων σε ρυθμούς ανθρώπων",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 4 94686 2 7"
+    },
+    {
+      "etos": "1998",
+      "titlos": "Γ.Νταλάρας & Μ.Φραγκούλης στην Ιερά Οδό (CD single)",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 8 85883 2 4"
+    },
+    {
+      "etos": "1998",
+      "titlos": "Φωνή πατρίδας",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 4 98379 2 6"
+    },
+    {
+      "etos": "1998",
+      "titlos": "Live & Unplugged",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI / TROPICAL",
+      "arithmos_katalogou": "7243 4 96054 2 8"
+    },
+    {
+      "etos": "1998",
+      "titlos": "Ζωντανή ηχογράφηση στην Ιερά Οδό ΙΙ",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 4 98022 2 3"
+    },
+    {
+      "etos": "1999",
+      "titlos": "George Dalaras & The Israel Philarmonic Orchestra",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 4 99393 2 5"
+    },
+    {
+      "etos": "2000",
+      "titlos": "Θα 'ρθω να σε βρω (CD single)",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 8 88863 2 1"
+    },
+    {
+      "etos": "2001",
+      "titlos": "Ό,τι κι αν πω δε σε ξεχνώ (CD single)",
+      "eidos": "Studio",
+      "etaireia": "ΟΜΜΑ",
+      "arithmos_katalogou": "IFPI LD33"
+    },
+    {
+      "etos": "2001",
+      "titlos": "Η άσφαλτος που τρέχει",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 5 33065 2 6"
+    },
+    {
+      "etos": "2002",
+      "titlos": "Από καρδιάς - Ζωντανή ηχογράφηση στον Ζυγό",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "724354088025 - 724354088124"
+    },
+    {
+      "etos": "2003",
+      "titlos": "Γ.Νταλάρας & Emma Shapplin - Ζωντανή ηχογράφηση στο Ωδείο Ηρώδου του Αττικού (CD single)",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI / ΔΟΛ",
+      "arithmos_katalogou": "IFPI K5 B-1107"
+    },
+    {
+      "etos": "2003",
+      "titlos": "Γ.Νταλάρας & Μαρινέλλα - Μαζί",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "7243 5 83883 2 9"
+    },
+    {
+      "etos": "2003",
+      "titlos": "Αφιέρωμα στο Μάρκο Βαμβακάρη",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI / Parlophone",
+      "arithmos_katalogou": "7243 590015 2 4-5"
+    },
+    {
+      "etos": "2004",
+      "titlos": "Αφιέρωμα στο Βασίλη Τσιτσάνη - Ο,τι κι αν πω δεν σε ξεχνώ",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI / Parlophone",
+      "arithmos_katalogou": "7243598191 28-29 - 7243598241 23"
+    },
+    {
+      "etos": "2004",
+      "titlos": "Στα τραγούδια που σου γράφω",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI / Parlophone",
+      "arithmos_katalogou": "7243 563315 2 5"
+    },
+    {
+      "etos": "2005",
+      "titlos": "Στα τραγούδια που σου γράφω [επανέκδοση]",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI / Parlophone",
+      "arithmos_katalogou": "0946 3482872 7"
+    },
+    {
+      "etos": "2005",
+      "titlos": "Όχι δεν είναι χίμαιρα (CD single)",
+      "eidos": "Studio",
+      "etaireia": "ΕΛΕΥΘΕΡΟΤΥΠΙΑ",
+      "arithmos_katalogou": "IFPI LD34"
+    },
+    {
+      "etos": "2005",
+      "titlos": "Μεσόγειος - 30ος - 40ος Παράλληλος",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI / Parlophone",
+      "arithmos_katalogou": "0946 351525 2 4"
+    },
+    {
+      "etos": "2006",
+      "titlos": "Έρημα χωριά",
+      "eidos": "Studio",
+      "etaireia": "UNIVERSAL / Mercury",
+      "arithmos_katalogou": "06025 1700080 3"
+    },
+    {
+      "etos": "2006",
+      "titlos": "Ρωμιοσύνη - Άξιον Εστί",
+      "eidos": "Live",
+      "etaireia": "UNIVERSAL / Mercury",
+      "arithmos_katalogou": "06025 1720948 8"
+    },
+    {
+      "etos": "2007",
+      "titlos": "Αχ χελιδόνι μου Ο Γιώργος Νταλάρας τραγουδάει Μάνο Λοϊζο",
+      "eidos": "Συλλογή / Live",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "0946 393201 2 7"
+    },
+    {
+      "etos": "2007",
+      "titlos": "Με το 'να πόδι στ΄ άστρα...",
+      "eidos": "Studio",
+      "etaireia": "UNIVERSAL / Mercury",
+      "arithmos_katalogou": "06025 1741241 5"
+    },
+    {
+      "etos": "2008",
+      "titlos": "Με το 'να πόδι στ΄ άστρα... [Ειδική Συλλεκτική Έκδοση]",
+      "eidos": "Studio / Live",
+      "etaireia": "UNIVERSAL / Mercury",
+      "arithmos_katalogou": "06025 1764610 0"
+    },
+    {
+      "etos": "2008",
+      "titlos": "Τραγούδια με ουσίες Ζωντανή Ηχογράφηση στο Ωδείο Ηρώδου του Αττικού",
+      "eidos": "Live",
+      "etaireia": "UNIVERSAL / Mercury",
+      "arithmos_katalogou": "06025 1766092 2"
+    },
+    {
+      "etos": "2008",
+      "titlos": "Θα πιω απόψε το φεγγάρι: Αφιέρωμα στον Λευτέρη Παπαδόπουλο",
+      "eidos": "Live",
+      "etaireia": "LEGEND",
+      "arithmos_katalogou": "2201157222-32"
+    },
+    {
+      "etos": "2008",
+      "titlos": "Το φίλτρο - Deluxe Edition",
+      "eidos": "Studio / Συλλογή",
+      "etaireia": "UNIVERSAL",
+      "arithmos_katalogou": "06025 1795017 7"
+    },
+    {
+      "etos": "2009",
+      "titlos": "Σαν τραγούδι μαγεμένο - Αναφορά στο ρεμπέτικο",
+      "eidos": "Live",
+      "etaireia": "LEGEND",
+      "arithmos_katalogou": "2201159735-6"
+    },
+    {
+      "etos": "2009",
+      "titlos": "Γι' αυτό υπάρχουνε οι φίλοι",
+      "eidos": "Studio",
+      "etaireia": "LEGEND",
+      "arithmos_katalogou": "2201159902"
+    },
+    {
+      "etos": "2010",
+      "titlos": "Ο Γιώργος Νταλάρας τραγουδάει Σταύρο Κουγιουμτζή",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "50999 095139 2 1"
+    },
+    {
+      "etos": "2012",
+      "titlos": "Ξέχνα τις αναμνήσεις (CD single)",
+      "eidos": "Studio",
+      "etaireia": "UNIVERSAL / Ethnos Publications",
+      "arithmos_katalogou": "IFPI LD33"
+    },
+    {
+      "etos": "2012",
+      "titlos": "Τι θα πει ετσι ειναι",
+      "eidos": "Studio",
+      "etaireia": "Universal Music",
+      "arithmos_katalogou": "0 602537 178841"
+    },
+    {
+      "etos": "2012",
+      "titlos": "Kavafis",
+      "eidos": "Live",
+      "etaireia": "ZAS",
+      "arithmos_katalogou": "11201301"
+    },
+    {
+      "etos": "2015",
+      "titlos": "Κράτησα τη ζωή μου",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "602547462572"
+    },
+    {
+      "etos": "2015",
+      "titlos": "Ελένη Αρβελέρ - Αμίλητη ιστορία",
+      "eidos": "Live",
+      "etaireia": "Ogdoo Music",
+      "arithmos_katalogou": "9 786188 202504"
+    },
+    {
+      "etos": "2015",
+      "titlos": "Τα άστεγα",
+      "eidos": "Studio",
+      "etaireia": "Feelgood",
+      "arithmos_katalogou": "521003300094"
+    },
+    {
+      "etos": "2016",
+      "titlos": "Θαλασσινά παλάτια",
+      "eidos": "Studio",
+      "etaireia": "Ogdoo Music",
+      "arithmos_katalogou": "5206860020164"
+    },
+    {
+      "etos": "2017",
+      "titlos": "Πες το για μένα",
+      "eidos": "Studio",
+      "etaireia": "Spider Music",
+      "arithmos_katalogou": "8 898536 942282"
+    },
+    {
+      "etos": "2018",
+      "titlos": "Έρωτας ή τίποτα",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI & Universal",
+      "arithmos_katalogou": "0602567382775"
+    },
+    {
+      "etos": "2020",
+      "titlos": "Τα μουσικά γενέθλια - Duets",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI & Universal",
+      "arithmos_katalogou": "06025089351 5 2"
+    },
+    {
+      "etos": "2020",
+      "titlos": "Ο νοητός λύκος",
+      "eidos": "Studio",
+      "etaireia": "Walnut Entertainment",
+      "arithmos_katalogou": "LP: 5214000830771 CD: 5214000830511"
+    },
+    {
+      "etos": "2021",
+      "titlos": "Η κασέτα του Μελωδία 99.2",
+      "eidos": "Live",
+      "etaireia": "MINOS-EMI & Universal",
+      "arithmos_katalogou": "0602435761220"
+    },
+    {
+      "etos": "2021",
+      "titlos": "Της Σιωπής ο Τόπος",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI & Universal",
+      "arithmos_katalogou": "0602435806723"
+    },
+    {
+      "etos": "2024",
+      "titlos": "Πειράζοντας τον Νταλάρα",
+      "eidos": "Studio",
+      "etaireia": "MINOS-EMI",
+      "arithmos_katalogou": "0602465063387"
+    },
+    {
+      "etos": "2025",
+      "titlos": "Κάτι Ελλάδες",
+      "eidos": "Studio",
+      "etaireia": "Panik Oxygen",
+      "arithmos_katalogou": "-"
+    }
+  ],
+  "meta": {
+    "title": "Δισκογραφία Γιώργου Νταλάρα: προσωπικοί δίσκοι - Free Download",
+    "description": "Οι προσωπικοί δίσκοι του Γιώργου Νταλάρα από το 1969 έως το 2025, με έτος κυκλοφορίας, τίτλο, είδος, δισκογραφική εταιρεία και αριθμό καταλόγου. Contains 90 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Δισκογραφία Γιώργου Νταλάρα: προσωπικοί δίσκοι | ListBase",
+    "seo_description": "Download Δισκογραφία Γιώργου Νταλάρα: προσωπικοί δίσκοι — 90 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 90 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

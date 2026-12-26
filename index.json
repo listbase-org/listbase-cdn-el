@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-25T02:23:10.306Z",
-  "total_datasets": 606,
-  "total_records": 208912,
+  "generated": "2026-12-26T02:53:28.241Z",
+  "total_datasets": 607,
+  "total_records": 209002,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -7358,6 +7358,32 @@
         "xlsx": {
           "name": "el-erga-operas-ellinon-syntheton_EL.xlsx",
           "size": 9513
+        }
+      }
+    },
+    {
+      "id": "el-giorgos-ntalaras-prosopikoi-diskoi",
+      "name": "Δισκογραφία Γιώργου Νταλάρα: προσωπικοί δίσκοι",
+      "category": "music",
+      "record_count": 90,
+      "columns": [
+        "etos",
+        "titlos",
+        "eidos",
+        "etaireia",
+        "arithmos_katalogou"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 20325,
+      "files": {
+        "csv": {
+          "name": "el-giorgos-ntalaras-prosopikoi-diskoi_EL.csv",
+          "size": 8610
+        },
+        "xlsx": {
+          "name": "el-giorgos-ntalaras-prosopikoi-diskoi_EL.xlsx",
+          "size": 11775
         }
       }
     },
