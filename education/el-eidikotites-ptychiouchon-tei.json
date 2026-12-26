@@ -1,0 +1,574 @@
+{
+  "id": "el-eidikotites-ptychiouchon-tei",
+  "name": "Ειδικότητες πτυχιούχων Τεχνολογικών Εκπαιδευτικών Ιδρυμάτων (ΤΕΙ)",
+  "title": "Ειδικότητες πτυχιούχων Τεχνολογικών Εκπαιδευτικών Ιδρυμάτων (ΤΕΙ)",
+  "description": "Τμήματα των ελληνικών Τεχνολογικών Εκπαιδευτικών Ιδρυμάτων (ΤΕΙ) με τον τίτλο του πτυχιούχου και το προεδρικό διάταγμα που καθορίζει τα επαγγελματικά δικαιώματα.",
+  "category": "education",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 88,
+  "columns": [
+    {
+      "key": "aa",
+      "label": "Aa",
+      "type": "number"
+    },
+    {
+      "key": "onomasia_tmimatos",
+      "label": "Onomasia Tmimatos",
+      "type": "string"
+    },
+    {
+      "key": "titlos_ptychiouhou",
+      "label": "Titlos Ptychiouhou",
+      "type": "string"
+    },
+    {
+      "key": "proedriko_diatagma",
+      "label": "Proedriko Diatagma",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "aa": "1",
+      "onomasia_tmimatos": "Γραφικών Τεχνών",
+      "titlos_ptychiouhou": "Τεχνολογίας Γραφικών Τεχνών",
+      "proedriko_diatagma": "ΠΔ 357/1989"
+    },
+    {
+      "aa": "2",
+      "onomasia_tmimatos": "Γραφιστικής",
+      "titlos_ptychiouhou": "Γραφίστας",
+      "proedriko_diatagma": "ΠΔ 357/1989"
+    },
+    {
+      "aa": "3",
+      "onomasia_tmimatos": "Διακοσμητικής Εσωτερικής Αρχιτεκτονικής, Διακόσμησης και Σχεδιασμού Αντικειμένων",
+      "titlos_ptychiouhou": "Διακοσμητής",
+      "proedriko_diatagma": "ΠΔ 226/2006"
+    },
+    {
+      "aa": "4",
+      "onomasia_tmimatos": "Συντήρησης Αρχαιοτήτων και Έργων Τέχνης",
+      "titlos_ptychiouhou": "Συντηρητής Αρχαιοτήτων και Έργων Τέχνης",
+      "proedriko_diatagma": "ΠΔ 386/1989"
+    },
+    {
+      "aa": "5",
+      "onomasia_tmimatos": "Φωτογραφίας",
+      "titlos_ptychiouhou": "Φωτογράφος",
+      "proedriko_diatagma": "ΠΔ 357/1989"
+    },
+    {
+      "aa": "6",
+      "onomasia_tmimatos": "Βιβλιοθηκονομίας",
+      "titlos_ptychiouhou": "Βιβλιοθηκονόμος",
+      "proedriko_diatagma": "ΠΔ 385/1989"
+    },
+    {
+      "aa": "7",
+      "onomasia_tmimatos": "Διοίκησης Επιχειρήσεων",
+      "titlos_ptychiouhou": "Διοίκησης Επιχειρήσεων",
+      "proedriko_diatagma": "ΠΔ 514/1989"
+    },
+    {
+      "aa": "8",
+      "onomasia_tmimatos": "Διοίκησης Μονάδων Υγείας και Πρόνοιας",
+      "titlos_ptychiouhou": "Διοίκησης Μονάδων Υγείας και Πρόνοιας",
+      "proedriko_diatagma": "ΠΔ 351/1989"
+    },
+    {
+      "aa": "9",
+      "onomasia_tmimatos": "Εμπορίας και Διαφήμισης (Marketing)",
+      "titlos_ptychiouhou": "Προώθησης Πωλήσεων",
+      "proedriko_diatagma": "ΠΔ 79/1989"
+    },
+    {
+      "aa": "10",
+      "onomasia_tmimatos": "Λογιστικής",
+      "titlos_ptychiouhou": "Λογιστής",
+      "proedriko_diatagma": "ΠΔ 349/1989"
+    },
+    {
+      "aa": "11",
+      "onomasia_tmimatos": "Στελεχών Συνεταιριστικών Οργανώσεων και Εκμεταλλεύσεων",
+      "titlos_ptychiouhou": "Διοίκησης Συνεταιριστικών Οργανώσεων και Εκμεταλλεύσεων",
+      "proedriko_diatagma": "ΠΔ 107/1989"
+    },
+    {
+      "aa": "12",
+      "onomasia_tmimatos": "Τουριστικών Επιχειρήσεων",
+      "titlos_ptychiouhou": "Διοίκησης Τουριστικών Επιχειρήσεων",
+      "proedriko_diatagma": "ΠΔ 356/1989"
+    },
+    {
+      "aa": "13",
+      "onomasia_tmimatos": "Αισθητικής",
+      "titlos_ptychiouhou": "Αισθητικός",
+      "proedriko_diatagma": "ΠΔ 83/1989"
+    },
+    {
+      "aa": "14",
+      "onomasia_tmimatos": "Βρεφονηπιοκομίας",
+      "titlos_ptychiouhou": "Βρεφονηπιοκόμος",
+      "proedriko_diatagma": "ΠΔ 523/1991"
+    },
+    {
+      "aa": "15",
+      "onomasia_tmimatos": "Δημόσιας Υγιεινής",
+      "titlos_ptychiouhou": "Υγειονολόγος",
+      "proedriko_diatagma": "ΠΔ 83/1989"
+    },
+    {
+      "aa": "16",
+      "onomasia_tmimatos": "Εργοθεραπείας",
+      "titlos_ptychiouhou": "Εργοθεραπευτής/Εργοθεραπεύτριας",
+      "proedriko_diatagma": "ΠΔ 83/1989"
+    },
+    {
+      "aa": "17",
+      "onomasia_tmimatos": "Ιατρικών Εργαστηρίων",
+      "titlos_ptychiouhou": "Τεχνολογίας Ιατρικών Εργαστηρίων",
+      "proedriko_diatagma": "ΠΔ 163/1996 ΠΔ 20/2017"
+    },
+    {
+      "aa": "18",
+      "onomasia_tmimatos": "Κοινωνικής Εργασίας",
+      "titlos_ptychiouhou": "Κοινωνικός Λειτουργός",
+      "proedriko_diatagma": "ΠΔ 50/1989"
+    },
+    {
+      "aa": "19",
+      "onomasia_tmimatos": "Μαιευτικής",
+      "titlos_ptychiouhou": "Μαιευτής/Μαιεύτρια",
+      "proedriko_diatagma": "ΠΔ 351/1989"
+    },
+    {
+      "aa": "20",
+      "onomasia_tmimatos": "Νοσηλευτικής",
+      "titlos_ptychiouhou": "Νοσηλευτής/Νοσηλεύτρια",
+      "proedriko_diatagma": "ΠΔ 351/1989"
+    },
+    {
+      "aa": "21",
+      "onomasia_tmimatos": "Οδοντοτεχνικής",
+      "titlos_ptychiouhou": "Οδοντοτεχνικός",
+      "proedriko_diatagma": "ΠΔ 83/1989"
+    },
+    {
+      "aa": "22",
+      "onomasia_tmimatos": "Οπτικής",
+      "titlos_ptychiouhou": "Οπτικός",
+      "proedriko_diatagma": "ΠΔ 83/1989"
+    },
+    {
+      "aa": "23",
+      "onomasia_tmimatos": "Ραδιολογίας-Ακτινολογίας Ακτινολογίας-Ακτινοθεραπείας",
+      "titlos_ptychiouhou": "Τεχνολόγος Ραδιολογίας-Ακτινολογίας",
+      "proedriko_diatagma": "ΠΔ 164/1996 ΠΔ 160/2014"
+    },
+    {
+      "aa": "24",
+      "onomasia_tmimatos": "Φυσικοθεραπείας",
+      "titlos_ptychiouhou": "Φυσικοθεραπευτής/Φυσικοθεραπεύτρια",
+      "proedriko_diatagma": "ΠΔ 90/1995"
+    },
+    {
+      "aa": "25",
+      "onomasia_tmimatos": "Επισκεπτών-Επισκεπτριών Υγείας",
+      "titlos_ptychiouhou": "Επισκέπτης/Επισκέπτρια Υγείας",
+      "proedriko_diatagma": "ΠΔ 351/1989"
+    },
+    {
+      "aa": "26",
+      "onomasia_tmimatos": "Γεωργικών Μηχανών και Αρδεύσεων Γεωργικής Μηχανολογίας και Υδάτινων Πόρων Μηχανολογίας και Υδάτινων Πόρων Μηχανικής Βιοσυστημάτων",
+      "titlos_ptychiouhou": "Τεχνολογίας Γεωργικών Μηχανών και Αρδεύσεων",
+      "proedriko_diatagma": "ΠΔ 109/1989 ΠΔ 9/2009"
+    },
+    {
+      "aa": "27",
+      "onomasia_tmimatos": "Δασοπονίας",
+      "titlos_ptychiouhou": "Δασοπόνος",
+      "proedriko_diatagma": "ΠΔ 109/1989"
+    },
+    {
+      "aa": "28",
+      "onomasia_tmimatos": "Διοίκησης Γεωργικών Εκμεταλλεύσεων",
+      "titlos_ptychiouhou": "Διοίκησης Γεωργικών Εκμεταλλεύσεων",
+      "proedriko_diatagma": "ΠΔ 109/1989"
+    },
+    {
+      "aa": "29",
+      "onomasia_tmimatos": "Ζωικής Παραγωγής",
+      "titlos_ptychiouhou": "Τεχνολογίας Ζωικής Παραγωγής",
+      "proedriko_diatagma": "ΠΔ 109/1989"
+    },
+    {
+      "aa": "30",
+      "onomasia_tmimatos": "(Βιολογικών) Θερμοκηπιακών Καλλιεργειών και Ανθοκομίας",
+      "titlos_ptychiouhou": "Τεχνολογίας Θερμοκηπιακών Καλλιεργειών και Ανθοκομίας",
+      "proedriko_diatagma": "ΠΔ 109/1989"
+    },
+    {
+      "aa": "31",
+      "onomasia_tmimatos": "Ιχθυοκομίας-Αλιείας Υδατοκαλλιεργειών και Αλιευτικής Διαχείρισης",
+      "titlos_ptychiouhou": "Ιχθυολόγος",
+      "proedriko_diatagma": "ΠΔ 109/1989 ΠΔ 9/2009"
+    },
+    {
+      "aa": "32",
+      "onomasia_tmimatos": "Φυτικής Παραγωγής",
+      "titlos_ptychiouhou": "Τεχνολογίας Φυτικής Παραγωγής",
+      "proedriko_diatagma": "ΠΔ 109/1989"
+    },
+    {
+      "aa": "33",
+      "onomasia_tmimatos": "Αυτοματισμού",
+      "titlos_ptychiouhou": "Μηχανικός Αυτοματισμού",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "34",
+      "onomasia_tmimatos": "Ενεργειακής Τεχνικής/Τεχνολογίας",
+      "titlos_ptychiouhou": "Μηχανικός Ενεργειακής Τεχνικής/Τεχνολογίας",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "35",
+      "onomasia_tmimatos": "Ηλεκτρολογίας",
+      "titlos_ptychiouhou": "Ηλεκτρολόγος Μηχανικός",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "36",
+      "onomasia_tmimatos": "Ηλεκτρονικής",
+      "titlos_ptychiouhou": "Ηλεκτρονικός Μηχανικός",
+      "proedriko_diatagma": "ΠΔ 346/1989"
+    },
+    {
+      "aa": "37",
+      "onomasia_tmimatos": "Ηλεκτρονικών Υπολογιστικών Συστημάτων",
+      "titlos_ptychiouhou": "Μηχανικός Ηλεκτρονικών Υπολογιστικών Συστημάτων",
+      "proedriko_diatagma": "ΠΔ 183/2008"
+    },
+    {
+      "aa": "38",
+      "onomasia_tmimatos": "Κλωστοϋφαντουργίας",
+      "titlos_ptychiouhou": "Κλωστοϋφαντουργός Μηχανικός",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "39",
+      "onomasia_tmimatos": "Μηχανολόγων μηχανικών",
+      "titlos_ptychiouhou": "Μηχανολόγος Μηχανικός",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "40",
+      "onomasia_tmimatos": "Ναυπηγικής",
+      "titlos_ptychiouhou": "Ναυπηγός Μηχανικός",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "41",
+      "onomasia_tmimatos": "Οχημάτων",
+      "titlos_ptychiouhou": "Μηχανικός Οχημάτων",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "42",
+      "onomasia_tmimatos": "Πληροφορικής",
+      "titlos_ptychiouhou": "Μηχανικός Πληροφορικής",
+      "proedriko_diatagma": "ΠΔ 183/2008"
+    },
+    {
+      "aa": "43",
+      "onomasia_tmimatos": "Πολιτικών Δομικών Έργων",
+      "titlos_ptychiouhou": "Μηχανικός Δομικών Έργων",
+      "proedriko_diatagma": "ΠΔ 318/1994"
+    },
+    {
+      "aa": "44",
+      "onomasia_tmimatos": "Πολιτικών Έργων Υποδομής",
+      "titlos_ptychiouhou": "Μηχανικός Έργων Υποδομής",
+      "proedriko_diatagma": "ΠΔ 318/1994"
+    },
+    {
+      "aa": "45",
+      "onomasia_tmimatos": "Τεχνολογίας Ιατρικών Οργάνων Βιοϊατρικής Τεχνολογίας",
+      "titlos_ptychiouhou": "Μηχανικός Τεχνολογίας ιατρικών Οργάνων Μηχανικός Βιοϊατρικής Τεχνολογίας",
+      "proedriko_diatagma": "ΠΔ 345/1989"
+    },
+    {
+      "aa": "46",
+      "onomasia_tmimatos": "Τεχνολογίας Πετρελαίου",
+      "titlos_ptychiouhou": "Μηχανικός Τεχνολογίας Πετρελαίου",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "47",
+      "onomasia_tmimatos": "Τοπογραφίας Γεωπληροφορικής και Τοπογραφίας",
+      "titlos_ptychiouhou": "Τοπογράφος Μηχανικός Μηχανικός Γεωπληροφορικής και Τοπογραφίας",
+      "proedriko_diatagma": "ΠΔ 318/1994"
+    },
+    {
+      "aa": "48",
+      "onomasia_tmimatos": "Διατροφής",
+      "titlos_ptychiouhou": "Τεχνολόγος Διατροφής",
+      "proedriko_diatagma": "ΠΔ 78/1989 ΠΔ 342/2001 ΠΔ 133/2014"
+    },
+    {
+      "aa": "49",
+      "onomasia_tmimatos": "Οινολογίας και Τεχνολογίας Ποτών",
+      "titlos_ptychiouhou": "Οινολόγος",
+      "proedriko_diatagma": "ΠΔ 342/2001"
+    },
+    {
+      "aa": "50",
+      "onomasia_tmimatos": "Τεχνολογίας Τροφίμων",
+      "titlos_ptychiouhou": "Τεχνολόγος Τροφίμων",
+      "proedriko_diatagma": "ΠΔ 78/1989 ΠΔ 342/2001"
+    },
+    {
+      "aa": "51",
+      "onomasia_tmimatos": "Λογοθεραπείας",
+      "titlos_ptychiouhou": "Λογοθεραπευτής/Λογοθεραπεύτρια",
+      "proedriko_diatagma": "ΠΔ 96/2002 ΠΔ 49/2016"
+    },
+    {
+      "aa": "52",
+      "onomasia_tmimatos": "Βιομηχανικού Σχεδιασμού",
+      "titlos_ptychiouhou": "Μηχανικός Βιομηχανικού Σχεδιασμού",
+      "proedriko_diatagma": "ΠΔ 180/2008"
+    },
+    {
+      "aa": "53",
+      "onomasia_tmimatos": "Πληροφορικής και Μέσων Μαζικής Ενημέρωσης",
+      "titlos_ptychiouhou": "Μηχανικός Πληροφορικής και Μέσων Μαζικής Ενημέρωσης",
+      "proedriko_diatagma": "ΠΔ 181/2008"
+    },
+    {
+      "aa": "54",
+      "onomasia_tmimatos": "Δημοσίων Σχέσεων και Επικοινωνίας",
+      "titlos_ptychiouhou": "Δημοσίων Σχέσεων και Επικοινωνίας",
+      "proedriko_diatagma": "ΠΔ 287/2002"
+    },
+    {
+      "aa": "55",
+      "onomasia_tmimatos": "Εφαρμογών Πληροφορικής στη Διοίκηση",
+      "titlos_ptychiouhou": "Εφαρμογών Πληροφορικής στη Διοίκησης",
+      "proedriko_diatagma": "ΠΔ 287/2002"
+    },
+    {
+      "aa": "56",
+      "onomasia_tmimatos": "Διαχείρισης Πληροφοριών",
+      "titlos_ptychiouhou": "Διαχείρισης Πληροφοριών",
+      "proedriko_diatagma": "ΠΔ 287/2002"
+    },
+    {
+      "aa": "57",
+      "onomasia_tmimatos": "Τεχνολογίας Γεωργικών Προϊόντων",
+      "titlos_ptychiouhou": "Τεχνολογίας Γεωργικών Προϊόντων",
+      "proedriko_diatagma": "ΠΔ 312/2003"
+    },
+    {
+      "aa": "58",
+      "onomasia_tmimatos": "Βιολογικής Γεωργίας",
+      "titlos_ptychiouhou": "Βιολογικής Γεωργίας",
+      "proedriko_diatagma": "ΠΔ 312/2003"
+    },
+    {
+      "aa": "59",
+      "onomasia_tmimatos": "Τεχνολογίας Αλιείας και Υδατοκαλλιεργειών",
+      "titlos_ptychiouhou": "Τεχνολογίας Αλιείας και Υδατοκαλλιεργειών",
+      "proedriko_diatagma": "ΠΔ 312/2003"
+    },
+    {
+      "aa": "60",
+      "onomasia_tmimatos": "Εμπορίας και Ποιοτικού Ελέγχου Αγροτικών Προϊόντων",
+      "titlos_ptychiouhou": "Εμπορίας και Ποιοτικού Ελέγχου Αγροτικών Προϊόντων",
+      "proedriko_diatagma": "ΠΔ 312/2003"
+    },
+    {
+      "aa": "61",
+      "onomasia_tmimatos": "Σχεδιασμού και Παραγωγής Ενδυμάτων",
+      "titlos_ptychiouhou": "Σχεδιασμού και Παραγωγής Ενδυμάτων",
+      "proedriko_diatagma": "ΠΔ 97/2006"
+    },
+    {
+      "aa": "62",
+      "onomasia_tmimatos": "Σχεδιασμού και Τεχνολογίας Ξύλου και Επίπλου",
+      "titlos_ptychiouhou": "Σχεδιασμού και Τεχνολογίας Ξύλου και Επίπλου",
+      "proedriko_diatagma": "ΠΔ 97/2006"
+    },
+    {
+      "aa": "63",
+      "onomasia_tmimatos": "Επιχειρηματικού Σχεδιασμού και Πληροφοριακών Συστημάτων",
+      "titlos_ptychiouhou": "Επιχειρηματικού Σχεδιασμού και Πληροφοριακών Συστημάτων",
+      "proedriko_diatagma": "ΠΔ 150/2009"
+    },
+    {
+      "aa": "64",
+      "onomasia_tmimatos": "Διοίκησης Μονάδων Τοπικής Αυτοδιοίκησης",
+      "titlos_ptychiouhou": "Διοίκησης Μονάδων Τοπικής Αυτοδιοίκησης",
+      "proedriko_diatagma": "ΠΔ 62/2000"
+    },
+    {
+      "aa": "65",
+      "onomasia_tmimatos": "Μουσικής Τεχνολογίας και Ακουστικής",
+      "titlos_ptychiouhou": "Μηχανικός Μουσικής Τεχνολογίας και Ακουστικής",
+      "proedriko_diatagma": "ΠΔ 141/2003"
+    },
+    {
+      "aa": "66",
+      "onomasia_tmimatos": "Τεχνολογίας Μουσικών Οργάνων",
+      "titlos_ptychiouhou": "Μηχανικός Τεχνολογίας Μουσικών Οργάνων",
+      "proedriko_diatagma": "ΠΔ 141/2003"
+    },
+    {
+      "aa": "67",
+      "onomasia_tmimatos": "Λαϊκής και Παραδοσιακής Μουσικής",
+      "titlos_ptychiouhou": "Λαϊκής και Παραδοσιακής Μουσικής",
+      "proedriko_diatagma": "ΠΔ 141/2003"
+    },
+    {
+      "aa": "68",
+      "onomasia_tmimatos": "Οικολογίας και Περιβάλλοντος Τεχνολογίας Περιβάλλοντος και Οικολογίας",
+      "titlos_ptychiouhou": "Μηχανικός Τεχνολογίας Περιβάλλοντος και Οικολογίας",
+      "proedriko_diatagma": "ΠΔ 9/2009"
+    },
+    {
+      "aa": "69",
+      "onomasia_tmimatos": "Τεχνολογίας Αεροσκαφών",
+      "titlos_ptychiouhou": "Μηχανικός Τεχνολογίας Αεροσκαφών",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "70",
+      "onomasia_tmimatos": "Γεωτεχνολογίας και Περιβάλλοντος",
+      "titlos_ptychiouhou": "Μηχανικός Γεωτεχνολογίας και Περιβάλλοντος",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "71",
+      "onomasia_tmimatos": "Φυσικών Πόρων και Περιβάλλοντος",
+      "titlos_ptychiouhou": "Μηχανικός Φυσικών Πόρων και Περιβάλλοντος",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "72",
+      "onomasia_tmimatos": "Τεχνολογιών Αντιρρύπανσης",
+      "titlos_ptychiouhou": "Μηχανικός Τεχνολογιών Αντιρρύπανσης",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "73",
+      "onomasia_tmimatos": "Ανακαίνισης και Αποκατάστασης Κτιρίων",
+      "titlos_ptychiouhou": "Μηχανικός Ανακαίνισης και Αποκατάστασης Κτιρίων",
+      "proedriko_diatagma": ""
+    },
+    {
+      "aa": "74",
+      "onomasia_tmimatos": "Πληροφορικής και Τεχνολογίας Υπολογιστών",
+      "titlos_ptychiouhou": "Μηχανικός Πληροφορικής και Τεχνολογίας Υπολογιστών",
+      "proedriko_diatagma": "ΠΔ 183/2008"
+    },
+    {
+      "aa": "75",
+      "onomasia_tmimatos": "Τεχνολογίας Πληροφορικής και Τηλεπικοινωνιών",
+      "titlos_ptychiouhou": "Μηχανικός Τεχνολογίας Πληροφορικής και Τηλεπικοινωνιών",
+      "proedriko_diatagma": "ΠΔ 183/2008"
+    },
+    {
+      "aa": "76",
+      "onomasia_tmimatos": "Πληροφορικής και Επικοινωνιών",
+      "titlos_ptychiouhou": "Μηχανικός Πληροφορικής και Επικοινωνιών",
+      "proedriko_diatagma": "ΠΔ 183/2008"
+    },
+    {
+      "aa": "77",
+      "onomasia_tmimatos": "Τηλεπικοινωνιακών Συστημάτων και Δικτύων",
+      "titlos_ptychiouhou": "Μηχανικός Τηλεπικοινωνιακών Συστημάτων και Δικτύων",
+      "proedriko_diatagma": "ΠΔ 183/2008"
+    },
+    {
+      "aa": "78",
+      "onomasia_tmimatos": "Βιομηχανικής Πληροφορικής",
+      "titlos_ptychiouhou": "Μηχανικός Βιομηχανικής Πληροφορικής",
+      "proedriko_diatagma": "ΠΔ 183/2008"
+    },
+    {
+      "aa": "79",
+      "onomasia_tmimatos": "Εφαρμοσμένης Πληροφορικής και Πολυμέσων",
+      "titlos_ptychiouhou": "Μηχανικός Εφαρμοσμένης Πληροφορικής και Πολυμέσων",
+      "proedriko_diatagma": "ΠΔ 183/2008"
+    },
+    {
+      "aa": "80",
+      "onomasia_tmimatos": "Τηλεπληροφορικής και Διοίκησης",
+      "titlos_ptychiouhou": "Μηχανικός Τηλεπληροφορικής και Διοίκησης",
+      "proedriko_diatagma": "ΠΔ 183/2008"
+    },
+    {
+      "aa": "81",
+      "onomasia_tmimatos": "Διοίκησης και Διαχείρισης Έργων",
+      "titlos_ptychiouhou": "Διοίκησης και Διαχείρισης Έργων",
+      "proedriko_diatagma": "ΠΔ 174/2006"
+    },
+    {
+      "aa": "82",
+      "onomasia_tmimatos": "Διεθνούς Εμπορίου",
+      "titlos_ptychiouhou": "Διεθνούς Εμπορίου",
+      "proedriko_diatagma": "ΠΔ 174/2006"
+    },
+    {
+      "aa": "83",
+      "onomasia_tmimatos": "Εφαρμογών Ξένων Γλωσσών στη Διοίκηση και το Εμπόριο",
+      "titlos_ptychiouhou": "Εφαρμογών Ξένων Γλωσσών στη Διοίκηση και το Εμπόριο",
+      "proedriko_diatagma": "ΠΔ 174/2006"
+    },
+    {
+      "aa": "84",
+      "onomasia_tmimatos": "Χρηματοοικονομικών Εφαρμογών",
+      "titlos_ptychiouhou": "Χρηματοοικονομικών Εφαρμογών",
+      "proedriko_diatagma": "ΠΔ 174/2006"
+    },
+    {
+      "aa": "85",
+      "onomasia_tmimatos": "Χρηματοοικονομικής και Ελεγκτικής",
+      "titlos_ptychiouhou": "Χρηματοοικονομικής και Ελεγκτικής",
+      "proedriko_diatagma": "ΠΔ 174/2006"
+    },
+    {
+      "aa": "86",
+      "onomasia_tmimatos": "Χρηματοοικονομικής και Ασφαλιστικής",
+      "titlos_ptychiouhou": "Χρηματοοικονομικής και Ασφαλιστικής",
+      "proedriko_diatagma": "ΠΔ 174/2006"
+    },
+    {
+      "aa": "87",
+      "onomasia_tmimatos": "Διοίκησης Συστημάτων Εφοδιασμού",
+      "titlos_ptychiouhou": "Διοίκησης Συστημάτων Εφοδιασμού",
+      "proedriko_diatagma": "ΠΔ 174/2006"
+    },
+    {
+      "aa": "88",
+      "onomasia_tmimatos": "Διακίνησης και Τυποποίησης Προϊόντων",
+      "titlos_ptychiouhou": "Διακίνησης και Τυποποίησης Προϊόντων",
+      "proedriko_diatagma": "ΠΔ 174/2006"
+    }
+  ],
+  "meta": {
+    "title": "Ειδικότητες πτυχιούχων Τεχνολογικών Εκπαιδευτικών Ιδρυμάτων (ΤΕΙ) - Free Download",
+    "description": "Τμήματα των ελληνικών Τεχνολογικών Εκπαιδευτικών Ιδρυμάτων (ΤΕΙ) με τον τίτλο του πτυχιούχου και το προεδρικό διάταγμα που καθορίζει τα επαγγελματικά δικαιώματα. Contains 88 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ειδικότητες πτυχιούχων Τεχνολογικών Εκπαιδευτικών Ιδρυμάτων (ΤΕΙ) | ListBase",
+    "seo_description": "Download Ειδικότητες πτυχιούχων Τεχνολογικών Εκπαιδευτικών Ιδρυμάτων (ΤΕΙ) — 88 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 88 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-26T02:53:28.241Z",
-  "total_datasets": 607,
-  "total_records": 209002,
+  "generated": "2026-12-26T02:53:38.296Z",
+  "total_datasets": 608,
+  "total_records": 209090,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -2171,6 +2171,31 @@
         "xlsx": {
           "name": "el-attikis-scholeia_EL.xlsx",
           "size": 230164
+        }
+      }
+    },
+    {
+      "id": "el-eidikotites-ptychiouchon-tei",
+      "name": "Ειδικότητες πτυχιούχων Τεχνολογικών Εκπαιδευτικών Ιδρυμάτων (ΤΕΙ)",
+      "category": "education",
+      "record_count": 88,
+      "columns": [
+        "aa",
+        "onomasia_tmimatos",
+        "titlos_ptychiouhou",
+        "proedriko_diatagma"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 24684,
+      "files": {
+        "csv": {
+          "name": "el-eidikotites-ptychiouchon-tei_EL.csv",
+          "size": 12708
+        },
+        "xlsx": {
+          "name": "el-eidikotites-ptychiouchon-tei_EL.xlsx",
+          "size": 10907
         }
       }
     },
