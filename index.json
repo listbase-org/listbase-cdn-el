@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-26T02:53:47.222Z",
-  "total_datasets": 609,
-  "total_records": 209099,
+  "generated": "2026-12-27T02:22:54.988Z",
+  "total_datasets": 610,
+  "total_records": 209191,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -6840,6 +6840,31 @@
         "xlsx": {
           "name": "el-katalogos-swadesh_EL.xlsx",
           "size": 12728
+        }
+      }
+    },
+    {
+      "id": "el-kritiki-dialektos-lexilogio",
+      "name": "Κρητική διάλεκτος – λεξιλόγιο και αντιστοιχίες στη Νέα Ελληνική",
+      "category": "language",
+      "record_count": 92,
+      "columns": [
+        "cretan_word",
+        "part_of_speech",
+        "origin",
+        "modern_greek"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κρητική_διάλεκτος",
+      "updated": "2026-12",
+      "size": 19095,
+      "files": {
+        "csv": {
+          "name": "el-kritiki-dialektos-lexilogio_EL.csv",
+          "size": 7857
+        },
+        "xlsx": {
+          "name": "el-kritiki-dialektos-lexilogio_EL.xlsx",
+          "size": 10842
         }
       }
     },

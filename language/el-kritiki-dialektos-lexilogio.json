@@ -1,0 +1,598 @@
+{
+  "id": "el-kritiki-dialektos-lexilogio",
+  "name": "Κρητική διάλεκτος – λεξιλόγιο και αντιστοιχίες στη Νέα Ελληνική",
+  "title": "Κρητική διάλεκτος – λεξιλόγιο και αντιστοιχίες στη Νέα Ελληνική",
+  "description": "Λεξιλόγιο της κρητικής διαλέκτου με μέρος του λόγου, προέλευση της λέξης και απόδοση στη Νέα Ελληνική.",
+  "category": "language",
+  "source": "https://el.wikipedia.org/wiki/Κρητική_διάλεκτος",
+  "source_url": "https://el.wikipedia.org/wiki/Κρητική_διάλεκτος",
+  "updated": "2026-12",
+  "record_count": 92,
+  "columns": [
+    {
+      "key": "cretan_word",
+      "label": "Cretan Word",
+      "type": "string"
+    },
+    {
+      "key": "part_of_speech",
+      "label": "Part Of Speech",
+      "type": "string"
+    },
+    {
+      "key": "origin",
+      "label": "Origin",
+      "type": "string"
+    },
+    {
+      "key": "modern_greek",
+      "label": "Modern Greek",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "cretan_word": "θωρώ",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία θεωρῶ",
+      "modern_greek": "βλέπω"
+    },
+    {
+      "cretan_word": "ξανοίγω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία ἐξανοίγω",
+      "modern_greek": "κοιτάω με προσοχή, ατενίζω"
+    },
+    {
+      "cretan_word": "βλέπω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία βλέπω",
+      "modern_greek": "προσέχω, έχω το νου μου"
+    },
+    {
+      "cretan_word": "τίνος",
+      "part_of_speech": "αντων",
+      "origin": "αρχαία τίνος",
+      "modern_greek": "ποιου (μονο γενική)"
+    },
+    {
+      "cretan_word": "επά, επαέ",
+      "part_of_speech": "επίρρ",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "εδώ"
+    },
+    {
+      "cretan_word": "ετά",
+      "part_of_speech": "επίρρ",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "εκεί, στο σημείο που βρίσκεσαι"
+    },
+    {
+      "cretan_word": "εκειέ",
+      "part_of_speech": "επίρρ",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "εκεί, σε σημείο διαφορετικό από το σημείο που βρίσκεσαι"
+    },
+    {
+      "cretan_word": "εκειά",
+      "part_of_speech": "επίρρ",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "εκεί (γενικά)"
+    },
+    {
+      "cretan_word": "γιάε",
+      "part_of_speech": "ρήμα",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "κοιτά εδώ, προσεξε (μονο προστακτική)"
+    },
+    {
+      "cretan_word": "ιδέ",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία ἰδέ προστ. του ὁράω",
+      "modern_greek": "κοίτα"
+    },
+    {
+      "cretan_word": "γρικώ",
+      "part_of_speech": "ρήμα",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "ακούω"
+    },
+    {
+      "cretan_word": "κατέχω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία κατέχω",
+      "modern_greek": "ξέρω"
+    },
+    {
+      "cretan_word": "πέμπω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία πέμπω",
+      "modern_greek": "στέλνω"
+    },
+    {
+      "cretan_word": "σφάλλω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία σφάλλω",
+      "modern_greek": "κάνω λάθος"
+    },
+    {
+      "cretan_word": "σαλεύω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία σαλεύω",
+      "modern_greek": "κινούμαι"
+    },
+    {
+      "cretan_word": "ποδίδω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία ἀποδίδωμι",
+      "modern_greek": "καταντώ (παραδίδω)"
+    },
+    {
+      "cretan_word": "μπώθω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία ἀπωθῶ",
+      "modern_greek": "σπρώχνω"
+    },
+    {
+      "cretan_word": "αμανίτης",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία ἀμανίτης",
+      "modern_greek": "μανιτάρι"
+    },
+    {
+      "cretan_word": "πρίνος",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία πρῖνος",
+      "modern_greek": "πουρνάρι"
+    },
+    {
+      "cretan_word": "αρισμαρί",
+      "part_of_speech": "ουσια",
+      "origin": "Λατινική rosmarinus",
+      "modern_greek": "δενδρολίβανο"
+    },
+    {
+      "cretan_word": "αροδαμός",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία οροδαμνός",
+      "modern_greek": "νέος βλαστός"
+    },
+    {
+      "cretan_word": "χοχλιός",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία κοχλίας",
+      "modern_greek": "σαλιγκάρι"
+    },
+    {
+      "cretan_word": "όρνιθα",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία ὄρνις",
+      "modern_greek": "κότα"
+    },
+    {
+      "cretan_word": "αίγα",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία αἶγα",
+      "modern_greek": "κατσίκα"
+    },
+    {
+      "cretan_word": "ρίφι",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία ἐρίφιον",
+      "modern_greek": "νεαρή κατσίκα"
+    },
+    {
+      "cretan_word": "όφις",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία ὄφις",
+      "modern_greek": "φίδι"
+    },
+    {
+      "cretan_word": "κάτης",
+      "part_of_speech": "ουσια",
+      "origin": "Λατινική cattus",
+      "modern_greek": "γάτα"
+    },
+    {
+      "cretan_word": "ίντα",
+      "part_of_speech": "αντων",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "τί"
+    },
+    {
+      "cretan_word": "γιάιντα",
+      "part_of_speech": "σύνδε",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "γιατί"
+    },
+    {
+      "cretan_word": "μανίζω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία αόρ. ἐμάνησαν του μαίνομαι",
+      "modern_greek": "θυμώνω"
+    },
+    {
+      "cretan_word": "αμάχη",
+      "part_of_speech": "ουσια",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "έχθρα"
+    },
+    {
+      "cretan_word": "ήτονε, ήτο",
+      "part_of_speech": "ρήμα",
+      "origin": "μεσαιωνικό ἦτο",
+      "modern_greek": "ήταν"
+    },
+    {
+      "cretan_word": "όντε",
+      "part_of_speech": "σύνδε",
+      "origin": "Μυκηναϊκή ὅτε",
+      "modern_greek": "όταν"
+    },
+    {
+      "cretan_word": "ωσά, ωσάν",
+      "part_of_speech": "σύνδε",
+      "origin": "αρχαία ὡς ἄν",
+      "modern_greek": "σαν"
+    },
+    {
+      "cretan_word": "είς",
+      "part_of_speech": "άρθρο",
+      "origin": "αρχαία εἷς",
+      "modern_greek": "ένας"
+    },
+    {
+      "cretan_word": "μιλιούνια",
+      "part_of_speech": "ουσια",
+      "origin": "Λατινική milia",
+      "modern_greek": "χιλιάδες"
+    },
+    {
+      "cretan_word": "κουτέντα",
+      "part_of_speech": "ουσια",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "κολακείες"
+    },
+    {
+      "cretan_word": "συβάζω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία συμβιβάζω",
+      "modern_greek": "πείθω, φέρνω σε συμβιβασμό"
+    },
+    {
+      "cretan_word": "αμνόγω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία ὀμνύω",
+      "modern_greek": "ορκίζομαι"
+    },
+    {
+      "cretan_word": "αθιβολώ",
+      "part_of_speech": "ρήμα",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "κουβεντιάζω"
+    },
+    {
+      "cretan_word": "ανιστορούμαι",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία ἱστορῶ",
+      "modern_greek": "θυμούμαι, διηγούμαι"
+    },
+    {
+      "cretan_word": "σαφί",
+      "part_of_speech": "επίρρ",
+      "origin": "Τουρκική safi",
+      "modern_greek": "μόνο, διαρκώς, πάντοτε"
+    },
+    {
+      "cretan_word": "μπελί",
+      "part_of_speech": "επίθε",
+      "origin": "Τουρκική belli",
+      "modern_greek": "προφανές, φανερό"
+    },
+    {
+      "cretan_word": "σκιάς",
+      "part_of_speech": "επίρρ",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "τουλάχιστον"
+    },
+    {
+      "cretan_word": "απής",
+      "part_of_speech": "σύνδε",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "αφού, μετά"
+    },
+    {
+      "cretan_word": "μήδε",
+      "part_of_speech": "σύνδε",
+      "origin": "Δωρική μήδε",
+      "modern_greek": "ούτε"
+    },
+    {
+      "cretan_word": "ούδε",
+      "part_of_speech": "σύνδε",
+      "origin": "Δωρική οὐδὲ",
+      "modern_greek": "ούτε"
+    },
+    {
+      "cretan_word": "ξά, έξα",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία ἐξουσία",
+      "modern_greek": "δικαίωμα, ευθύνη"
+    },
+    {
+      "cretan_word": "βεντέμα",
+      "part_of_speech": "ουσια",
+      "origin": "Ενετική vendemma",
+      "modern_greek": "μεγάλη σοδειά"
+    },
+    {
+      "cretan_word": "μαντινιάδα",
+      "part_of_speech": "ουσια",
+      "origin": "Ενετική mantinada",
+      "modern_greek": "έμμετρο τετράστιχο"
+    },
+    {
+      "cretan_word": "εδά",
+      "part_of_speech": "επίρρ",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "τώρα"
+    },
+    {
+      "cretan_word": "ντελόγο",
+      "part_of_speech": "επίρρ",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "αμέσως"
+    },
+    {
+      "cretan_word": "ντρέτα",
+      "part_of_speech": "επίρρ",
+      "origin": "Λατινική directa",
+      "modern_greek": "ίσια, ευθεία, μεταφορικά τίμια"
+    },
+    {
+      "cretan_word": "ταχιά",
+      "part_of_speech": "επίρρ",
+      "origin": "αρχαία ταχέα",
+      "modern_greek": "αύριο πρωί"
+    },
+    {
+      "cretan_word": "οψάργας",
+      "part_of_speech": "επίρρ",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "χθες βράδυ"
+    },
+    {
+      "cretan_word": "πώδε",
+      "part_of_speech": "επίρρ",
+      "origin": "αρχαία ὧδε < ὡς + δέ",
+      "modern_greek": "προς τα εδώ, από αυτή τη μεριά"
+    },
+    {
+      "cretan_word": "πολλὰ",
+      "part_of_speech": "επίρρ",
+      "origin": "Δωρική πολλὰ",
+      "modern_greek": "πολύ"
+    },
+    {
+      "cretan_word": "σιμά",
+      "part_of_speech": "επίρρ",
+      "origin": "αρχαία σιμός",
+      "modern_greek": "κοντά"
+    },
+    {
+      "cretan_word": "αλάργo",
+      "part_of_speech": "επίρρ",
+      "origin": "Λατινική largus",
+      "modern_greek": "μακριά"
+    },
+    {
+      "cretan_word": "ποθές",
+      "part_of_speech": "επίρρ",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "πουθενά"
+    },
+    {
+      "cretan_word": "δροσά",
+      "part_of_speech": "αντων",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "τίποτα"
+    },
+    {
+      "cretan_word": "θέτω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία τίθημι",
+      "modern_greek": "ξαπλώνω, βάζω, ρίχνω"
+    },
+    {
+      "cretan_word": "κλίνη",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία κλίνη",
+      "modern_greek": "κρεβάτι"
+    },
+    {
+      "cretan_word": "λέσκα",
+      "part_of_speech": "ουσια",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "χαράδρα"
+    },
+    {
+      "cretan_word": "χάρακας",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία χάραξ",
+      "modern_greek": "βράχος"
+    },
+    {
+      "cretan_word": "μαδάρα",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία μαδαρός",
+      "modern_greek": "βουνό χωρίς βλάστηση"
+    },
+    {
+      "cretan_word": "νέφαλo",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία νέφος",
+      "modern_greek": "σύννεφο"
+    },
+    {
+      "cretan_word": "μαδώ",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία μαδαρός",
+      "modern_greek": "αποψιλώνω"
+    },
+    {
+      "cretan_word": "εργώ",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία ῥιγῶ",
+      "modern_greek": "κρυώνω"
+    },
+    {
+      "cretan_word": "κεντώ",
+      "part_of_speech": "ρήμα",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "παίρνω φωτιά, καίω"
+    },
+    {
+      "cretan_word": "άθος",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία αίθος",
+      "modern_greek": "στάχτη"
+    },
+    {
+      "cretan_word": "απύρι",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία ἄπυρον θεῖον",
+      "modern_greek": "θειάφι"
+    },
+    {
+      "cretan_word": "αλισάχνη",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία αλός άχνην",
+      "modern_greek": "κρούστα αλατιού στους θύλακες των βράχων, πολύ αλμυρό"
+    },
+    {
+      "cretan_word": "δράκα",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία δράττομαι",
+      "modern_greek": "χούφτα, πολύ μικρή ποσότητα"
+    },
+    {
+      "cretan_word": "παίζω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία παίω",
+      "modern_greek": "κτυπώ"
+    },
+    {
+      "cretan_word": "ξεβγάνω",
+      "part_of_speech": "ρήμα",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "σκοτώνω"
+    },
+    {
+      "cretan_word": "απολλυμάρι",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία απόλλυμι",
+      "modern_greek": "πτώμα, κουφάρι (προσβλητικό)"
+    },
+    {
+      "cretan_word": "ξόδι",
+      "part_of_speech": "ουσια",
+      "origin": "αρχαία ἐξόδιον",
+      "modern_greek": "κηδεία"
+    },
+    {
+      "cretan_word": "ξενικός",
+      "part_of_speech": "επίθε",
+      "origin": "αρχαία ξενικός",
+      "modern_greek": "ο ξένος, από ξένη γη"
+    },
+    {
+      "cretan_word": "αλαργινός",
+      "part_of_speech": "επίθε",
+      "origin": "Λατινική largus",
+      "modern_greek": "μακρινός"
+    },
+    {
+      "cretan_word": "αλαργεύω",
+      "part_of_speech": "ρήμα",
+      "origin": "Λατινική largus",
+      "modern_greek": "απομακρύνομαι"
+    },
+    {
+      "cretan_word": "σιμώνω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία σιμός + ώνω",
+      "modern_greek": "πλησιάζω, κοντεύω"
+    },
+    {
+      "cretan_word": "πορίζω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία πόρος+ίζω",
+      "modern_greek": "βγαίνω έξω"
+    },
+    {
+      "cretan_word": "γιαγέρνω",
+      "part_of_speech": "ρήμα",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "επιστρέφω"
+    },
+    {
+      "cretan_word": "αγλακώ",
+      "part_of_speech": "ρήμα",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "τρέχω"
+    },
+    {
+      "cretan_word": "μολάρω - έρνω",
+      "part_of_speech": "ρήμα",
+      "origin": "Ενετική molar",
+      "modern_greek": "φεύγω"
+    },
+    {
+      "cretan_word": "μολαριτός",
+      "part_of_speech": "μετοχ",
+      "origin": "Ενετική molar",
+      "modern_greek": "λυμένος (από δεσμά)"
+    },
+    {
+      "cretan_word": "πάντης",
+      "part_of_speech": "σύνδε",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "μήπως"
+    },
+    {
+      "cretan_word": "θο, όθε",
+      "part_of_speech": "πρόθε",
+      "origin": "αρχαία όθεν",
+      "modern_greek": "προς"
+    },
+    {
+      "cretan_word": "αμάλαγος",
+      "part_of_speech": "επίθε",
+      "origin": "αρχαία αμάλακτος",
+      "modern_greek": "αγνός, άθικτος, ανέπαφος"
+    },
+    {
+      "cretan_word": "μολεύω",
+      "part_of_speech": "ρήμα",
+      "origin": "μεσαιωνική Κρητική",
+      "modern_greek": "ατιμάζω, μολύνω"
+    },
+    {
+      "cretan_word": "ξεκρίνω",
+      "part_of_speech": "ρήμα",
+      "origin": "αρχαία ἐκκρίνω < εκ + κρίνω",
+      "modern_greek": "ξεχωρίζω"
+    }
+  ],
+  "meta": {
+    "title": "Κρητική διάλεκτος – λεξιλόγιο και αντιστοιχίες στη Νέα Ελληνική - Free Download",
+    "description": "Λεξιλόγιο της κρητικής διαλέκτου με μέρος του λόγου, προέλευση της λέξης και απόδοση στη Νέα Ελληνική. Contains 92 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Κρητική διάλεκτος – λεξιλόγιο και αντιστοιχίες στη Νέα Ελληνική | ListBase",
+    "seo_description": "Download Κρητική διάλεκτος – λεξιλόγιο και αντιστοιχίες στη Νέα Ελληνική — 92 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 92 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κρητική_διάλεκτος"
+    ]
+  }
+}
