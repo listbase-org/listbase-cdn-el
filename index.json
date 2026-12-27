@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-27T02:22:54.988Z",
-  "total_datasets": 610,
-  "total_records": 209191,
+  "generated": "2026-12-27T02:23:04.104Z",
+  "total_datasets": 611,
+  "total_records": 209265,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -6363,6 +6363,30 @@
         "xlsx": {
           "name": "el-archaioi-olympionikes_EL.xlsx",
           "size": 35974
+        }
+      }
+    },
+    {
+      "id": "el-archiepiskopoi-kyprou",
+      "name": "Αρχιεπίσκοποι Κύπρου – κατάλογος",
+      "category": "history",
+      "record_count": 74,
+      "columns": [
+        "name",
+        "years",
+        "notes"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Ιερά_Αρχιεπισκοπή_Κύπρου",
+      "updated": "2026-12",
+      "size": 12862,
+      "files": {
+        "csv": {
+          "name": "el-archiepiskopoi-kyprou_EL.csv",
+          "size": 6635
+        },
+        "xlsx": {
+          "name": "el-archiepiskopoi-kyprou_EL.xlsx",
+          "size": 9849
         }
       }
     },
