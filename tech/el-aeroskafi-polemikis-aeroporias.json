@@ -1,0 +1,259 @@
+{
+  "id": "el-aeroskafi-polemikis-aeroporias",
+  "name": "Αεροσκάφη και ελικόπτερα της Ελληνικής Πολεμικής Αεροπορίας σε υπηρεσία",
+  "title": "Αεροσκάφη και ελικόπτερα της Ελληνικής Πολεμικής Αεροπορίας σε υπηρεσία",
+  "description": "Κατάλογος των αεροσκαφών και ελικοπτέρων που βρίσκονται σε υπηρεσία στην Ελληνική Πολεμική Αεροπορία, με προέλευση, τύπο, έκδοση και αριθμούς.",
+  "category": "tech",
+  "source": "https://el.wikipedia.org/wiki/Κατάλογος_αεροσκαφών_της_Ελληνικής_Πολεμικής_Αεροπορίας",
+  "source_url": "https://el.wikipedia.org/wiki/Κατάλογος_αεροσκαφών_της_Ελληνικής_Πολεμικής_Αεροπορίας",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "aircraft",
+      "label": "Aircraft",
+      "type": "string"
+    },
+    {
+      "key": "origin",
+      "label": "Origin",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "variant",
+      "label": "Variant",
+      "type": "string"
+    },
+    {
+      "key": "in_service",
+      "label": "In Service",
+      "type": "string"
+    },
+    {
+      "key": "total",
+      "label": "Total",
+      "type": "number"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "aircraft": "Lockheed F-16 Fighting Falcon",
+      "origin": "ΗΠΑ",
+      "type": "Μαχητικό",
+      "variant": "F-16C/D Block 30 F-16C/D Block 50 F-16C/D Block 50+ Advanced F-16C/D Block 52+ F-16C/D Block 52+ Advanced",
+      "in_service": "32 36 1 55 30",
+      "total": "154",
+      "notes": "85 πρόκειται να αναβαθμιστούν σε επίπεδο Viper από την LM & H.A.I."
+    },
+    {
+      "aircraft": "Dassault Mirage 2000",
+      "origin": "Γαλλία",
+      "type": "Μαχητικό",
+      "variant": "Mirage 2000EGM/BGM Mirage 2000-5 Mk2",
+      "in_service": "16/2 24",
+      "total": "42",
+      "notes": ""
+    },
+    {
+      "aircraft": "McDonnell-Douglas F-4 Phantom II",
+      "origin": "ΗΠΑ Ελλάδα",
+      "type": "Μαχητικό",
+      "variant": "F-4E PI 2000",
+      "in_service": "33",
+      "total": "33",
+      "notes": "Αναβαθμίστηκαν από την H.A.I."
+    },
+    {
+      "aircraft": "Alenia C-27J Spartan",
+      "origin": "Ιταλία",
+      "type": "Μεταγωγικό",
+      "variant": "C-27J",
+      "in_service": "8",
+      "total": "8",
+      "notes": "αρχικά 12 είχαν παραγγελθεί, τα τελευταία 4 ακυρώθηκαν"
+    },
+    {
+      "aircraft": "Lockheed C-130 Hercules",
+      "origin": "ΗΠΑ",
+      "type": "Μεταγωγικό",
+      "variant": "C-130B C-130H",
+      "in_service": "5 10",
+      "total": "15",
+      "notes": "2 σε ρόλο ELINT/SIGINT"
+    },
+    {
+      "aircraft": "Gulfstream V",
+      "origin": "ΗΠΑ",
+      "type": "VIP Αεροπλανοφόρο/MEDEVAC",
+      "variant": "G500",
+      "in_service": "1",
+      "total": "1",
+      "notes": ""
+    },
+    {
+      "aircraft": "Embraer ERJ-135",
+      "origin": "Βραζιλία",
+      "type": "VIP Αεροπλανοφόρο/MEDEVAC",
+      "variant": "ERJ-135LR ERL-135BJ",
+      "in_service": "1 1",
+      "total": "2",
+      "notes": ""
+    },
+    {
+      "aircraft": "Embraer EMB-145",
+      "origin": "Βραζιλία",
+      "type": "Αεροσκάφος έγκαιρης προειδοποίησης και ελέγχου (AEW&C)",
+      "variant": "EMB-145H",
+      "in_service": "4",
+      "total": "4",
+      "notes": "επίσης γνωστά ως \"Ericsson Erieye\""
+    },
+    {
+      "aircraft": "Lockheed P-3 Orion",
+      "origin": "ΗΠΑ",
+      "type": "Αεροσκάφος ναυτικής περιπολίας",
+      "variant": "P-3B",
+      "in_service": "5",
+      "total": "5",
+      "notes": "4 πρόκειται να αναβαθμιστούν πλήρως και να ολοκληρωθούν έως το 2023, ενώ ένα έχει επανέλθει σε πλήρη πτητική κατάσταση."
+    },
+    {
+      "aircraft": "Cessna 172 Skyhawk",
+      "origin": "ΗΠΑ",
+      "type": "Εκπαιδευτικό",
+      "variant": "T-41D",
+      "in_service": "20",
+      "total": "20",
+      "notes": ""
+    },
+    {
+      "aircraft": "Beechcraft T-6 Texan II",
+      "origin": "ΗΠΑ",
+      "type": "Εκπαιδευτικό",
+      "variant": "T-6A",
+      "in_service": "45",
+      "total": "45",
+      "notes": ""
+    },
+    {
+      "aircraft": "Rockwell T-2 Buckeye",
+      "origin": "ΗΠΑ",
+      "type": "Εκπαιδευτικό",
+      "variant": "T-2C T-2E",
+      "in_service": "5 35",
+      "total": "40",
+      "notes": ""
+    },
+    {
+      "aircraft": "Tecnam P2002 Sierra",
+      "origin": "Ιταλία",
+      "type": "Εκπαιδευτικό",
+      "variant": "P2002JF",
+      "in_service": "1(+11)",
+      "total": "1(+11)",
+      "notes": "12 P2002JF παραγγέλθηκαν το Μάιο του 2018, το πρώτο παραδώθηκε τον Οκτώβριο του 2018."
+    },
+    {
+      "aircraft": "Canadair CL-215",
+      "origin": "Καναδάς",
+      "type": "Αεροπυρόσβεση/SAR/Πολλαπλών Χρήσεων",
+      "variant": "215GR",
+      "in_service": "12",
+      "total": "12",
+      "notes": ""
+    },
+    {
+      "aircraft": "Canadair CL-415",
+      "origin": "Καναδάς",
+      "type": "Αεροπυρόσβεση/SAR/Πολλαπλών Χρήσεων",
+      "variant": "415GR",
+      "in_service": "7",
+      "total": "7",
+      "notes": ""
+    },
+    {
+      "aircraft": "PZL-Mielec M-18 Dromader",
+      "origin": "Πολωνία",
+      "type": "Αεροπυρόσβεση/Παρατήρηση",
+      "variant": "M-18 M-18AS",
+      "in_service": "19 3",
+      "total": "22",
+      "notes": ""
+    },
+    {
+      "aircraft": "Agusta A109",
+      "origin": "Ιταλία",
+      "type": "Ελικόπτερο MEDEVAC",
+      "variant": "A-109E Power",
+      "in_service": "3",
+      "total": "3",
+      "notes": ""
+    },
+    {
+      "aircraft": "Eurocopter Cougar",
+      "origin": "Γαλλία",
+      "type": "Πολεμικό Ελικόπτερο SAR & SAR",
+      "variant": "AS-532Mk.2 Cougar AS-332C1 Super Puma",
+      "in_service": "6 4",
+      "total": "10",
+      "notes": "2 ακόμη ΑS-332L1 Super Puma που λειτουργούν από το Πυροσβεστικό Σώμα για αποστολές SAR και αεροπυρόσβεσης"
+    },
+    {
+      "aircraft": "Bell 212",
+      "origin": "Ιταλία",
+      "type": "VIP Ελικόπτερο/Πολλαπλών Χρήσεων",
+      "variant": "Bell-212",
+      "in_service": "4",
+      "total": "4",
+      "notes": ""
+    },
+    {
+      "aircraft": "Bell 205",
+      "origin": "Ιταλία",
+      "type": "Ελικόπτερο SAR",
+      "variant": "AB-205",
+      "in_service": "12",
+      "total": "12",
+      "notes": "κατασκευασμένο από την Agusta"
+    },
+    {
+      "aircraft": "Bell 47",
+      "origin": "ΗΠΑ",
+      "type": "Ελικόπτερο Πολλαπλών Χρήσεων",
+      "variant": "47G",
+      "in_service": "7",
+      "total": "7",
+      "notes": ""
+    },
+    {
+      "aircraft": "Pegasos ISR UAV 1/2",
+      "origin": "Ελλάδα",
+      "type": "Μη επανδρωμένο αεροσκάφος αναγνώρισης (UAV)",
+      "variant": "E1-79 Pegasus Block I E1-79 Pegasus II Block I",
+      "in_service": "10 16",
+      "total": "26",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Αεροσκάφη και ελικόπτερα της Ελληνικής Πολεμικής Αεροπορίας σε υπηρεσία - Free Download",
+    "description": "Κατάλογος των αεροσκαφών και ελικοπτέρων που βρίσκονται σε υπηρεσία στην Ελληνική Πολεμική Αεροπορία, με προέλευση, τύπο, έκδοση και αριθμούς. Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Αεροσκάφη και ελικόπτερα της Ελληνικής Πολεμικής Αεροπορίας σε υπηρεσία | ListBase",
+    "seo_description": "Download Αεροσκάφη και ελικόπτερα της Ελληνικής Πολεμικής Αεροπορίας σε υπηρεσία — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Κατάλογος_αεροσκαφών_της_Ελληνικής_Πολεμικής_Αεροπορίας"
+    ]
+  }
+}

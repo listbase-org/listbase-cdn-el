@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-27T02:23:04.104Z",
-  "total_datasets": 611,
-  "total_records": 209265,
+  "generated": "2026-12-27T02:23:12.418Z",
+  "total_datasets": 612,
+  "total_records": 209287,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "time",
@@ -15373,6 +15373,34 @@
         "xlsx": {
           "name": "el-souper-kap-elladas_EL.xlsx",
           "size": 7309
+        }
+      }
+    },
+    {
+      "id": "el-aeroskafi-polemikis-aeroporias",
+      "name": "Αεροσκάφη και ελικόπτερα της Ελληνικής Πολεμικής Αεροπορίας σε υπηρεσία",
+      "category": "tech",
+      "record_count": 22,
+      "columns": [
+        "aircraft",
+        "origin",
+        "type",
+        "variant",
+        "in_service",
+        "total",
+        "notes"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατάλογος_αεροσκαφών_της_Ελληνικής_Πολεμικής_Αεροπορίας",
+      "updated": "2026-12",
+      "size": 9134,
+      "files": {
+        "csv": {
+          "name": "el-aeroskafi-polemikis-aeroporias_EL.csv",
+          "size": 3407
+        },
+        "xlsx": {
+          "name": "el-aeroskafi-polemikis-aeroporias_EL.xlsx",
+          "size": 8882
         }
       }
     },
