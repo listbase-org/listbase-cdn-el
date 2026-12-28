@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-27T02:23:12.418Z",
-  "total_datasets": 612,
-  "total_records": 209287,
+  "generated": "2026-12-28T02:15:03.120Z",
+  "total_datasets": 613,
+  "total_records": 209426,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "reference",
@@ -7672,6 +7672,34 @@
         "xlsx": {
           "name": "el-dimotikes-ekloges-2023-2019_EL.xlsx",
           "size": 91422
+        }
+      }
+    },
+    {
+      "id": "el-diplomatikes-apostoles-elladas",
+      "name": "Διπλωματικές αποστολές της Ελλάδας",
+      "category": "politics",
+      "record_count": 139,
+      "columns": [
+        "periochi",
+        "kratos_i_organismos",
+        "poli",
+        "kratos",
+        "archi",
+        "paralliles_diapistefseis",
+        "simeioseis"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 45105,
+      "files": {
+        "csv": {
+          "name": "el-diplomatikes-apostoles-elladas_EL.csv",
+          "size": 20113
+        },
+        "xlsx": {
+          "name": "el-diplomatikes-apostoles-elladas_EL.xlsx",
+          "size": 14120
         }
       }
     },

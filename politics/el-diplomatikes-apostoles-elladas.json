@@ -1,0 +1,1312 @@
+{
+  "id": "el-diplomatikes-apostoles-elladas",
+  "name": "Διπλωματικές αποστολές της Ελλάδας",
+  "title": "Διπλωματικές αποστολές της Ελλάδας",
+  "description": "Πρεσβείες, προξενεία και μόνιμες αντιπροσωπείες της Ελλάδας στο εξωτερικό, ανά ήπειρο, με πόλη, είδος αρχής και παράλληλες διαπιστεύσεις.",
+  "category": "politics",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 139,
+  "columns": [
+    {
+      "key": "periochi",
+      "label": "Periochi",
+      "type": "string"
+    },
+    {
+      "key": "kratos_i_organismos",
+      "label": "Kratos I Organismos",
+      "type": "string"
+    },
+    {
+      "key": "poli",
+      "label": "Poli",
+      "type": "string"
+    },
+    {
+      "key": "kratos",
+      "label": "Kratos",
+      "type": "string"
+    },
+    {
+      "key": "archi",
+      "label": "Archi",
+      "type": "string"
+    },
+    {
+      "key": "paralliles_diapistefseis",
+      "label": "Paralliles Diapistefseis",
+      "type": "string"
+    },
+    {
+      "key": "simeioseis",
+      "label": "Simeioseis",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Αλγερία",
+      "poli": "Αλγέρι",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Λαϊκή Δημοκρατία του Κονγκό",
+      "poli": "Κινσάσα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Ανγκόλα; Κεντροαφρικανική Δημοκρατία; Τσαντ; Δημοκρατία του Κονγκό; Γκαμπόν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Αίγυπτος",
+      "poli": "Κάιρο",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Ερυθραία; Σουδάν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Αίγυπτος",
+      "poli": "Αλεξάνδρεια",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Ερυθραία; Σουδάν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Αιθιοπία",
+      "poli": "Αντίς Αμπέμπα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Τζιμπουτί; Νότιο Σουδάν Διεθνείς Οργανισμοί : Αφρικανική Ένωση",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Κένυα",
+      "poli": "Ναϊρόμπι",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μπουρούντι; Κομόρες; Μαδαγασκάρη; Μαυρίκιος; Ρουάντα; Σεϋχέλλες; Σομαλία; Τανζανία; Ουγκάντα Διεθνείς Οργανισμοί : Οργανισμός Ηνωμένων Εθνών; Περιβαλλοντικό Πρόγραμμα των Ηνωμένων Εθνών; Πρόγραμμα Ανθρώπινων Εγκαταστάσεων των Ηνωμένων Εθνών",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Λιβύη",
+      "poli": "Τρίπολη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Λιβύη",
+      "poli": "Βεγγάζη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Μαρόκο",
+      "poli": "Ραμπάτ",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μαυριτανία",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Νιγηρία",
+      "poli": "Αμπούτζα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μπενίν; Μπουρκίνα Φάσο; Καμερούν; Ισημερινή Γουινέα; Γκάνα; Λιβερία; Σιέρα Λεόνε; Τόγκο Διεθνείς Οργανισμοί : Δυτικοαφρικανική Οικονομική και Νομισματική Ένωση",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Σενεγάλη",
+      "poli": "Ντακάρ",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Πράσινο Ακρωτήριο; Γκάμπια; Γουινέα; Γουινέα-Μπισάου; Ακτή Ελεφαντοστού; Μάλι; Νίγηρας",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Νότια Αφρική",
+      "poli": "Πρετόρια",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μποτσουάνα; Εσουατίνι; Λεσότο; Μοζαμβίκη; Ναμίμπια",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Νότια Αφρική",
+      "poli": "Γιοχάνεσμπουργκ",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μποτσουάνα; Εσουατίνι; Λεσότο; Μοζαμβίκη; Ναμίμπια",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Νότια Αφρική",
+      "poli": "Κέιπ Τάουν",
+      "kratos": "",
+      "archi": "Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μποτσουάνα; Εσουατίνι; Λεσότο; Μοζαμβίκη; Ναμίμπια",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Τυνησία",
+      "poli": "Τύνιδα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αφρική",
+      "kratos_i_organismos": "Ζιμπάμπουε",
+      "poli": "Χαράρε",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μαλάουι; Ζάμπια",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Αργεντινή",
+      "poli": "Μπουένος Άιρες",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Βολιβία",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Βραζιλία",
+      "poli": "Μπραζίλια",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Σουρινάμ",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Βραζιλία",
+      "poli": "Άγιος Παύλος ( Σαν Πάουλο )",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Σουρινάμ",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Καναδάς",
+      "poli": "Οττάβα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Καναδάς",
+      "poli": "Μόντρεαλ",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Καναδάς",
+      "poli": "Τορόντο",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Καναδάς",
+      "poli": "Βανκούβερ",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Χιλή",
+      "poli": "Σαντιάγο",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Κούβα",
+      "poli": "Αβάνα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Αντίγκουα και Μπαρμπούντα; Δομινίκα; Δομινικανή Δημοκρατία; Γουιάνα; Αϊτή; Άγιος Χριστόφορος και Νέβις",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Μεξικό",
+      "poli": "Πόλη του Μεξικού",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μπελίζ; Ελ Σαλβαδόρ; Γουατεμάλα; Ονδούρα; Νικαράγουα",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Παναμάς",
+      "poli": "Πόλη του Παναμά",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μπαρμπάντος; Κόστα Ρίκα; Τζαμάικα; Αγία Λουκία; Άγιος Βικέντιος και Γρεναδίνες; Τρινιντάντ και Tομπάγκο",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Περού",
+      "poli": "Λίμα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Κολομβία; Ισημερινός",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Ηνωμένες Πολιτείες",
+      "poli": "Ουάσινγκτον",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μπαχάμες Διεθνείς Οργανισμοί : Οργανισμός Αμερικανικών Κρατών",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Ηνωμένες Πολιτείες",
+      "poli": "Βοστώνη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μπαχάμες Διεθνείς Οργανισμοί : Οργανισμός Αμερικανικών Κρατών",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Ηνωμένες Πολιτείες",
+      "poli": "Σικάγο",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μπαχάμες Διεθνείς Οργανισμοί : Οργανισμός Αμερικανικών Κρατών",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Ηνωμένες Πολιτείες",
+      "poli": "Λος Άντζελες",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μπαχάμες Διεθνείς Οργανισμοί : Οργανισμός Αμερικανικών Κρατών",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Ηνωμένες Πολιτείες",
+      "poli": "Νέα Υόρκη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μπαχάμες Διεθνείς Οργανισμοί : Οργανισμός Αμερικανικών Κρατών",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Ηνωμένες Πολιτείες",
+      "poli": "Σαν Φρανσίσκο",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μπαχάμες Διεθνείς Οργανισμοί : Οργανισμός Αμερικανικών Κρατών",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Ηνωμένες Πολιτείες",
+      "poli": "Τάμπα",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μπαχάμες Διεθνείς Οργανισμοί : Οργανισμός Αμερικανικών Κρατών",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Ηνωμένες Πολιτείες",
+      "poli": "Ατλάντα",
+      "kratos": "",
+      "archi": "Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μπαχάμες Διεθνείς Οργανισμοί : Οργανισμός Αμερικανικών Κρατών",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Ηνωμένες Πολιτείες",
+      "poli": "Χιούστον",
+      "kratos": "",
+      "archi": "Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μπαχάμες Διεθνείς Οργανισμοί : Οργανισμός Αμερικανικών Κρατών",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Ουρουγουάη",
+      "poli": "Μοντεβιδέο",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Παραγουάη",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Αμερική",
+      "kratos_i_organismos": "Βενεζουέλα",
+      "poli": "Καράκας",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Αρμενία",
+      "poli": "Γερεβάν",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Αζερμπαϊτζάν",
+      "poli": "Μπακού",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Κίνα",
+      "poli": "Πεκίνο",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μογγολία",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Κίνα",
+      "poli": "Γκουανγκζού",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μογγολία",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Κίνα",
+      "poli": "Σαγκάη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Μογγολία",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Γεωργία",
+      "poli": "Τυφλίδα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ινδία",
+      "poli": "Νέο Δελχί",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μπανγκλαντές; Μαλδίβες; Νεπάλ; Σρι Λάνκα",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ινδονησία",
+      "poli": "Τζακάρτα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μαλαισία Διεθνείς Οργανισμοί : Ένωση Χωρών της Νοτιοανατολικής Ασίας",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ιράν",
+      "poli": "Τεχεράνη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ιράκ",
+      "poli": "Βαγδάτη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ιράκ",
+      "poli": "Αρμπίλ",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ισραήλ",
+      "poli": "Τελ Αβίβ",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ισραήλ",
+      "poli": "Ιερουσαλήμ",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ιαπωνία",
+      "poli": "Τόκιο",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Νήσοι Μάρσαλ; Ομόσπονδες Πολιτείες της Μικρονησίας; Τουβαλού",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ιορδανία",
+      "poli": "Αμμάν",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Καζακστάν",
+      "poli": "Αστανά",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Κιργιστάν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Κουβέιτ",
+      "poli": "Πόλη του Κουβέιτ",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μπαχρέιν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Λίβανος",
+      "poli": "Βηρυτός",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Πακιστάν",
+      "poli": "Ισλαμαμπάντ",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Αφγανιστάν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Φιλιππίνες",
+      "poli": "Μανίλα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Παλάου",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Κατάρ",
+      "poli": "Ντόχα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Σαουδική Αραβία",
+      "poli": "Ριάντ",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Ομάν; Υεμένη",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Σιγκαπούρη",
+      "poli": "Σιγκαπούρη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μπρουνέι; Ανατολικό Τιμόρ",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Νότια Κορέα",
+      "poli": "Σεούλ",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Βόρεια Κορέα",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Συρία",
+      "poli": "Δαμασκός",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ταϊλάνδη",
+      "poli": "Μπανγκόκ",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Καμπότζη; Μιανμάρ",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Τουρκία",
+      "poli": "Άγκυρα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Τουρκία",
+      "poli": "Κωνσταντινούπολη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Τουρκία",
+      "poli": "Σμύρνη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Τουρκία",
+      "poli": "Αδριανούπολη",
+      "kratos": "",
+      "archi": "Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ηνωμένα Αραβικά Εμιράτα",
+      "poli": "Άμπου Ντάμπι",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Ουζμπεκιστάν",
+      "poli": "Τασκένδη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ασία",
+      "kratos_i_organismos": "Βιετνάμ",
+      "poli": "Ανόι",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Λάος",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Αλβανία",
+      "poli": "Τίρανα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Αλβανία",
+      "poli": "Αργυρόκαστρο",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Αλβανία",
+      "poli": "Κορυτσά",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Αυστρία",
+      "poli": "Βιέννη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Διεθνείς Οργανισμοί : Οργανισμός Ηνωμένων Εθνών; Διεθνής Υπηρεσία Ατομικής Ενέργειας; Οργάνωση των Ηνωμένων Εθνών για τη Βιομηχανική Ανάπτυξη (UNIDO); Γραφείο των Ηνωμένων Εθνών για τον Έλεγχο των Ναρκωτικών και την Πρόληψη του Εγκλήματος (UNODC); Επιτροπή των Ηνωμένων Εθνών για το Δίκαιο του Διεθνούς Εμπορίου (UNCITRAL)",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Βοσνία και Ερζεγοβίνη",
+      "poli": "Σαράγεβο",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Βέλγιο",
+      "poli": "Βρυξέλλες",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Βουλγαρία",
+      "poli": "Σόφια",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Κροατία",
+      "poli": "Ζάγκρεμπ",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Κύπρος",
+      "poli": "Λευκωσία",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Τσεχία",
+      "poli": "Πράγα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Δανία",
+      "poli": "Κοπεγχάγη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Εσθονία",
+      "poli": "Τάλιν",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Φινλανδία",
+      "poli": "Ελσίνκι",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Γαλλία",
+      "poli": "Παρίσι",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Μονακό",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Γερμανία",
+      "poli": "Βερολίνο",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Γερμανία",
+      "poli": "Ντύσσελντορφ",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Γερμανία",
+      "poli": "Φραγκφούρτη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Γερμανία",
+      "poli": "Αμβούργο",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Γερμανία",
+      "poli": "Μόναχο",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Γερμανία",
+      "poli": "Στουτγκάρδη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Βατικανό",
+      "poli": "Ρώμη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κυρίαρχη Οντότητα : Κυρίαρχο Στρατιωτικό Τάγμα της Μάλτας",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ουγγαρία",
+      "poli": "Βουδαπέστη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ιρλανδία",
+      "poli": "Δουβλίνο",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ιταλία",
+      "poli": "Ρώμη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Άγιος Μαρίνος International Organizations : Διεθνής Οργάνωση Τροφίμων και Γεωργίας; Διεθνές Ταμείο Αγροτικής Ανάπτυξης; Παγκόσμιο Πρόγραμμα Σίτισης",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Κοσσυφοπέδιο",
+      "poli": "Πρίστινα",
+      "kratos": "",
+      "archi": "Γραφείο Συνδέσμου",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Λετονία",
+      "poli": "Ρίγα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Λιθουανία",
+      "poli": "Βίλνιους",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Λουξεμβούργο",
+      "poli": "Πόλη του Λουξεμβούργου",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Μάλτα",
+      "poli": "Βαλέτα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Μολδαβία",
+      "poli": "Κισινάου",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Μαυροβούνιο",
+      "poli": "Ποντγκόριτσα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ολλανδία",
+      "poli": "Χάγη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Διεθνείς Οργανισμοί : Οργανισμός για την Απαγόρευση των Χημικών Όπλων",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Βόρεια Μακεδονία",
+      "poli": "Σκόπια",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Βόρεια Μακεδονία",
+      "poli": "Μοναστήρι",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Νορβηγία",
+      "poli": "Όσλο",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Ισλανδία",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Πολωνία",
+      "poli": "Βαρσοβία",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Πορτογαλία",
+      "poli": "Λισαβόνα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Σάο Τομέ και Πρίνσιπε",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ρουμανία",
+      "poli": "Βουκουρέστι",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ρωσία",
+      "poli": "Μόσχα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Λευκορωσία; Τατζικιστάν; Τουρκμενιστάν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ρωσία",
+      "poli": "Αγία Πετρούπολη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Λευκορωσία; Τατζικιστάν; Τουρκμενιστάν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ρωσία",
+      "poli": "Νοβοροσσίσκ",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Λευκορωσία; Τατζικιστάν; Τουρκμενιστάν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ρωσία",
+      "poli": "Μαριούπολη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Λευκορωσία; Τατζικιστάν; Τουρκμενιστάν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Σερβία",
+      "poli": "Βελιγράδι",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Σλοβακία",
+      "poli": "Μπρατισλάβα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Σλοβενία",
+      "poli": "Λιουμπλιάνα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ισπανία",
+      "poli": "Μαδρίτη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Ανδόρρα",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Σουηδία",
+      "poli": "Στοκχόλμη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ελβετία",
+      "poli": "Βέρνη",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Λίχτενσταϊν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ελβετία",
+      "poli": "Γενεύη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Λίχτενσταϊν",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ουκρανία",
+      "poli": "Κίεβο",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ουκρανία",
+      "poli": "Οδησσός",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ηνωμένο Βασίλειο",
+      "poli": "Λονδίνο",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ευρώπη",
+      "kratos_i_organismos": "Ηνωμένο Βασίλειο",
+      "poli": "Μάντσεστερ",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ωκεανία",
+      "kratos_i_organismos": "Αυστραλία",
+      "poli": "Καμπέρα",
+      "kratos": "",
+      "archi": "Πρεσβεία",
+      "paralliles_diapistefseis": "Κράτη : Φίτζι; Κιριμπάτι; Ναουρού; Νέα Ζηλανδία; Παπούα Νέα Γουινέα; Σαμόα; Νήσοι Σολομώντα; Τόνγκα",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ωκεανία",
+      "kratos_i_organismos": "Αυστραλία",
+      "poli": "Αδελαΐδα",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Φίτζι; Κιριμπάτι; Ναουρού; Νέα Ζηλανδία; Παπούα Νέα Γουινέα; Σαμόα; Νήσοι Σολομώντα; Τόνγκα",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ωκεανία",
+      "kratos_i_organismos": "Αυστραλία",
+      "poli": "Μελβούρνη",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Φίτζι; Κιριμπάτι; Ναουρού; Νέα Ζηλανδία; Παπούα Νέα Γουινέα; Σαμόα; Νήσοι Σολομώντα; Τόνγκα",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ωκεανία",
+      "kratos_i_organismos": "Αυστραλία",
+      "poli": "Σίδνεϊ",
+      "kratos": "",
+      "archi": "Γενικό Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Φίτζι; Κιριμπάτι; Ναουρού; Νέα Ζηλανδία; Παπούα Νέα Γουινέα; Σαμόα; Νήσοι Σολομώντα; Τόνγκα",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Ωκεανία",
+      "kratos_i_organismos": "Αυστραλία",
+      "poli": "Περθ",
+      "kratos": "",
+      "archi": "Προξενείο",
+      "paralliles_diapistefseis": "Κράτη : Φίτζι; Κιριμπάτι; Ναουρού; Νέα Ζηλανδία; Παπούα Νέα Γουινέα; Σαμόα; Νήσοι Σολομώντα; Τόνγκα",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Μόνιμες αποστολές σε διεθνείς οργανισμούς",
+      "kratos_i_organismos": "Συμβούλιο της Ευρώπης",
+      "poli": "Στρασβούργο",
+      "kratos": "Γαλλία",
+      "archi": "Μόνιμη Αντιπροσωπεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Μόνιμες αποστολές σε διεθνείς οργανισμούς",
+      "kratos_i_organismos": "Ευρωπαϊκή Ένωση",
+      "poli": "Βρυξέλλες",
+      "kratos": "Βέλγιο",
+      "archi": "Μόνιμη Αντιπροσωπεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Μόνιμες αποστολές σε διεθνείς οργανισμούς",
+      "kratos_i_organismos": "Διεθνής Οργανισμός Πολιτικής Αεροπορίας",
+      "poli": "Μόντρεαλ",
+      "kratos": "Καναδάς",
+      "archi": "Μόνιμη Αντιπροσωπεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Μόνιμες αποστολές σε διεθνείς οργανισμούς",
+      "kratos_i_organismos": "NATO",
+      "poli": "Βρυξέλλες",
+      "kratos": "Βέλγιο",
+      "archi": "Μόνιμη Αντιπροσωπεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Μόνιμες αποστολές σε διεθνείς οργανισμούς",
+      "kratos_i_organismos": "Οργανισμός Οικονομικής Συνεργασίας και Ανάπτυξης",
+      "poli": "Παρίσι",
+      "kratos": "Γαλλία",
+      "archi": "Μόνιμη Αντιπροσωπεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Μόνιμες αποστολές σε διεθνείς οργανισμούς",
+      "kratos_i_organismos": "Οργανισμός για την Ασφάλεια και τη Συνεργασία στην Ευρώπη",
+      "poli": "Βιέννη",
+      "kratos": "Αυστρία",
+      "archi": "Μόνιμη Αντιπροσωπεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Μόνιμες αποστολές σε διεθνείς οργανισμούς",
+      "kratos_i_organismos": "Οργανισμός Ηνωμένων Εθνών",
+      "poli": "Νέα Υόρκη",
+      "kratos": "Ηνωμένες Πολιτείες Αμερικής",
+      "archi": "Μόνιμη Αντιπροσωπεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Μόνιμες αποστολές σε διεθνείς οργανισμούς",
+      "kratos_i_organismos": "Οργανισμός Ηνωμένων Εθνών",
+      "poli": "Γενεύη",
+      "kratos": "Ελβετία",
+      "archi": "Μόνιμη Αντιπροσωπεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    },
+    {
+      "periochi": "Μόνιμες αποστολές σε διεθνείς οργανισμούς",
+      "kratos_i_organismos": "UNESCO",
+      "poli": "Παρίσι",
+      "kratos": "Γαλλία",
+      "archi": "Μόνιμη Αντιπροσωπεία",
+      "paralliles_diapistefseis": "",
+      "simeioseis": ""
+    }
+  ],
+  "meta": {
+    "title": "Διπλωματικές αποστολές της Ελλάδας - Free Download",
+    "description": "Πρεσβείες, προξενεία και μόνιμες αντιπροσωπείες της Ελλάδας στο εξωτερικό, ανά ήπειρο, με πόλη, είδος αρχής και παράλληλες διαπιστεύσεις. Contains 139 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Διπλωματικές αποστολές της Ελλάδας | ListBase",
+    "seo_description": "Download Διπλωματικές αποστολές της Ελλάδας — 139 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 139 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
