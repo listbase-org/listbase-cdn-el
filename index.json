@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-28T02:15:03.120Z",
-  "total_datasets": 613,
-  "total_records": 209426,
+  "generated": "2026-12-28T02:15:13.353Z",
+  "total_datasets": 614,
+  "total_records": 209442,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -1780,6 +1780,33 @@
         "xlsx": {
           "name": "el-ypourgoi-politismou_EL.xlsx",
           "size": 9013
+        }
+      }
+    },
+    {
+      "id": "el-aep-ana-perifereia",
+      "name": "ΑΕΠ των περιφερειών της Ελλάδας",
+      "category": "economy",
+      "record_count": 16,
+      "columns": [
+        "aa",
+        "periochi",
+        "synoliko_aep_dis_evro",
+        "pososto",
+        "afxisi",
+        "kata_kefalin"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5051,
+      "files": {
+        "csv": {
+          "name": "el-aep-ana-perifereia_EL.csv",
+          "size": 1107
+        },
+        "xlsx": {
+          "name": "el-aep-ana-perifereia_EL.xlsx",
+          "size": 7754
         }
       }
     },

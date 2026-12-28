@@ -1,0 +1,184 @@
+{
+  "id": "el-aep-ana-perifereia",
+  "name": "ΑΕΠ των περιφερειών της Ελλάδας",
+  "title": "ΑΕΠ των περιφερειών της Ελλάδας",
+  "description": "Ακαθάριστο εγχώριο προϊόν των περιφερειών της Ελλάδας: συνολικό ΑΕΠ, ποσοστό, αύξηση και κατά κεφαλήν ΑΕΠ.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "aa",
+      "label": "Aa",
+      "type": "number"
+    },
+    {
+      "key": "periochi",
+      "label": "Periochi",
+      "type": "string"
+    },
+    {
+      "key": "synoliko_aep_dis_evro",
+      "label": "Synoliko Aep Dis Evro",
+      "type": "string"
+    },
+    {
+      "key": "pososto",
+      "label": "Pososto",
+      "type": "string"
+    },
+    {
+      "key": "afxisi",
+      "label": "Afxisi",
+      "type": "number"
+    },
+    {
+      "key": "kata_kefalin",
+      "label": "Kata Kefalin",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "aa": "1",
+      "periochi": "Αττική",
+      "synoliko_aep_dis_evro": "€95.758",
+      "pososto": "48,8",
+      "afxisi": "9",
+      "kata_kefalin": "€29.732"
+    },
+    {
+      "aa": "2",
+      "periochi": "Κεντρική Μακεδονία",
+      "synoliko_aep_dis_evro": "€27.207",
+      "pososto": "13,9",
+      "afxisi": "5,8",
+      "kata_kefalin": "€16.982"
+    },
+    {
+      "aa": "3",
+      "periochi": "Θεσσαλία",
+      "synoliko_aep_dis_evro": "€9.963",
+      "pososto": "5,1",
+      "afxisi": "6,1",
+      "kata_kefalin": "€16.286"
+    },
+    {
+      "aa": "4",
+      "periochi": "Κρήτη",
+      "synoliko_aep_dis_evro": "€10.068",
+      "pososto": "5,1",
+      "afxisi": "9,4",
+      "kata_kefalin": "€18.345"
+    },
+    {
+      "aa": "5",
+      "periochi": "Δυτική Ελλάδα",
+      "synoliko_aep_dis_evro": "€8.478",
+      "pososto": "4,3",
+      "afxisi": "5,5",
+      "kata_kefalin": "€15.210"
+    },
+    {
+      "aa": "6",
+      "periochi": "Στερεά Ελλάδα",
+      "synoliko_aep_dis_evro": "€8.807",
+      "pososto": "4,5",
+      "afxisi": "0,3",
+      "kata_kefalin": "€18.469"
+    },
+    {
+      "aa": "7",
+      "periochi": "Πελοπόννησος",
+      "synoliko_aep_dis_evro": "€8.755",
+      "pososto": "4,5",
+      "afxisi": "4",
+      "kata_kefalin": "€17.841"
+    },
+    {
+      "aa": "8",
+      "periochi": "Ανατολική Μακεδονία και Θράκη",
+      "synoliko_aep_dis_evro": "€7.097",
+      "pososto": "3,6",
+      "afxisi": "4,2",
+      "kata_kefalin": "€13.840"
+    },
+    {
+      "aa": "9",
+      "periochi": "Νότιο Αιγαίο",
+      "synoliko_aep_dis_evro": "€6.479",
+      "pososto": "3,3",
+      "afxisi": "11,9",
+      "kata_kefalin": "€21.610"
+    },
+    {
+      "aa": "10",
+      "periochi": "Ήπειρος",
+      "synoliko_aep_dis_evro": "€3.934",
+      "pososto": "2",
+      "afxisi": "7,3",
+      "kata_kefalin": "€13.789"
+    },
+    {
+      "aa": "11",
+      "periochi": "Δυτική Μακεδονία",
+      "synoliko_aep_dis_evro": "€3.510",
+      "pososto": "1,8",
+      "afxisi": "-2,4",
+      "kata_kefalin": "€15.543"
+    },
+    {
+      "aa": "12",
+      "periochi": "Επτάνησα",
+      "synoliko_aep_dis_evro": "€3.402",
+      "pososto": "1,7",
+      "afxisi": "13,6",
+      "kata_kefalin": "€19.502"
+    },
+    {
+      "aa": "13",
+      "periochi": "Βόρειο Αιγαίο",
+      "synoliko_aep_dis_evro": "€2.595",
+      "pososto": "1,3",
+      "afxisi": "8,5",
+      "kata_kefalin": "€13.136"
+    },
+    {
+      "aa": "14",
+      "periochi": "Άγιον Όρος",
+      "synoliko_aep_dis_evro": "Δ/Ε",
+      "pososto": "Δ/Ε",
+      "afxisi": "Δ/Ε",
+      "kata_kefalin": "Δ/Ε"
+    },
+    {
+      "aa": "",
+      "periochi": "Ελλάδα",
+      "synoliko_aep_dis_evro": "€196.051",
+      "pososto": "100.0",
+      "afxisi": "7,5",
+      "kata_kefalin": "€21.301"
+    },
+    {
+      "aa": "",
+      "periochi": "ΕΕ",
+      "synoliko_aep_dis_evro": "€17.235,522",
+      "pososto": "Δ/Ε",
+      "afxisi": "0,5",
+      "kata_kefalin": "€38.100"
+    }
+  ],
+  "meta": {
+    "title": "ΑΕΠ των περιφερειών της Ελλάδας - Free Download",
+    "description": "Ακαθάριστο εγχώριο προϊόν των περιφερειών της Ελλάδας: συνολικό ΑΕΠ, ποσοστό, αύξηση και κατά κεφαλήν ΑΕΠ. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "ΑΕΠ των περιφερειών της Ελλάδας | ListBase",
+    "seo_description": "Download ΑΕΠ των περιφερειών της Ελλάδας — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
