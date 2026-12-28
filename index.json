@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-28T02:15:13.353Z",
-  "total_datasets": 614,
-  "total_records": 209442,
+  "generated": "2026-12-28T02:15:22.900Z",
+  "total_datasets": 615,
+  "total_records": 210021,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 24
+      "dataset_count": 25
     },
     {
       "id": "health",
@@ -5637,6 +5637,31 @@
         "xlsx": {
           "name": "el-katarraktes_EL.xlsx",
           "size": 8069
+        }
+      }
+    },
+    {
+      "id": "el-koinotites-kyprou-plithysmos-2011",
+      "name": "Κοινότητες της Κύπρου και πληθυσμός (2011)",
+      "category": "geography",
+      "record_count": 579,
+      "columns": [
+        "aa",
+        "onomasia",
+        "eparchia",
+        "plithysmos_2011"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 99966,
+      "files": {
+        "csv": {
+          "name": "el-koinotites-kyprou-plithysmos-2011_EL.csv",
+          "size": 46748
+        },
+        "xlsx": {
+          "name": "el-koinotites-kyprou-plithysmos-2011_EL.xlsx",
+          "size": 26537
         }
       }
     },
