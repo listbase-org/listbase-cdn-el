@@ -1,0 +1,88 @@
+{
+  "id": "el-kentra-ygeias-ana-perifereia",
+  "name": "Κέντρα Υγείας της Ελλάδας ανά περιφέρεια",
+  "title": "Κέντρα Υγείας της Ελλάδας ανά περιφέρεια",
+  "description": "Αριθμός Κέντρων Υγείας της πρωτοβάθμιας φροντίδας σε κάθε περιφέρεια της Ελλάδας, σύμφωνα με το άρθρο για το Εθνικό Σύστημα Υγείας.",
+  "category": "health",
+  "source": "https://el.wikipedia.org/wiki/%CE%95%CE%B8%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CF%8D%CF%83%CF%84%CE%B7%CE%BC%CE%B1_%CE%A5%CE%B3%CE%B5%CE%AF%CE%B1%CF%82_(%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1)",
+  "source_url": "https://el.wikipedia.org/wiki/%CE%95%CE%B8%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CF%8D%CF%83%CF%84%CE%B7%CE%BC%CE%B1_%CE%A5%CE%B3%CE%B5%CE%AF%CE%B1%CF%82_(%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1)",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "health_centers",
+      "label": "Health Centers",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Ανατολικής Μακεδονίας και Θράκης",
+      "health_centers": "20"
+    },
+    {
+      "region": "Κεντρικής Μακεδονίας",
+      "health_centers": "46"
+    },
+    {
+      "region": "Δυτικής Μακεδονίας",
+      "health_centers": "11"
+    },
+    {
+      "region": "Ηπείρου",
+      "health_centers": "20"
+    },
+    {
+      "region": "Θεσσαλίας",
+      "health_centers": "21"
+    },
+    {
+      "region": "Στερεάς Ελλάδας",
+      "health_centers": "23"
+    },
+    {
+      "region": "Ιονίων Νήσων",
+      "health_centers": "12"
+    },
+    {
+      "region": "Δυτικής Ελλάδας",
+      "health_centers": "29"
+    },
+    {
+      "region": "Πελοποννήσου",
+      "health_centers": "30"
+    },
+    {
+      "region": "Αττικής",
+      "health_centers": "57"
+    },
+    {
+      "region": "Βορείου Αιγαίου",
+      "health_centers": "10"
+    },
+    {
+      "region": "Νοτίου Αιγαίου",
+      "health_centers": "14"
+    },
+    {
+      "region": "Κρήτης",
+      "health_centers": "19"
+    }
+  ],
+  "meta": {
+    "title": "Κέντρα Υγείας της Ελλάδας ανά περιφέρεια - Free Download",
+    "description": "Αριθμός Κέντρων Υγείας της πρωτοβάθμιας φροντίδας σε κάθε περιφέρεια της Ελλάδας, σύμφωνα με το άρθρο για το Εθνικό Σύστημα Υγείας. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Κέντρα Υγείας της Ελλάδας ανά περιφέρεια | ListBase",
+    "seo_description": "Download Κέντρα Υγείας της Ελλάδας ανά περιφέρεια — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/%CE%95%CE%B8%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CF%8D%CF%83%CF%84%CE%B7%CE%BC%CE%B1_%CE%A5%CE%B3%CE%B5%CE%AF%CE%B1%CF%82_(%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1)"
+    ]
+  }
+}
