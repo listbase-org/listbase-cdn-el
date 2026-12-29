@@ -1,0 +1,254 @@
+{
+  "id": "el-kypello-kalathosfairisis-gynaikon",
+  "name": "Τελικοί Κυπέλλου Ελλάδας καλαθοσφαίρισης γυναικών",
+  "title": "Τελικοί Κυπέλλου Ελλάδας καλαθοσφαίρισης γυναικών",
+  "description": "Ολοκληρωμένοι τελικοί του Κυπέλλου Ελλάδας στην καλαθοσφαίριση γυναικών από το 1995–96, με νικήτρια, ηττημένη ομάδα, σκορ και τόπο διεξαγωγής.",
+  "category": "sports",
+  "source": "https://el.wikipedia.org/wiki/%CE%9A%CF%8D%CF%80%CE%B5%CE%BB%CE%BB%CE%BF_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%BF%CF%82_%CE%BA%CE%B1%CE%BB%CE%B1%CE%B8%CE%BF%CF%83%CF%86%CE%B1%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82_%CE%B3%CF%85%CE%BD%CE%B1%CE%B9%CE%BA%CF%8E%CE%BD",
+  "source_url": "https://el.wikipedia.org/wiki/%CE%9A%CF%8D%CF%80%CE%B5%CE%BB%CE%BB%CE%BF_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%BF%CF%82_%CE%BA%CE%B1%CE%BB%CE%B1%CE%B8%CE%BF%CF%83%CF%86%CE%B1%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82_%CE%B3%CF%85%CE%BD%CE%B1%CE%B9%CE%BA%CF%8E%CE%BD",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "season",
+      "label": "Season",
+      "type": "string"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    },
+    {
+      "key": "score",
+      "label": "Score",
+      "type": "string"
+    },
+    {
+      "key": "runner_up",
+      "label": "Runner Up",
+      "type": "string"
+    },
+    {
+      "key": "final_location",
+      "label": "Final Location",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "season": "1995–96",
+      "winner": "Σπόρτιγκ Αθηνών",
+      "score": "98–56",
+      "runner_up": "Γ.Α.Σ. Κομοτηνή",
+      "final_location": "Πτολεμαΐδα"
+    },
+    {
+      "season": "1996–97",
+      "winner": "Απόλλων Καλαμαριάς",
+      "score": "57–55",
+      "runner_up": "Ολυμπιακός Βόλου",
+      "final_location": "Κατερίνη"
+    },
+    {
+      "season": "1997–98",
+      "winner": "Θρίαμβος Αθηνών",
+      "score": "77–55",
+      "runner_up": "Σπόρτιγκ Αθηνών",
+      "final_location": "Μαρούσι"
+    },
+    {
+      "season": "1998–99",
+      "winner": "Σπόρτιγκ Αθηνών",
+      "score": "48–44",
+      "runner_up": "Θρίαμβος Αθηνών",
+      "final_location": "Αγία Βαρβάρα Αττικής"
+    },
+    {
+      "season": "1999–00",
+      "winner": "Παναθηναϊκός",
+      "score": "74–72",
+      "runner_up": "Απόλλων Πτολεμαΐδας",
+      "final_location": "Σέρρες"
+    },
+    {
+      "season": "2000–01",
+      "winner": "Δ.Α.Σ. Άνω Λιοσίων",
+      "score": "61–55",
+      "runner_up": "Σπόρτιγκ Αθηνών",
+      "final_location": "Νέα Ιωνία Μαγνησίας"
+    },
+    {
+      "season": "2001–02",
+      "winner": "Α.Ν.Ο. Γλυφάδας",
+      "score": "72–68",
+      "runner_up": "Μέγας Αλέξανδρος Θεσσαλονίκης",
+      "final_location": "Πανόραμα Θεσσαλονίκης"
+    },
+    {
+      "season": "2002–03",
+      "winner": "Α.Ν.Ο. Γλυφάδας",
+      "score": "66–58",
+      "runner_up": "Μέγας Αλέξανδρος Θεσσαλονίκης",
+      "final_location": "Πατήσια Αθήνας"
+    },
+    {
+      "season": "2003–04",
+      "winner": "Δ.Α.Σ. Άνω Λιοσίων",
+      "score": "64–59",
+      "runner_up": "Αστέρας Εξαρχείων",
+      "final_location": "Μετς Αθήνας"
+    },
+    {
+      "season": "2004–05",
+      "winner": "Σπόρτιγκ Αθηνών",
+      "score": "61–60",
+      "runner_up": "Δ.Α.Σ. Άνω Λιοσίων",
+      "final_location": "Βριλήσσια"
+    },
+    {
+      "season": "2005–06",
+      "winner": "Εσπερίδες Καλλιθέας",
+      "score": "61–57",
+      "runner_up": "Σπόρτιγκ Αθηνών",
+      "final_location": "Αθήνα"
+    },
+    {
+      "season": "2006–07",
+      "winner": "Εσπερίδες Καλλιθέας",
+      "score": "58–53",
+      "runner_up": "Μ.Α.Σ. Καστοριά",
+      "final_location": "Βόλος"
+    },
+    {
+      "season": "2007–08",
+      "winner": "Εσπερίδες Καλλιθέας",
+      "score": "67–53",
+      "runner_up": "Απόλλων Πτολεμαΐδας",
+      "final_location": "Βέροια"
+    },
+    {
+      "season": "2008–09",
+      "winner": "Εσπερίδες Καλλιθέας",
+      "score": "70–58",
+      "runner_up": "Α.Ο. Παλαιού Φαλήρου",
+      "final_location": "Άνω Λιόσια"
+    },
+    {
+      "season": "2009–10",
+      "winner": "Αθηναϊκός Βύρωνα",
+      "score": "87–39",
+      "runner_up": "Φ.Ε.Α. Νέας Φιλαδέλφειας–Νέας Χαλκηδόνας",
+      "final_location": "Βέροια"
+    },
+    {
+      "season": "2010–11",
+      "winner": "Αθηναϊκός Βύρωνα",
+      "score": "64–61",
+      "runner_up": "Πρωτέας Βούλας",
+      "final_location": "Ηλιούπολη"
+    },
+    {
+      "season": "2011–12",
+      "winner": "Αθηναϊκός Βύρωνα",
+      "score": "57–50",
+      "runner_up": "Εσπερίδες Καλλιθέας",
+      "final_location": "Άνω Λιόσια"
+    },
+    {
+      "season": "2012–13",
+      "winner": "Πρωτέας Βούλας",
+      "score": "52–50",
+      "runner_up": "Π.Α.Ο.Κ.",
+      "final_location": "Βόλος"
+    },
+    {
+      "season": "2013–14",
+      "winner": "Α.Ε. Σουρμένων–Ελληνικού",
+      "score": "57–55",
+      "runner_up": "Παναθηναϊκός",
+      "final_location": "Κως"
+    },
+    {
+      "season": "2014–15",
+      "winner": "Α.Ε. Σουρμένων–Ελληνικού",
+      "score": "46–42",
+      "runner_up": "Αναγέννηση Νέου Ρυσίου",
+      "final_location": "Γλυφάδα"
+    },
+    {
+      "season": "2015–16",
+      "winner": "Ολυμπιακός",
+      "score": "63–60",
+      "runner_up": "Παναθηναϊκός",
+      "final_location": "Λευκάδα"
+    },
+    {
+      "season": "2016–17",
+      "winner": "Ολυμπιακός",
+      "score": "103–68",
+      "runner_up": "Πανιώνιος Σμύρνης",
+      "final_location": "Γλυφάδα"
+    },
+    {
+      "season": "2017–18",
+      "winner": "Ολυμπιακός",
+      "score": "68–53",
+      "runner_up": "Π.Α.Ο.Κ.",
+      "final_location": "Γλυφάδα"
+    },
+    {
+      "season": "2018–19",
+      "winner": "Ολυμπιακός",
+      "score": "78–69",
+      "runner_up": "Νίκη Λευκάδας",
+      "final_location": "Χανιά"
+    },
+    {
+      "season": "2021–22",
+      "winner": "Ολυμπιακός",
+      "score": "59–48",
+      "runner_up": "Ελευθερία Μοσχάτου",
+      "final_location": "Χανιά"
+    },
+    {
+      "season": "2022–23",
+      "winner": "Παναθηναϊκός",
+      "score": "66–61",
+      "runner_up": "Ελευθερία Μοσχάτου",
+      "final_location": "Άνω Λιόσια"
+    },
+    {
+      "season": "2023–24",
+      "winner": "Παναθηναϊκός",
+      "score": "87–62",
+      "runner_up": "Εσπερίδες Καλλιθέας",
+      "final_location": "Ηράκλειο"
+    },
+    {
+      "season": "2024–25",
+      "winner": "Ολυμπιακός",
+      "score": "59–51",
+      "runner_up": "Π.Α.Σ. Γιάννινα",
+      "final_location": "Ηράκλειο"
+    },
+    {
+      "season": "2025–26",
+      "winner": "Αθηναϊκός Βύρωνα",
+      "score": "94–56",
+      "runner_up": "Πρωτέας Βούλας",
+      "final_location": "Ελευθερούπολη"
+    }
+  ],
+  "meta": {
+    "title": "Τελικοί Κυπέλλου Ελλάδας καλαθοσφαίρισης γυναικών - Free Download",
+    "description": "Ολοκληρωμένοι τελικοί του Κυπέλλου Ελλάδας στην καλαθοσφαίριση γυναικών από το 1995–96, με νικήτρια, ηττημένη ομάδα, σκορ και τόπο διεξαγωγής. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Τελικοί Κυπέλλου Ελλάδας καλαθοσφαίρισης γυναικών | ListBase",
+    "seo_description": "Download Τελικοί Κυπέλλου Ελλάδας καλαθοσφαίρισης γυναικών — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/%CE%9A%CF%8D%CF%80%CE%B5%CE%BB%CE%BB%CE%BF_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%BF%CF%82_%CE%BA%CE%B1%CE%BB%CE%B1%CE%B8%CE%BF%CF%83%CF%86%CE%B1%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82_%CE%B3%CF%85%CE%BD%CE%B1%CE%B9%CE%BA%CF%8E%CE%BD"
+    ]
+  }
+}
