@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-29T02:29:58.907Z",
-  "total_datasets": 618,
-  "total_records": 210136,
+  "generated": "2026-12-30T02:34:20.586Z",
+  "total_datasets": 619,
+  "total_records": 210146,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -7199,6 +7199,29 @@
         "xlsx": {
           "name": "el-fylakes-chorititita-kratoumenoi_EL.xlsx",
           "size": 7752
+        }
+      }
+    },
+    {
+      "id": "el-nomoi-kai-kodikes",
+      "name": "Ελληνικοί νόμοι και κώδικες",
+      "category": "law",
+      "record_count": 10,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατηγορία:Ελληνικοί_Νόμοι",
+      "updated": "2026-12",
+      "size": 6804,
+      "files": {
+        "csv": {
+          "name": "el-nomoi-kai-kodikes_EL.csv",
+          "size": 4774
+        },
+        "xlsx": {
+          "name": "el-nomoi-kai-kodikes_EL.xlsx",
+          "size": 8496
         }
       }
     },
