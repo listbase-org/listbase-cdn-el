@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-30T02:34:20.586Z",
-  "total_datasets": 619,
-  "total_records": 210146,
+  "generated": "2026-12-30T02:34:32.568Z",
+  "total_datasets": 620,
+  "total_records": 210159,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -2873,6 +2873,29 @@
         "xlsx": {
           "name": "el-attikis-seismoi-2006-2026_EL.xlsx",
           "size": 32130
+        }
+      }
+    },
+    {
+      "id": "el-dasi",
+      "name": "Δάση της Ελλάδας",
+      "category": "environment",
+      "record_count": 13,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατηγορία:Δάση_της_Ελλάδας",
+      "updated": "2026-12",
+      "size": 5399,
+      "files": {
+        "csv": {
+          "name": "el-dasi_EL.csv",
+          "size": 3355
+        },
+        "xlsx": {
+          "name": "el-dasi_EL.xlsx",
+          "size": 7972
         }
       }
     },
