@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-31T02:19:43.157Z",
-  "total_datasets": 623,
-  "total_records": 210203,
+  "generated": "2026-12-31T02:19:54.885Z",
+  "total_datasets": 624,
+  "total_records": 210218,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -7090,6 +7090,29 @@
         "xlsx": {
           "name": "el-mathites-xenes-glosses-ana-vathmida_EL.xlsx",
           "size": 9076
+        }
+      }
+    },
+    {
+      "id": "el-oroi-ellinikis-grammatikis",
+      "name": "Όροι ελληνικής γραμματικής και τονισμού",
+      "category": "language",
+      "record_count": 15,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατηγορία:Ελληνική_γραμματική",
+      "updated": "2026-12",
+      "size": 8546,
+      "files": {
+        "csv": {
+          "name": "el-oroi-ellinikis-grammatikis_EL.csv",
+          "size": 6016
+        },
+        "xlsx": {
+          "name": "el-oroi-ellinikis-grammatikis_EL.xlsx",
+          "size": 8868
         }
       }
     },
