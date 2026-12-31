@@ -1,12 +1,12 @@
 {
   "lang": "el",
-  "generated": "2026-12-30T02:34:44.505Z",
-  "total_datasets": 621,
-  "total_records": 210170,
+  "generated": "2026-12-31T02:19:31.076Z",
+  "total_datasets": 622,
+  "total_records": 210181,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -102,6 +102,30 @@
     }
   ],
   "datasets": [
+    {
+      "id": "el-agrotika-mplok-2025",
+      "name": "Αγροτικά μπλόκα και σημεία κινητοποιήσεων στην Ελλάδα (Δεκέμβριος 2025)",
+      "category": "agriculture",
+      "record_count": 11,
+      "columns": [
+        "region",
+        "location",
+        "description"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Αγροτικές_κινητοποιήσεις_στην_Ελλάδα_2025-26",
+      "updated": "2026-12",
+      "size": 4720,
+      "files": {
+        "csv": {
+          "name": "el-agrotika-mplok-2025_EL.csv",
+          "size": 1743
+        },
+        "xlsx": {
+          "name": "el-agrotika-mplok-2025_EL.xlsx",
+          "size": 7562
+        }
+      }
+    },
     {
       "id": "el-ektaseis-elion-ampelion-ana-perifereia",
       "name": "Εκτάσεις ελαιώνων, αμπελώνων και οπωρώνων ανά περιφέρεια (2010–2024)",
