@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-31T02:19:31.076Z",
-  "total_datasets": 622,
-  "total_records": 210181,
+  "generated": "2026-12-31T02:19:43.157Z",
+  "total_datasets": 623,
+  "total_records": 210203,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -16659,6 +16659,29 @@
         "xlsx": {
           "name": "el-dynamikotita-touristikon-katalymaton-ana-perifereia_EL.xlsx",
           "size": 14448
+        }
+      }
+    },
+    {
+      "id": "el-mones-agiou-orous",
+      "name": "Ιερές Μονές του Αγίου Όρους",
+      "category": "tourism",
+      "record_count": 22,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Κατηγορία:Μονές_Αγίου_Όρους",
+      "updated": "2026-12",
+      "size": 11207,
+      "files": {
+        "csv": {
+          "name": "el-mones-agiou-orous_EL.csv",
+          "size": 8451
+        },
+        "xlsx": {
+          "name": "el-mones-agiou-orous_EL.xlsx",
+          "size": 8560
         }
       }
     },
