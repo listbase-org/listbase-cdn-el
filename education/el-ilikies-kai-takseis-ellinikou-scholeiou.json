@@ -1,0 +1,130 @@
+{
+  "id": "el-ilikies-kai-takseis-ellinikou-scholeiou",
+  "name": "Ηλικίες και τάξεις στο ελληνικό σχολείο (2026–2027)",
+  "title": "Ηλικίες και τάξεις στο ελληνικό σχολείο (2026–2027)",
+  "description": "Αντιστοίχιση ηλικιών και ετών γέννησης με τις σχολικές τάξεις και τα είδη σχολείων στην Ελλάδα για το σχολικό έτος 2026–2027.",
+  "category": "education",
+  "source": "https://el.wikipedia.org/wiki/Εκπαίδευση_στην_Ελλάδα",
+  "source_url": "https://el.wikipedia.org/wiki/Εκπαίδευση_στην_Ελλάδα",
+  "updated": "2027-01",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "age",
+      "label": "Age",
+      "type": "string"
+    },
+    {
+      "key": "birth_year",
+      "label": "Birth Year",
+      "type": "number"
+    },
+    {
+      "key": "grade",
+      "label": "Grade",
+      "type": "string"
+    },
+    {
+      "key": "school_type",
+      "label": "School Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "age": "4–5",
+      "birth_year": "2022",
+      "grade": "Προνήπια ή Μικρά Νήπια",
+      "school_type": "Νηπιαγωγείο"
+    },
+    {
+      "age": "5–6",
+      "birth_year": "2021",
+      "grade": "Μεγάλα νήπια",
+      "school_type": "Νηπιαγωγείο"
+    },
+    {
+      "age": "6–7",
+      "birth_year": "2020",
+      "grade": "Α΄ Δημοτικού",
+      "school_type": "Δημοτικό Σχολείο"
+    },
+    {
+      "age": "7–8",
+      "birth_year": "2019",
+      "grade": "Β΄ Δημοτικού",
+      "school_type": "Δημοτικό Σχολείο"
+    },
+    {
+      "age": "8–9",
+      "birth_year": "2018",
+      "grade": "Γ΄ Δημοτικού",
+      "school_type": "Δημοτικό Σχολείο"
+    },
+    {
+      "age": "9–10",
+      "birth_year": "2017",
+      "grade": "Δ΄ Δημοτικού",
+      "school_type": "Δημοτικό Σχολείο"
+    },
+    {
+      "age": "10–11",
+      "birth_year": "2016",
+      "grade": "Ε΄ Δημοτικού",
+      "school_type": "Δημοτικό Σχολείο"
+    },
+    {
+      "age": "11–12",
+      "birth_year": "2015",
+      "grade": "ΣΤ΄ Δημοτικού",
+      "school_type": "Δημοτικό Σχολείο"
+    },
+    {
+      "age": "12–13",
+      "birth_year": "2014",
+      "grade": "Α΄ Γυμνασίου",
+      "school_type": "Γυμνάσιο"
+    },
+    {
+      "age": "13–14",
+      "birth_year": "2013",
+      "grade": "Β΄ Γυμνασίου",
+      "school_type": "Γυμνάσιο"
+    },
+    {
+      "age": "14–15",
+      "birth_year": "2012",
+      "grade": "Γ΄ Γυμνασίου",
+      "school_type": "Γυμνάσιο"
+    },
+    {
+      "age": "15–16",
+      "birth_year": "2011",
+      "grade": "Α΄ Λυκείου",
+      "school_type": "Λύκειο"
+    },
+    {
+      "age": "16–17",
+      "birth_year": "2010",
+      "grade": "Β΄ Λυκείου",
+      "school_type": "Λύκειο"
+    },
+    {
+      "age": "17–18",
+      "birth_year": "2009",
+      "grade": "Γ΄ Λυκείου",
+      "school_type": "Λύκειο"
+    }
+  ],
+  "meta": {
+    "title": "Ηλικίες και τάξεις στο ελληνικό σχολείο (2026–2027) - Free Download",
+    "description": "Αντιστοίχιση ηλικιών και ετών γέννησης με τις σχολικές τάξεις και τα είδη σχολείων στην Ελλάδα για το σχολικό έτος 2026–2027. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ηλικίες και τάξεις στο ελληνικό σχολείο (2026–2027) | ListBase",
+    "seo_description": "Download Ηλικίες και τάξεις στο ελληνικό σχολείο (2026–2027) — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Εκπαίδευση_στην_Ελλάδα"
+    ]
+  }
+}

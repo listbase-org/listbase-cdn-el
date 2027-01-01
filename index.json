@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2026-12-31T02:19:54.885Z",
-  "total_datasets": 624,
-  "total_records": 210218,
+  "generated": "2027-01-01T02:20:32.872Z",
+  "total_datasets": 625,
+  "total_records": 210232,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -2303,6 +2303,31 @@
         "xlsx": {
           "name": "el-epipedo-ekpaidefsis-plithysmou-ana-perifereia_EL.xlsx",
           "size": 11213
+        }
+      }
+    },
+    {
+      "id": "el-ilikies-kai-takseis-ellinikou-scholeiou",
+      "name": "Ηλικίες και τάξεις στο ελληνικό σχολείο (2026–2027)",
+      "category": "education",
+      "record_count": 14,
+      "columns": [
+        "age",
+        "birth_year",
+        "grade",
+        "school_type"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Εκπαίδευση_στην_Ελλάδα",
+      "updated": "2027-01",
+      "size": 4256,
+      "files": {
+        "csv": {
+          "name": "el-ilikies-kai-takseis-ellinikou-scholeiou_EL.csv",
+          "size": 998
+        },
+        "xlsx": {
+          "name": "el-ilikies-kai-takseis-ellinikou-scholeiou_EL.xlsx",
+          "size": 7335
         }
       }
     },
