@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2027-01-01T02:20:44.461Z",
-  "total_datasets": 626,
-  "total_records": 210264,
+  "generated": "2027-01-01T02:20:55.672Z",
+  "total_datasets": 627,
+  "total_records": 210365,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -14906,6 +14906,29 @@
         "xlsx": {
           "name": "el-orykta-petromata-elladas_EL.xlsx",
           "size": 12389
+        }
+      }
+    },
+    {
+      "id": "el-proedroi-akadimias-athinon",
+      "name": "Πρόεδροι της Ακαδημίας Αθηνών ανά έτος",
+      "category": "science",
+      "record_count": 101,
+      "columns": [
+        "year",
+        "president"
+      ],
+      "source": "https://el.wikipedia.org/wiki/Ακαδημία_Αθηνών",
+      "updated": "2027-01",
+      "size": 11102,
+      "files": {
+        "csv": {
+          "name": "el-proedroi-akadimias-athinon_EL.csv",
+          "size": 4785
+        },
+        "xlsx": {
+          "name": "el-proedroi-akadimias-athinon_EL.xlsx",
+          "size": 9534
         }
       }
     },
