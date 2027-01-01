@@ -1,0 +1,238 @@
+{
+  "id": "el-aioliki-energeia-chorititita-ana-etos",
+  "name": "Εγκατεστημένη ισχύς αιολικής ενέργειας στην Ελλάδα ανά έτος",
+  "title": "Εγκατεστημένη ισχύς αιολικής ενέργειας στην Ελλάδα ανά έτος",
+  "description": "Ετήσια εξέλιξη της εγκατεστημένης ισχύος αιολικής ενέργειας στην Ελλάδα από το 1987 έως το 2018.",
+  "category": "tech",
+  "source": "https://el.wikipedia.org/wiki/Ανανεώσιμες_πηγές_ενέργειας_στην_Ελλάδα",
+  "source_url": "https://el.wikipedia.org/wiki/Ανανεώσιμες_πηγές_ενέργειας_στην_Ελλάδα",
+  "updated": "2027-01",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "capacity_mw",
+      "label": "Capacity Mw",
+      "type": "number"
+    },
+    {
+      "key": "capacity_increase_mw",
+      "label": "Capacity Increase Mw",
+      "type": "number"
+    },
+    {
+      "key": "percentage_change",
+      "label": "Percentage Change",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1987",
+      "capacity_mw": "0.8",
+      "capacity_increase_mw": "0.0",
+      "percentage_change": "0.0%"
+    },
+    {
+      "year": "1988",
+      "capacity_mw": "0.8",
+      "capacity_increase_mw": "0.0",
+      "percentage_change": "0.0%"
+    },
+    {
+      "year": "1989",
+      "capacity_mw": "1.1",
+      "capacity_increase_mw": "0.3",
+      "percentage_change": "27.3%"
+    },
+    {
+      "year": "1990",
+      "capacity_mw": "1.5",
+      "capacity_increase_mw": "0.4",
+      "percentage_change": "26.7%"
+    },
+    {
+      "year": "1991",
+      "capacity_mw": "3.9",
+      "capacity_increase_mw": "2.4",
+      "percentage_change": "61,5%"
+    },
+    {
+      "year": "1992",
+      "capacity_mw": "19.4",
+      "capacity_increase_mw": "15.5",
+      "percentage_change": "79,9%"
+    },
+    {
+      "year": "1993",
+      "capacity_mw": "26.0",
+      "capacity_increase_mw": "6.6",
+      "percentage_change": "25.4%"
+    },
+    {
+      "year": "1994",
+      "capacity_mw": "26.6",
+      "capacity_increase_mw": "0.6",
+      "percentage_change": "2.3%"
+    },
+    {
+      "year": "1995",
+      "capacity_mw": "27.3",
+      "capacity_increase_mw": "0.7",
+      "percentage_change": "2.6%"
+    },
+    {
+      "year": "1996",
+      "capacity_mw": "27.3",
+      "capacity_increase_mw": "0.0",
+      "percentage_change": "0.0%"
+    },
+    {
+      "year": "1997",
+      "capacity_mw": "27.3",
+      "capacity_increase_mw": "0.0",
+      "percentage_change": "0.0%"
+    },
+    {
+      "year": "1998",
+      "capacity_mw": "38.8",
+      "capacity_increase_mw": "11.5",
+      "percentage_change": "29.6%"
+    },
+    {
+      "year": "1999",
+      "capacity_mw": "107.0",
+      "capacity_increase_mw": "68.2",
+      "percentage_change": "63.7%"
+    },
+    {
+      "year": "2000",
+      "capacity_mw": "237.0",
+      "capacity_increase_mw": "130.0",
+      "percentage_change": "54.9%"
+    },
+    {
+      "year": "2001",
+      "capacity_mw": "277.0",
+      "capacity_increase_mw": "40.0",
+      "percentage_change": "14.4%"
+    },
+    {
+      "year": "2002",
+      "capacity_mw": "293.0",
+      "capacity_increase_mw": "16.0",
+      "percentage_change": "5.5%"
+    },
+    {
+      "year": "2003",
+      "capacity_mw": "409.0",
+      "capacity_increase_mw": "116.0",
+      "percentage_change": "28.4%"
+    },
+    {
+      "year": "2004",
+      "capacity_mw": "481.0",
+      "capacity_increase_mw": "72.0",
+      "percentage_change": "15.0%"
+    },
+    {
+      "year": "2005",
+      "capacity_mw": "603.0",
+      "capacity_increase_mw": "122.0",
+      "percentage_change": "20.2%"
+    },
+    {
+      "year": "2006",
+      "capacity_mw": "750.0",
+      "capacity_increase_mw": "147.0",
+      "percentage_change": "19.6%"
+    },
+    {
+      "year": "2007",
+      "capacity_mw": "850.0",
+      "capacity_increase_mw": "100.0",
+      "percentage_change": "11.8%"
+    },
+    {
+      "year": "2008",
+      "capacity_mw": "997.0",
+      "capacity_increase_mw": "147.0",
+      "percentage_change": "14.7%"
+    },
+    {
+      "year": "2009",
+      "capacity_mw": "1,155.0",
+      "capacity_increase_mw": "158.0",
+      "percentage_change": "Το 13,7%"
+    },
+    {
+      "year": "2010",
+      "capacity_mw": "1,324.0",
+      "capacity_increase_mw": "169.0",
+      "percentage_change": "12.8%"
+    },
+    {
+      "year": "2011",
+      "capacity_mw": "1,637.0",
+      "capacity_increase_mw": "313.0",
+      "percentage_change": "19.1%"
+    },
+    {
+      "year": "2012",
+      "capacity_mw": "1,751.0",
+      "capacity_increase_mw": "114.0",
+      "percentage_change": "6.5%"
+    },
+    {
+      "year": "2013",
+      "capacity_mw": "1,866.0",
+      "capacity_increase_mw": "115.0",
+      "percentage_change": "6.2%"
+    },
+    {
+      "year": "2014",
+      "capacity_mw": "1,978.0",
+      "capacity_increase_mw": "112.0",
+      "percentage_change": "5.7%"
+    },
+    {
+      "year": "2015",
+      "capacity_mw": "2,136.0",
+      "capacity_increase_mw": "158.0",
+      "percentage_change": "7.4%"
+    },
+    {
+      "year": "2016",
+      "capacity_mw": "2,371.0",
+      "capacity_increase_mw": "235.0",
+      "percentage_change": "9,9%"
+    },
+    {
+      "year": "2017",
+      "capacity_mw": "2,652.0",
+      "capacity_increase_mw": "281.0",
+      "percentage_change": "10.6%"
+    },
+    {
+      "year": "2018",
+      "capacity_mw": "2,828.0",
+      "capacity_increase_mw": "176.0",
+      "percentage_change": "6.2%"
+    }
+  ],
+  "meta": {
+    "title": "Εγκατεστημένη ισχύς αιολικής ενέργειας στην Ελλάδα ανά έτος - Free Download",
+    "description": "Ετήσια εξέλιξη της εγκατεστημένης ισχύος αιολικής ενέργειας στην Ελλάδα από το 1987 έως το 2018. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Εγκατεστημένη ισχύς αιολικής ενέργειας στην Ελλάδα ανά έτος | ListBase",
+    "seo_description": "Download Εγκατεστημένη ισχύς αιολικής ενέργειας στην Ελλάδα ανά έτος — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/Ανανεώσιμες_πηγές_ενέργειας_στην_Ελλάδα"
+    ]
+  }
+}
