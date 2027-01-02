@@ -1,0 +1,244 @@
+{
+  "id": "el-oaka-synavlies-olympiako-stadio",
+  "name": "Συναυλίες στο Ολυμπιακό Στάδιο Αθηνών",
+  "title": "Συναυλίες στο Ολυμπιακό Στάδιο Αθηνών",
+  "description": "Κατάλογος συναυλιών στο Ολυμπιακό Στάδιο Αθηνών με ημερομηνίες, καλλιτέχνες, περιοδείες και αριθμό θεατών.",
+  "category": "music",
+  "source": "https://el.wikipedia.org/wiki/%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CF%8C_%CE%A3%CF%84%CE%AC%CE%B4%CE%B9%CE%BF_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD",
+  "source_url": "https://el.wikipedia.org/wiki/%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CF%8C_%CE%A3%CF%84%CE%AC%CE%B4%CE%B9%CE%BF_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD",
+  "updated": "2027-01",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "artist",
+      "label": "Artist",
+      "type": "string"
+    },
+    {
+      "key": "tour",
+      "label": "Tour",
+      "type": "string"
+    },
+    {
+      "key": "attendance",
+      "label": "Attendance",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "date": "19 Σεπτεμβρίου 1983",
+      "artist": "Διονύσης Σαββόπουλος",
+      "tour": "—",
+      "attendance": "80.000"
+    },
+    {
+      "date": "30 Σεπτεμβρίου & 3 Οκτωβρίου 1983",
+      "artist": "Γιώργος Νταλάρας",
+      "tour": "—",
+      "attendance": "160.000"
+    },
+    {
+      "date": "13 Σεπτεμβρίου 1985",
+      "artist": "Γιώργος Νταλάρας, Χάρις Αλεξίου, Δήμητρα Γαλάνη, Βασίλης Παπακωνσταντίνου, Γιάννης Καλατζής",
+      "tour": "Αφιέρωμα στον Μάνο Λοΐζο",
+      "attendance": "70.000"
+    },
+    {
+      "date": "28 Σεπτεμβρίου 1987",
+      "artist": "Γιώργος Νταλάρας",
+      "tour": "—",
+      "attendance": "74.000"
+    },
+    {
+      "date": "3 Οκτωβρίου 1988",
+      "artist": "Sting, Peter Gabriel, Bruce Springsteen & The E Street Band, Tracy Chapman, Youssou N'Dour, Γιώργος Νταλάρας",
+      "tour": "Human Rights Now!",
+      "attendance": "70.000"
+    },
+    {
+      "date": "31 Μαΐου 1989",
+      "artist": "Pink Floyd",
+      "tour": "A Momentary Lapse of Reason",
+      "attendance": "60.000"
+    },
+    {
+      "date": "9 Ιουνίου 1992",
+      "artist": "Frank Sinatra",
+      "tour": "—",
+      "attendance": "18.000"
+    },
+    {
+      "date": "24 Μαΐου 1993",
+      "artist": "Guns N' Roses",
+      "tour": "Use Your Illusion",
+      "attendance": "55.000"
+    },
+    {
+      "date": "16 Σεπτεμβρίου 1994",
+      "artist": "Γιώργος Νταλάρας, Χάρις Αλεξίου, Δήμητρα Γαλάνη, Νάνα Μούσχουρη, Ζωρζ Μουστακί, Σταύρος Ξαρχάκος",
+      "tour": "Αφιέρωμα στη Μελίνα Μερκούρη",
+      "attendance": "74.000"
+    },
+    {
+      "date": "16 Σεπτεμβρίου 1998",
+      "artist": "The Rolling Stones",
+      "tour": "Bridges to Babylon",
+      "attendance": "79.446"
+    },
+    {
+      "date": "3 Ιουλίου 2001",
+      "artist": "Eros Ramazzotti",
+      "tour": "Stilelibero",
+      "attendance": "—"
+    },
+    {
+      "date": "11 Ιουλίου 2001",
+      "artist": "Sting, Robert Plant, guest star: Γιώργος Νταλάρας",
+      "tour": "Brand New Day",
+      "attendance": "—"
+    },
+    {
+      "date": "20 Ιουλίου 2006",
+      "artist": "Shakira",
+      "tour": "Oral Fixation Tour",
+      "attendance": "40.000"
+    },
+    {
+      "date": "26 Ιουλίου 2007",
+      "artist": "George Michael",
+      "tour": "25 Live",
+      "attendance": "40.000"
+    },
+    {
+      "date": "27 Σεπτεμβρίου 2008",
+      "artist": "Madonna",
+      "tour": "Sticky & Sweet",
+      "attendance": "75.637"
+    },
+    {
+      "date": "28 Μαΐου 2009",
+      "artist": "AC/DC",
+      "tour": "Black Ice World Tour",
+      "attendance": "50.000"
+    },
+    {
+      "date": "8 Ιουλίου 2009",
+      "artist": "Carlos Santana",
+      "tour": "Live Your Light",
+      "attendance": "25.000"
+    },
+    {
+      "date": "3 Σεπτεμβρίου 2010",
+      "artist": "U2",
+      "tour": "U2 360° Tour",
+      "attendance": "82.662"
+    },
+    {
+      "date": "13 Ιουλίου 2011",
+      "artist": "Πυξ Λαξ",
+      "tour": "Στη μνήμη του Μάνου Ξυδούς",
+      "attendance": "70.000"
+    },
+    {
+      "date": "20 Ιουλίου 2011",
+      "artist": "Bon Jovi",
+      "tour": "Open Air",
+      "attendance": "60.652"
+    },
+    {
+      "date": "4 Σεπτεμβρίου 2012",
+      "artist": "Red Hot Chili Peppers",
+      "tour": "I'm With You",
+      "attendance": "60.000"
+    },
+    {
+      "date": "31 Ιουλίου 2013",
+      "artist": "Roger Waters",
+      "tour": "The Wall",
+      "attendance": "25.807"
+    },
+    {
+      "date": "3 Ιουλίου 2014",
+      "artist": "Αντώνης Ρέμος, Δέσποινα Βανδή, Μελίνα Ασλανίδου, Μιχάλης Κουινέλης (Stavento)",
+      "tour": "Μια Χώρα, Μια Φωνή",
+      "attendance": "50.000"
+    },
+    {
+      "date": "19 Σεπτεμβρίου 2014",
+      "artist": "Lady Gaga",
+      "tour": "ArtRave: The Artpop Ball",
+      "attendance": "26.860"
+    },
+    {
+      "date": "6 Ιουλίου 2022",
+      "artist": "Scorpions, Alice Cooper",
+      "tour": "Rock Believer Tour 2022",
+      "attendance": "30.000"
+    },
+    {
+      "date": "16 Ιουλίου 2022",
+      "artist": "Iron Maiden",
+      "tour": "Legacy of the Beast World Tour",
+      "attendance": "42.000"
+    },
+    {
+      "date": "30 Οκτωβρίου 2022",
+      "artist": "Κωνσταντίνος Αργυρός, 50 Cent",
+      "tour": "—",
+      "attendance": "50.000"
+    },
+    {
+      "date": "22 Ιουλίου 2023",
+      "artist": "Guns N’ Roses",
+      "tour": "We're F'N' Back! Tour",
+      "attendance": "50.000"
+    },
+    {
+      "date": "30 Μαΐου 2024",
+      "artist": "Rammstein",
+      "tour": "Europe Stadium Tour",
+      "attendance": "20.000"
+    },
+    {
+      "date": "8 & 9 Ιουνίου 2024",
+      "artist": "Coldplay",
+      "tour": "Music of the Spheres World Tour",
+      "attendance": "120.000"
+    },
+    {
+      "date": "9 Μαΐου 2026",
+      "artist": "Metallica",
+      "tour": "M72 World Tour",
+      "attendance": "92.000"
+    },
+    {
+      "date": "23 Μαΐου 2026",
+      "artist": "Iron Maiden",
+      "tour": "Run for Your Lives World Tour",
+      "attendance": "55.000"
+    },
+    {
+      "date": "26 Σεπτεμβρίου 2026",
+      "artist": "Άννα Βίσση",
+      "tour": "ANNA X OAKA",
+      "attendance": "95.000"
+    }
+  ],
+  "meta": {
+    "title": "Συναυλίες στο Ολυμπιακό Στάδιο Αθηνών - Free Download",
+    "description": "Κατάλογος συναυλιών στο Ολυμπιακό Στάδιο Αθηνών με ημερομηνίες, καλλιτέχνες, περιοδείες και αριθμό θεατών. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Συναυλίες στο Ολυμπιακό Στάδιο Αθηνών | ListBase",
+    "seo_description": "Download Συναυλίες στο Ολυμπιακό Στάδιο Αθηνών — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CF%8C_%CE%A3%CF%84%CE%AC%CE%B4%CE%B9%CE%BF_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD"
+    ]
+  }
+}

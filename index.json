@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2027-01-02T02:18:43.050Z",
-  "total_datasets": 629,
-  "total_records": 210431,
+  "generated": "2027-01-02T02:18:52.066Z",
+  "total_datasets": 630,
+  "total_records": 210464,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -7803,6 +7803,31 @@
         "xlsx": {
           "name": "el-mousikes-diorganoseis_EL.xlsx",
           "size": 8035
+        }
+      }
+    },
+    {
+      "id": "el-oaka-synavlies-olympiako-stadio",
+      "name": "Συναυλίες στο Ολυμπιακό Στάδιο Αθηνών",
+      "category": "music",
+      "record_count": 33,
+      "columns": [
+        "date",
+        "artist",
+        "tour",
+        "attendance"
+      ],
+      "source": "https://el.wikipedia.org/wiki/%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CF%8C_%CE%A3%CF%84%CE%AC%CE%B4%CE%B9%CE%BF_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD",
+      "updated": "2027-01",
+      "size": 7968,
+      "files": {
+        "csv": {
+          "name": "el-oaka-synavlies-olympiako-stadio_EL.csv",
+          "size": 3156
+        },
+        "xlsx": {
+          "name": "el-oaka-synavlies-olympiako-stadio_EL.xlsx",
+          "size": 8803
         }
       }
     },
