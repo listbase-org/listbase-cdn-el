@@ -1,8 +1,8 @@
 {
   "lang": "el",
-  "generated": "2027-01-02T02:18:33.750Z",
-  "total_datasets": 628,
-  "total_records": 210382,
+  "generated": "2027-01-02T02:18:43.050Z",
+  "total_datasets": 629,
+  "total_records": 210431,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tech",
@@ -15397,6 +15397,31 @@
         "xlsx": {
           "name": "el-athlitika-kentra_EL.xlsx",
           "size": 29220
+        }
+      }
+    },
+    {
+      "id": "el-cheirosfairisi-andron-protathlima",
+      "name": "Πρωτάθλημα Ελλάδας χειροσφαίρισης ανδρών",
+      "category": "sports",
+      "record_count": 49,
+      "columns": [
+        "season",
+        "champion",
+        "runner_up",
+        "third_place"
+      ],
+      "source": "https://el.wikipedia.org/wiki/%CE%A0%CF%81%CF%89%CF%84%CE%AC%CE%B8%CE%BB%CE%B7%CE%BC%CE%B1_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1%CF%82_%CF%87%CE%B5%CE%B9%CF%81%CE%BF%CF%83%CF%86%CE%B1%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82_%CE%B1%CE%BD%CE%B4%CF%81%CF%8E%CE%BD",
+      "updated": "2027-01",
+      "size": 11337,
+      "files": {
+        "csv": {
+          "name": "el-cheirosfairisi-andron-protathlima_EL.csv",
+          "size": 4356
+        },
+        "xlsx": {
+          "name": "el-cheirosfairisi-andron-protathlima_EL.xlsx",
+          "size": 8387
         }
       }
     },

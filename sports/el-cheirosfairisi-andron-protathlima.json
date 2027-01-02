@@ -1,0 +1,340 @@
+{
+  "id": "el-cheirosfairisi-andron-protathlima",
+  "name": "Πρωτάθλημα Ελλάδας χειροσφαίρισης ανδρών",
+  "title": "Πρωτάθλημα Ελλάδας χειροσφαίρισης ανδρών",
+  "description": "Πρωταθλήτριες ομάδες και ομάδες που κατέλαβαν τη δεύτερη και την τρίτη θέση στο ελληνικό πρωτάθλημα χειροσφαίρισης ανδρών.",
+  "category": "sports",
+  "source": "https://el.wikipedia.org/wiki/%CE%A0%CF%81%CF%89%CF%84%CE%AC%CE%B8%CE%BB%CE%B7%CE%BC%CE%B1_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1%CF%82_%CF%87%CE%B5%CE%B9%CF%81%CE%BF%CF%83%CF%86%CE%B1%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82_%CE%B1%CE%BD%CE%B4%CF%81%CF%8E%CE%BD",
+  "source_url": "https://el.wikipedia.org/wiki/%CE%A0%CF%81%CF%89%CF%84%CE%AC%CE%B8%CE%BB%CE%B7%CE%BC%CE%B1_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1%CF%82_%CF%87%CE%B5%CE%B9%CF%81%CE%BF%CF%83%CF%86%CE%B1%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82_%CE%B1%CE%BD%CE%B4%CF%81%CF%8E%CE%BD",
+  "updated": "2027-01",
+  "record_count": 49,
+  "columns": [
+    {
+      "key": "season",
+      "label": "Season",
+      "type": "string"
+    },
+    {
+      "key": "champion",
+      "label": "Champion",
+      "type": "string"
+    },
+    {
+      "key": "runner_up",
+      "label": "Runner Up",
+      "type": "string"
+    },
+    {
+      "key": "third_place",
+      "label": "Third Place",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "season": "Σεπ. 1977",
+      "champion": "Φίλιππος Βέροιας",
+      "runner_up": "Εθνικός Κοζάνης",
+      "third_place": "Αμύντας Υμηττού"
+    },
+    {
+      "season": "Μάιος 1978",
+      "champion": "Αμύντας Υμηττού",
+      "runner_up": "Φίλιππος Βέροιας",
+      "third_place": "Έσπερος Θεσσαλονίκης"
+    },
+    {
+      "season": "1979",
+      "champion": "Ιωνικός Ν.Φ.",
+      "runner_up": "Αμύντας Υμηττού",
+      "third_place": "ΑΝΟ Γλυφάδας"
+    },
+    {
+      "season": "1980–81",
+      "champion": "Ιωνικός Ν.Φ.",
+      "runner_up": "Αθηναϊκός",
+      "third_place": "Φίλιππος Βέροιας"
+    },
+    {
+      "season": "1981–82",
+      "champion": "Ιωνικός Ν.Φ.",
+      "runner_up": "Βυζαντινός ΑΟ",
+      "third_place": "Φίλιππος Βέροιας"
+    },
+    {
+      "season": "1982–83",
+      "champion": "Ιωνικός Ν.Φ.",
+      "runner_up": "Πανελλήνιος",
+      "third_place": "Φίλιππος Βέροιας"
+    },
+    {
+      "season": "1983–84",
+      "champion": "Ιωνικός Ν.Φ.",
+      "runner_up": "Αθηναϊκός",
+      "third_place": "Πανελλήνιος"
+    },
+    {
+      "season": "1984–85",
+      "champion": "Ιωνικός Ν.Φ.",
+      "runner_up": "Φίλιππος Βέροιας",
+      "third_place": "Αθηναϊκός"
+    },
+    {
+      "season": "1985–86",
+      "champion": "Φίλιππος Βέροιας",
+      "runner_up": "Βυζαντινός ΑΟ",
+      "third_place": "Α.Σ.Ε. Δούκα"
+    },
+    {
+      "season": "1986–87",
+      "champion": "Ιωνικός Ν.Φ.",
+      "runner_up": "Φίλιππος Βέροιας",
+      "third_place": "Φίλιππος Βέροιας"
+    },
+    {
+      "season": "1987–88",
+      "champion": "Φίλιππος Βέροιας",
+      "runner_up": "Ιωνικός Ν.Φ.",
+      "third_place": "Νέα Ελβετία"
+    },
+    {
+      "season": "1988–89",
+      "champion": "Φίλιππος Βέροιας",
+      "runner_up": "Νέα Ελβετία",
+      "third_place": "Ιωνικός Ν.Φ."
+    },
+    {
+      "season": "1989–90",
+      "champion": "Φίλιππος Βέροιας",
+      "runner_up": "Ιωνικός Ν.Φ.",
+      "third_place": "Αρχέλαος Κατερίνης"
+    },
+    {
+      "season": "1990–91",
+      "champion": "Φίλιππος Βέροιας",
+      "runner_up": "Ιωνικός Ν.Φ.",
+      "third_place": "Αρχέλαος Κατερίνης"
+    },
+    {
+      "season": "1991–92",
+      "champion": "Ιωνικός Ν.Φ.",
+      "runner_up": "Φίλιππος Βέροιας",
+      "third_place": "Α.Σ.Ε. Δούκα"
+    },
+    {
+      "season": "1992–93",
+      "champion": "Ιωνικός Ν.Φ.",
+      "runner_up": "Φίλιππος Βέροιας",
+      "third_place": "Αρχέλαος Κατερίνης"
+    },
+    {
+      "season": "1993–94",
+      "champion": "Φίλιππος Βέροιας",
+      "runner_up": "ΓΑΣ Κιλκίς",
+      "third_place": "Α.Σ.Ε. Δούκα"
+    },
+    {
+      "season": "1994–95",
+      "champion": "Φίλιππος Βέροιας",
+      "runner_up": "Αρχέλαος Κατερίνης",
+      "third_place": "ΕΣ Νέων Βριλησσίων"
+    },
+    {
+      "season": "1995–96",
+      "champion": "ΕΣ Νέων Βριλησσίων",
+      "runner_up": "Φίλιππος Βέροιας",
+      "third_place": "Α.Σ.Ε. Δούκα"
+    },
+    {
+      "season": "1996–97",
+      "champion": "ΓΕ Βέροιας",
+      "runner_up": "ΑΣ Σχολών ΞΥΝΗ",
+      "third_place": "ΕΣ Νέων Βριλησσίων"
+    },
+    {
+      "season": "1997–98",
+      "champion": "Α.Σ.Ε. Δούκα",
+      "runner_up": "Ιωνικός Ν.Φ.",
+      "third_place": "ΓΑΣ Κιλκίς"
+    },
+    {
+      "season": "1998–99",
+      "champion": "Ιωνικός Ν.Φ.",
+      "runner_up": "Α.Σ.Ε. Δούκα",
+      "third_place": "Πανελλήνιος"
+    },
+    {
+      "season": "1999–00",
+      "champion": "Πανελλήνιος",
+      "runner_up": "ΓΑΣ Κιλκίς",
+      "third_place": "Α.Σ.Ε. Δούκα"
+    },
+    {
+      "season": "2000–01",
+      "champion": "Α.Σ.Ε. Δούκα",
+      "runner_up": "Φίλιππος Βέροιας",
+      "third_place": "ΓΑΣ Κιλκίς"
+    },
+    {
+      "season": "2001–02",
+      "champion": "Πανελλήνιος",
+      "runner_up": "Α.Σ.Ε. Δούκα",
+      "third_place": "Φίλιππος Βέροιας"
+    },
+    {
+      "season": "2002–03",
+      "champion": "Φίλιππος Βέροιας",
+      "runner_up": "Πανελλήνιος",
+      "third_place": "Α.Σ.Ε. Δούκα"
+    },
+    {
+      "season": "2003–04",
+      "champion": "Πανελλήνιος",
+      "runner_up": "Φίλιππος Βέροιας",
+      "third_place": "Ιωνικός Ν.Φ."
+    },
+    {
+      "season": "2004–05",
+      "champion": "Αθηναϊκός",
+      "runner_up": "Φίλιππος Βέροιας",
+      "third_place": "Πανελλήνιος"
+    },
+    {
+      "season": "2005–06",
+      "champion": "Πανελλήνιος",
+      "runner_up": "Αθηναϊκός",
+      "third_place": "Φίλιππος Βέροιας"
+    },
+    {
+      "season": "2006–07",
+      "champion": "Πανελλήνιος",
+      "runner_up": "Φίλιππος Βέροιας",
+      "third_place": "Α.Ε.Κ."
+    },
+    {
+      "season": "2007–08",
+      "champion": "Α.Σ.Ε. Δούκα",
+      "runner_up": "ΓΑΣ Κιλκίς",
+      "third_place": "Πανελλήνιος"
+    },
+    {
+      "season": "2008–09",
+      "champion": "Π.Α.Ο.Κ.",
+      "runner_up": "Πανελλήνιος",
+      "third_place": "Διομήδης Άργους"
+    },
+    {
+      "season": "2009–10",
+      "champion": "Π.Α.Ο.Κ.",
+      "runner_up": "Φίλιππος Βέροιας",
+      "third_place": "Α.Σ.Ε. Δούκα"
+    },
+    {
+      "season": "2010–11",
+      "champion": "Α.Ε.Κ.",
+      "runner_up": "Π.Α.Ο.Κ.",
+      "third_place": "Α.Σ.Ε. Δούκα"
+    },
+    {
+      "season": "2011–12",
+      "champion": "Διομήδης Άργους",
+      "runner_up": "Α.Ε.Κ.",
+      "third_place": "Π.Α.Ο.Κ."
+    },
+    {
+      "season": "2012–13",
+      "champion": "Α.Ε.Κ.",
+      "runner_up": "Διομήδης Άργους",
+      "third_place": "Α.Σ.Ε. Δούκα"
+    },
+    {
+      "season": "2013–14",
+      "champion": "Διομήδης Άργους",
+      "runner_up": "Α.Ε.Κ.",
+      "third_place": "Α.Σ.Ε. Δούκα"
+    },
+    {
+      "season": "2014–15",
+      "champion": "Π.Α.Ο.Κ.",
+      "runner_up": "Διομήδης Άργους",
+      "third_place": "Α.Ε.Κ."
+    },
+    {
+      "season": "2015–16",
+      "champion": "Φίλιππος Βέροιας",
+      "runner_up": "Διομήδης Άργους",
+      "third_place": "Π.Α.Ο.Κ."
+    },
+    {
+      "season": "2016–17",
+      "champion": "ΙΕΚ ΞΥΝΗ ΔΙΚΕΑΣ",
+      "runner_up": "Α.Σ.Ε. Δούκα",
+      "third_place": "Α.Ε.Κ."
+    },
+    {
+      "season": "2017–18",
+      "champion": "Ολυμπιακός",
+      "runner_up": "Α.Ε.Κ.",
+      "third_place": "Π.Α.Ο.Κ."
+    },
+    {
+      "season": "2018–19",
+      "champion": "Ολυμπιακός",
+      "runner_up": "Α.Ε.Κ.",
+      "third_place": "Π.Α.Σ. Αερωπός Έδεσσας"
+    },
+    {
+      "season": "2019–20",
+      "champion": "Α.Ε.Κ.",
+      "runner_up": "Ολυμπιακός",
+      "third_place": "Διομήδης Άργους"
+    },
+    {
+      "season": "2020–21",
+      "champion": "Α.Ε.Κ.",
+      "runner_up": "Π.Α.Ο.Κ.",
+      "third_place": "Διομήδης Άργους"
+    },
+    {
+      "season": "2021–22",
+      "champion": "Ολυμπιακός",
+      "runner_up": "Α.Ε.Κ.",
+      "third_place": "Π.Α.Ο.Κ."
+    },
+    {
+      "season": "2022–23",
+      "champion": "Α.Ε.Κ.",
+      "runner_up": "Ολυμπιακός",
+      "third_place": "Π.Α.Ο.Κ."
+    },
+    {
+      "season": "2023–24",
+      "champion": "Ολυμπιακός",
+      "runner_up": "Α.Ε.Κ.",
+      "third_place": "Π.Α.Ο.Κ."
+    },
+    {
+      "season": "2024–25",
+      "champion": "Ολυμπιακός",
+      "runner_up": "Α.Ε.Κ.",
+      "third_place": "Διομήδης Άργους"
+    },
+    {
+      "season": "2025–26",
+      "champion": "Ολυμπιακός",
+      "runner_up": "Α.Ε.Κ.",
+      "third_place": "Π.Α.Ο.Κ."
+    }
+  ],
+  "meta": {
+    "title": "Πρωτάθλημα Ελλάδας χειροσφαίρισης ανδρών - Free Download",
+    "description": "Πρωταθλήτριες ομάδες και ομάδες που κατέλαβαν τη δεύτερη και την τρίτη θέση στο ελληνικό πρωτάθλημα χειροσφαίρισης ανδρών. Contains 49 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Πρωτάθλημα Ελλάδας χειροσφαίρισης ανδρών | ListBase",
+    "seo_description": "Download Πρωτάθλημα Ελλάδας χειροσφαίρισης ανδρών — 49 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 49 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://el.wikipedia.org/wiki/%CE%A0%CF%81%CF%89%CF%84%CE%AC%CE%B8%CE%BB%CE%B7%CE%BC%CE%B1_%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1%CF%82_%CF%87%CE%B5%CE%B9%CF%81%CE%BF%CF%83%CF%86%CE%B1%CE%AF%CF%81%CE%B9%CF%83%CE%B7%CF%82_%CE%B1%CE%BD%CE%B4%CF%81%CF%8E%CE%BD"
+    ]
+  }
+}
